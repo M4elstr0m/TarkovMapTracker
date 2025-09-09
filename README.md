@@ -1,21 +1,17 @@
-# <div align="center">Version 2.0.0 Now Available !</div>
-<div align="center">This README.md is under construction 🚧</div>
-
-
-<!-- ![Github All Releases](https://img.shields.io/github/downloads/M4elstr0m/TarkovMapTracker/total.svg) -->
-
 ## <h1 align="center">🧭 Tarkov Map Tracker by M4elstr0m</h1>
 <p align="center">Watch your realtime Escape From Tarkov in-game location 🗺️</p>
 
 <div align="center">
 
 ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=M4elstr0m.TarkovMapTracker&left_text=Visitors&right_color=orange) ![GitHub Repo stars](https://img.shields.io/github/stars/M4elstr0m/TarkovMapTracker)
- ![Static Badge](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey) ![Static Badge](https://img.shields.io/badge/Size-32_Mo-green) ![Static Badge](https://img.shields.io/badge/Languages-1-blue) ![Static Badge](https://img.shields.io/badge/Platform-Windows-red)
+ ![Static Badge](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey) ![Static Badge](https://img.shields.io/badge/Size-43_Mo-green) ![Static Badge](https://img.shields.io/badge/Languages-1-blue) ![Static Badge](https://img.shields.io/badge/Platform-Windows-red)
+
+<!-- ![Github All Releases](https://img.shields.io/github/downloads/M4elstr0m/TarkovMapTracker/total.svg) -->
 
 </div>
 
 <div align="center">
-  <!--
+  <!-- social preview (when sharing this repo)
   <img src='https://repository-images.githubusercontent.com/822545180/b541e06a-a1ca-4e8c-8104-d6867d34d42c' alt="social media preview banner" style="width:60%; height: auto; display: inline-block; border: 2px solid #000; border-radius: 15px; padding: 0px; background-color: #fff;" >
   -->
 
@@ -26,8 +22,11 @@
 
 <div>
 
-[![English](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/GB.svg)](.) [![Français](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FR.svg)](README.fr.md) [![Russian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/RU.svg)](README.ru.md)
-
+[![English](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/GB.svg)](.)
+<!--
+[![Français](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FR.svg)](README.fr.md)
+[![Russian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/RU.svg)](README.ru.md)
+-->
 </div>
 
 ---
@@ -64,35 +63,109 @@ Just extract the archive and launch ***TarkovMapTracker.exe*** (if Windows preve
 
 <br>
 
-![new-version-screenshot](link)
+To display your position correctly, you will have to select among the maps the one you are going to play. To do so, simply press the **Maps** button. Then take an in-game screenshots (using the EFT game hotkey), and that's all!
 
 <br>
 
-To display your position correctly, you will have to select among the maps the one you are going to play.
+<div align="center">
+<img src='https://github.com/user-attachments/assets/68742bc5-2924-4515-ba2c-a80d38b4e393' alt="v2.0.0 Version Screenshot" style="width:50%; height: 50%">
+<br>
+<figure><i>Screenshot of the main window of the TarkovMapTracker v2.0.0</i></figure>
+</div>
 
 ## 🛠️ Settings
 
-<!--
-**Locate**: Locates yourself on the map using your latest screenshot<br>
+<details>
+<summary><h3>Force Path</h3></summary>
+
+This settings allows you to overwrite the default EFT's screenshots path (`C:\Users\USERNAME\Documents\Escape from Tarkov`) with a new path. For example if your screenshots are on your Desktop you should put fill this entry with: `C:/Users/USERNAME/Desktop`
+
+Do not input quotes (`"` or `'`), the software handles it automatically.
+
+This feature was implemented as a fix for [this issue](https://github.com/M4elstr0m/TarkovMapTracker/discussions/2).
+
+</details>
 
 <details>
-<summary>Screenshot 🖼️</summary>
-  
-![locate-button](https://github.com/user-attachments/assets/0c1cd22c-15a6-488f-b98b-7e271a9f2754)
+<summary><h3>Theme</h3></summary>
+
+This settings allows you to choose your own color scheme for this app. In the [v1.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v1.0.0) users were not able to change to something else than the "Dark" theme.
+
+I may add more themes if requested. 
+
 </details>
---->
+
+<details>
+<summary><h3>Map Size</h3></summary>
+
+This settings allows you to resize the map in pixels unit, therefore the whole window. Do not scale it bigger than your monitor :)
+</details>
+
+<details>
+<summary><h3>Icons Size</h3></summary>
+
+These settings allows you to change icons size, like the player or the extracts. I suggest you only to only change player's size if needed but not the others.
+
+</details>
+
+<details>
+<summary><h3>Zoom Level</h3></summary>
+
+This settings allows you to zoom-in on your player. This also centers the player at the middle of the screen.
+
+This feature was requested [here](https://github.com/M4elstr0m/TarkovMapTracker/discussions/3)
+
+</details>
+
+<details>
+<summary><h3>Scan Speed</h3></summary>
+
+This settings allows you to change the frequency of window's refresh (if a new position appeared). `60` means that the window will be refreshed each second.
+
+</details>
+
+<details>
+<summary><h3>Show Icons Checkmarks</h3></summary>
+
+This settings allows you to display, or not, a category of icons on the map (like extracts, possible loot location). This is greatly inspired by Tarkov.dev
+
+</details>
+
+<br>
+
+<div align="center">
+<img alt="v2.0.0 Version Settings Panel" src="https://github.com/user-attachments/assets/990228f7-bc3c-4493-9de0-6b1ffd53c4e5" style="width:20%; height:20%"/>
+ <br>
+<figure><i>Screenshot of the settings panel of the TarkovMapTracker v2.0.0</i></figure>
+</div>
+
+## 🖥️ Platforms
+This software is only for **Windows** and is only helpful when you have Escape From Tarkov installed on your computer
 
 ## 🚧 Known Issues
 <!-- 🚧✅ --->
 
-- Player's rotation might display oddly on **Reserve**
+Don't hesitate to post an issue!
 
-## 🖥️ Platforms
-This software is only for **Windows** and is only helpful when you have Escape From Tarkov installed on your computer
+## 🗺️ Roadmap
+
+You can see every changelogs in the [releases](https://github.com/M4elstr0m/TarkovMapTracker/releases) tab
+
+- [x] Initial project setup [v1.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v1.0.0)
+- [x] Complete overhaul and QoL improvements [v2.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v2.0.0)
+- [ ] Add more points of interest in each map (such as extracts)
+- [ ] A UI Panel to place custom point of interest on maps (such as quests)
+- [ ] Github's Social Preview update 
+- [ ] Tutorial/Showcase footage
+- [ ] Keybind to zoom-in without opening the Settings panel
+- [ ] Source code refactoring
+- [ ] Open Source maybe?!
+- [ ] Who knows!
 
 ## 🗒️ Credits
 <a href="https://www.escapefromtarkov.com/">Escape From Tarkov</a>: this software has been made for this game after all
 <a href="https://tarkov.dev">Tarkov.dev</a> and <a href="https://github.com/Shebuka">Shebuka</a>: for the maps used in this software and their help to check for potential copyright issues
 This software has been created using the following Golang modules: ```fyne/v2```, ```disintegration/imaging```, ```pkg/browser```
 
-This is Golang.
+<div align="center"><img src="https://media.tenor.com/TCMWkxIkF9IAAAAi/dancing-gopher.gif"></div>
+<div align="center"><b>This is Golang.</b></div>
