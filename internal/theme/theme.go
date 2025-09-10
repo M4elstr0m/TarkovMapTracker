@@ -11,13 +11,15 @@ type MaelstromTheme struct{}
 
 func (m MaelstromTheme) Color(name fyne.ThemeColorName, variant fyne.ThemeVariant) color.Color {
 	// Override primary color, otherwise fallback to default
-	if name == theme.ColorNamePrimary {
+	switch name {
+	case theme.ColorNamePrimary:
 		return color.NRGBA{R: 229, G: 124, B: 4, A: 255}
-	} else if name == theme.ColorNameHover {
+	case theme.ColorNameHover:
 		return color.NRGBA{R: 229, G: 124, B: 4, A: 255}
-	} else if name == theme.ColorNameForeground {
+	case theme.ColorNameForeground:
 		return color.NRGBA{R: 255, G: 251, B: 252, A: 255}
 	}
+
 	return theme.DefaultTheme().Color(name, variant)
 }
 

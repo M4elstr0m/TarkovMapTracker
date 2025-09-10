@@ -20,7 +20,12 @@ func ParseTime(time float64, separator string, timeFormat int) string {
 		}
 		fracPart *= 60
 
-		return fmt.Sprintf("%.0f%s%.0f", intPart, separator, fracPart)
+		var leadingzero string
+		if fracPart < 10 {
+			leadingzero = "0"
+		}
+
+		return fmt.Sprintf("%.0f%s%s%.0f", intPart, separator, leadingzero, fracPart)
 	} else {
 		return ""
 	}

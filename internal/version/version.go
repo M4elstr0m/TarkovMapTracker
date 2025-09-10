@@ -13,10 +13,12 @@ const RepoOwner string = "M4elstr0m"
 const RepoName string = "TarkovMapTracker"
 const RepoLink string = "https://github.com/M4elstr0m/TarkovMapTracker"
 
+// Type used to parse version json
 type githubRelease struct {
 	TagName string `json:"tag_name"`
 }
 
+/*Returns the latest release tag from Github (eg. v2.0.1)*/
 func getLatestReleaseTag() (string, error) {
 	url := fmt.Sprintf("https://api.github.com/repos/%s/%s/releases/latest", RepoOwner, RepoName)
 
@@ -38,6 +40,7 @@ func getLatestReleaseTag() (string, error) {
 	return release.TagName, nil
 }
 
+/*Returns whether current version is the latest available*/
 func IsLatestVersion() bool {
 	latestTag, err := getLatestReleaseTag()
 	if err != nil {

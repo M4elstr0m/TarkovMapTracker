@@ -166,12 +166,14 @@ func main() {
 			}
 
 			// Scan Speed slider
-			scanSpeedSlider := widget.NewSlider(1, 60) // speed between 1 per min and 60 per min
-			scanSpeedSlider.SetValue(float64(settings.ScanSpeed))
-			scanSpeedLabel := widget.NewLabel(fmt.Sprintf("Scan Speed (scans per minute): %.0f", settings.ScanSpeed))
-			scanSpeedSlider.OnChanged = func(v float64) {
-				scanSpeedLabel.SetText(fmt.Sprintf("Scan Speed (scans per minute): %d", int(v)))
-			}
+			/*
+				scanSpeedSlider := widget.NewSlider(1, 60) // speed between 1 per min and 60 per min
+				scanSpeedSlider.SetValue(float64(settings.ScanSpeed))
+				scanSpeedLabel := widget.NewLabel(fmt.Sprintf("Scan Speed (scans per minute): %.0f", settings.ScanSpeed))
+				scanSpeedSlider.OnChanged = func(v float64) {
+					scanSpeedLabel.SetText(fmt.Sprintf("Scan Speed (scans per minute): %d", int(v)))
+				}
+			*/
 
 			// Show PMC Extracts checkbox
 			showPMCExtractsCheck := widget.NewCheck("Show PMC Extracts", func(b bool) {})
@@ -180,13 +182,13 @@ func main() {
 			// Layout inside dialog
 			content := container.NewVBox(
 				widget.NewLabel("Force Path:"), forcePathEntry,
-				widget.NewLabel("Theme (needs restart):"), themeDropdown,
+				widget.NewLabel("Theme:"), themeDropdown,
 				mapSizeLabel, mapSizeSlider,
 				widget.NewLabel("Player Size:"), playerSizeDropdown,
 				widget.NewLabel("Icon Size:"), iconSizeDropdown,
 				widget.NewLabel("Icon Text Size:"), iconTextSizeDropdown,
 				zoomLabel, zoomSlider,
-				scanSpeedLabel, scanSpeedSlider,
+				// scanSpeedLabel, scanSpeedSlider,
 				showPMCExtractsCheck,
 			)
 
@@ -213,7 +215,7 @@ func main() {
 					settings.IconTextSize = float32(tempInt)
 
 					settings.ZoomLevel = float32(math.Round(zoomSlider.Value))
-					settings.ScanSpeed = float32(math.Round(scanSpeedSlider.Value))
+					// settings.ScanSpeed = float32(math.Round(scanSpeedSlider.Value))
 
 					settings.ShowPMCExtracts = showPMCExtractsCheck.Checked
 
@@ -534,6 +536,7 @@ func main() {
 
 }
 
+/*
 func resetZoom(tarmap, player *canvas.Image, containerIcons *fyne.Container, player_coords screenshots.ExtractedData, Window fyne.Window) {
 	// --- Reset map size to original ---
 	origMapWidth := float32(tarmap.Image.Bounds().Dx())
@@ -573,6 +576,7 @@ func resetZoom(tarmap, player *canvas.Image, containerIcons *fyne.Container, pla
 	player.Refresh()
 	containerIcons.Refresh()
 }
+*/
 
 // go build -trimpath -ldflags="-s -w -H=windowsgui" -o "TarkovMapTracker.exe"
 // go build -trimpath -ldflags="-s -w -H=windowsgui" -o "TarkovMapTracker.exe" .\main\TarkovMapTracker
