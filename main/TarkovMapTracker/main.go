@@ -179,6 +179,10 @@ func main() {
 			showPMCExtractsCheck := widget.NewCheck("Show PMC Extracts", func(b bool) {})
 			showPMCExtractsCheck.SetChecked(settings.ShowPMCExtracts)
 
+			// Show PMC Extracts checkbox
+			showSharedExtractsCheck := widget.NewCheck("Show Shared Extracts", func(b bool) {})
+			showSharedExtractsCheck.SetChecked(settings.ShowSharedExtracts)
+
 			// Layout inside dialog
 			content := container.NewVBox(
 				widget.NewLabel("Force Path:"), forcePathEntry,
@@ -190,6 +194,7 @@ func main() {
 				zoomLabel, zoomSlider,
 				// scanSpeedLabel, scanSpeedSlider,
 				showPMCExtractsCheck,
+				showSharedExtractsCheck,
 			)
 
 			contentscroll := container.NewVScroll(content)
@@ -218,6 +223,7 @@ func main() {
 					// settings.ScanSpeed = float32(math.Round(scanSpeedSlider.Value))
 
 					settings.ShowPMCExtracts = showPMCExtractsCheck.Checked
+					settings.ShowSharedExtracts = showSharedExtractsCheck.Checked
 
 					settings.Save()
 				} else {
@@ -255,6 +261,9 @@ func main() {
 
 	if settings.ShowPMCExtracts {
 		icon.ShowPMCExtracts(containerIcons, settings, mapjson[mapName], tarmap)
+	}
+	if settings.ShowSharedExtracts {
+		icon.ShowSharedExtracts(containerIcons, settings, mapjson[mapName], tarmap)
 	}
 
 	player_coords := convert.Player(mapjson[mapName], tarmap, data)
@@ -323,6 +332,9 @@ func main() {
 						if settings.ShowPMCExtracts {
 							icon.ShowPMCExtracts(containerIcons, settings, mapjson[mapName], tarmap)
 						}
+						if settings.ShowSharedExtracts {
+							icon.ShowSharedExtracts(containerIcons, settings, mapjson[mapName], tarmap)
+						}
 
 						containerIcons.Add(player)
 
@@ -371,6 +383,9 @@ func main() {
 						if settings.ShowPMCExtracts {
 							icon.ShowPMCExtracts(containerIcons, settings, mapjson[mapName], tarmap)
 						}
+						if settings.ShowSharedExtracts {
+							icon.ShowSharedExtracts(containerIcons, settings, mapjson[mapName], tarmap)
+						}
 
 						containerIcons.Add(player)
 
@@ -404,6 +419,9 @@ func main() {
 						if settings.ShowPMCExtracts {
 							icon.ShowPMCExtracts(containerIcons, settings, mapjson[mapName], tarmap)
 						}
+						if settings.ShowSharedExtracts {
+							icon.ShowSharedExtracts(containerIcons, settings, mapjson[mapName], tarmap)
+						}
 
 						containerIcons.Add(player)
 
@@ -435,6 +453,9 @@ func main() {
 
 						if settings.ShowPMCExtracts {
 							icon.ShowPMCExtracts(containerIcons, settings, mapjson[mapName], tarmap)
+						}
+						if settings.ShowSharedExtracts {
+							icon.ShowSharedExtracts(containerIcons, settings, mapjson[mapName], tarmap)
 						}
 
 						containerIcons.Add(player)

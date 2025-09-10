@@ -24,7 +24,8 @@ type MapData struct {
 	Zmin int    `json:"zmin"`
 	Zmax int    `json:"zmax"`
 
-	Pmc_Extracts []LocationPoint `json:"pmc_extracts"`
+	Pmc_Extracts    []LocationPoint `json:"pmc_extracts"`
+	Shared_Extracts []LocationPoint `json:"shared_extracts"`
 }
 
 type LocationPoint struct {

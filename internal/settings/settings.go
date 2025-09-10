@@ -17,7 +17,8 @@ type Settings struct {
 	ZoomLevel    float32 `json:"zoom_level"`
 	ScanSpeed    float32 `json:"scan_speed"`
 
-	ShowPMCExtracts bool `json:"show_pmc_extracts"`
+	ShowPMCExtracts    bool `json:"show_pmc_extracts"`
+	ShowSharedExtracts bool `json:"show_shared_extracts"`
 }
 
 func (stgs *Settings) Load() {
@@ -31,8 +32,6 @@ func (stgs *Settings) Load() {
 	if err := json.Unmarshal(data, stgs); err != nil {
 		panic(err)
 	}
-
-	return
 }
 
 // Atomical saving
@@ -73,6 +72,4 @@ func (stgs *Settings) Save() {
 	if err != nil {
 		panic(err)
 	}
-
-	return
 }

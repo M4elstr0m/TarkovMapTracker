@@ -72,3 +72,23 @@ func ShowPMCExtracts(iconContainer *fyne.Container, stgs settings.Settings, mapD
 		iconContainer.Add(extractContainer)
 	}
 }
+
+func ShowSharedExtracts(iconContainer *fyne.Container, stgs settings.Settings, mapData maps.MapData, tarmap *canvas.Image) {
+	extracts := mapData.Shared_Extracts
+
+	for _, extract := range extracts {
+		coords := screenshots.ExtractedData{X: float64(extract.Location[0]), Z: float64(extract.Location[1])}
+		coords = convert.Coordinates(mapData, tarmap, coords)
+
+		extractIcon := Load(stgs, "extract-shared", 0)
+		x, y := float32(coords.X)-float32(stgs.IconSize)/2, float32(coords.Z)-float32(stgs.IconSize)/2
+		extractIcon.Move(fyne.NewPos(x, y))
+
+		text := canvas.NewText(extract.Name, color.RGBA{0, 228, 229, 255})
+		text.TextSize = stgs.IconTextSize
+		text.Move(fyne.NewPos(x-text.MinSize().Width/5, y-25))
+
+		extractContainer := container.NewWithoutLayout(extractIcon, text)
+		iconContainer.Add(extractContainer)
+	}
+}

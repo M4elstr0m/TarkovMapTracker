@@ -8,7 +8,7 @@ import (
 
 // Not secure but enough for now
 
-const CurrentTag string = "v2.0.1"
+const CurrentTag string = "v2.0.2"
 const RepoOwner string = "M4elstr0m"
 const RepoName string = "TarkovMapTracker"
 const RepoLink string = "https://github.com/M4elstr0m/TarkovMapTracker"
