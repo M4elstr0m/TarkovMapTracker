@@ -66,7 +66,7 @@ func ShowPMCExtracts(iconContainer *fyne.Container, stgs settings.Settings, mapD
 
 		text := canvas.NewText(extract.Name, color.RGBA{0, 229, 153, 255})
 		text.TextSize = stgs.IconTextSize
-		text.Move(fyne.NewPos(x, y-25))
+		text.Move(fyne.NewPos(x-text.MinSize().Width/5, y-25))
 
 		extractContainer := container.NewWithoutLayout(extractIcon, text)
 		iconContainer.Add(extractContainer)
