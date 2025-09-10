@@ -95,9 +95,45 @@
         "zmax": 67,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Gate 3",
                 "location": [
-                    
+                    59,
+                    62
+                ]
+            },
+            {
+                "name":"Cellars",
+                "location": [
+                    74,
+                    -29
+                ]
+            },
+            {
+                "name":"Smugglers' Passage",
+                "location": [
+                    48,
+                    -29
+                ]
+            },
+            {
+                "name":"Courtyard Gate",
+                "location": [
+                    23,
+                    69
+                ]
+            },
+            {
+                "name":"Med Tent",
+                "location": [
+                    -18,
+                    -61
+                ]
+            },
+            {
+                "name":"Gate 0",
+                "location": [
+                    -63,
+                    55
                 ]
             }
         ]
@@ -110,9 +146,47 @@
         "zmax": 360,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Police Cordon V-Ex",
                 "location": [
-                    
+                    -20,
+                    115
+                ]
+            },
+            {
+                "name":"Tartowers Sales Office",
+                "location": [
+                    190,
+                    135
+                ]
+            },
+            {
+                "name":"Mira Ave (Flare)",
+                "location": [
+                    59,
+                    62
+                ]
+            }
+        ],
+        "shared_extracts": [
+            {
+                "name":"Emercom Checkpoint",
+                "location": [
+                    150,
+                    -100
+                ]
+            },
+            {
+                "name":"Scav Checkpoint (Co-Op)",
+                "location": [
+                    25,
+                    -80
+                ]
+            },
+            {
+                "name":"Nakatani Basement Stairs",
+                "location": [
+                    -18,
+                    335
                 ]
             }
         ]
