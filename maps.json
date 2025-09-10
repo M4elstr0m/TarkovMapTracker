@@ -379,9 +379,54 @@
         "zmax": 275,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Exit to Woods",
                 "location": [
-                    
+                    35,
+                    -222
+                ]
+            },
+            {
+                "name":"Cliff Descent",
+                "location": [
+                    -10,
+                    210
+                ]
+            },
+            {
+                "name":"D-2",
+                "location": [
+                    -120,
+                    170
+                ]
+            }
+        ],
+        "shared_extracts": [
+            {
+                "name":"Bunker Hermetic Door",
+                "location": [
+                    59,
+                    -190
+                ]
+            },
+            {
+                "name":"Armored Train",
+                "location": [
+                    144,
+                    -146
+                ]
+            },
+            {
+                "name":"Scav Lands (Co-Op)",
+                "location": [
+                    -127,
+                    -144
+                ]
+            },
+            {
+                "name":"Sewer Manhole",
+                "location": [
+                    39,
+                    74
                 ]
             }
         ]
