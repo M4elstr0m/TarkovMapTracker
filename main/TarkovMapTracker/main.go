@@ -265,44 +265,6 @@ func main() {
 
 	timeDisplay := time.TimeDisplay(time.ParseTime(data.Hr, ":", 24))
 
-	// Zoom feature
-	/*
-		if settings.ZoomLevel > 1 && settings.ZoomLevel <= 10 {
-			// Window size (unchanged)
-			winSize := Window.Canvas().Size()
-
-			// --- Scale the map ---
-			mapWidth := float32(tarmap.Size().Width) * float32(settings.ZoomLevel)
-			mapHeight := float32(tarmap.Size().Height) * float32(settings.ZoomLevel)
-			tarmap.Resize(fyne.NewSize(mapWidth, mapHeight))
-
-			// --- Player coordinates (scaled) ---
-			playerX := float32(player_coords.X) * float32(settings.ZoomLevel)
-			playerY := float32(player_coords.Z) * float32(settings.ZoomLevel)
-
-			// --- Centering offset ---
-			centerX := winSize.Width / 2
-			centerY := winSize.Height / 2
-			offsetX := centerX - playerX
-			offsetY := centerY - playerY
-
-			// Move the scaled map so player is centered
-			tarmap.Move(fyne.NewPos(offsetX, offsetY))
-
-			// moves icons
-			for _, obj := range containerIcons.Objects {
-				if c, ok := obj.(*fyne.Container); ok {
-					for _, child := range c.Objects {
-						child.Move(fyne.NewPos(child.Position().X*settings.ZoomLevel+offsetX, child.Position().Y*settings.ZoomLevel+offsetY))
-					}
-				}
-			}
-
-			// Position the player relative to map offset
-			player.Move(fyne.NewPos(playerX+offsetX, playerY+offsetY))
-		}
-	*/
-
 	// end of must repeat every 30 sec
 
 	mapLayer := container.NewWithoutLayout(tarmap)
