@@ -199,9 +199,47 @@
         "zmax": 453,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Power Station V-Ex",
                 "location": [
-                    
+                    -255,
+                    -370
+                ]
+            },
+            {
+                "name":"Hole in the Fence",
+                "location": [
+                    -220,
+                    -37
+                ]
+            },
+            {
+                "name":"Saferoom Exfil",
+                "location": [
+                    -48,
+                    42
+                ]
+            }
+        ],
+        "shared_extracts": [
+            {
+                "name":"Railway Exfil",
+                "location": [
+                    470,
+                    -434
+                ]
+            },
+            {
+                "name":"Emercom Checkpoint",
+                "location": [
+                    -323,
+                    266
+                ]
+            },
+            {
+                "name":"Scav Camp (Co-Op)",
+                "location": [
+                    277,
+                    -32
                 ]
             }
         ]
@@ -214,9 +252,54 @@
         "zmax": -193,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Parking Gate",
                 "location": [
-                    
+                    -230,
+                    -430
+                ]
+            },
+            {
+                "name":"Ventilation Shaft",
+                "location": [
+                    -145,
+                    -396
+                ]
+            },
+            {
+                "name":"Hangar Gate",
+                "location": [
+                    -170,
+                    -245
+                ]
+            },
+            {
+                "name":"Sewage Conduit",
+                "location": [
+                    -122,
+                    -258
+                ]
+            }
+        ],
+        "shared_extracts": [
+            {
+                "name":"Main Elevator",
+                "location": [
+                    -280,
+                    -330
+                ]
+            },
+            {
+                "name":"Cargo Elevator",
+                "location": [
+                    -112,
+                    -410
+                ]
+            },
+            {
+                "name":"Medical Block Elevator",
+                "location": [
+                    -112,
+                    -343
                 ]
             }
         ]
@@ -229,9 +312,61 @@
         "zmax": 725,
         "pmc_extracts": [
             {
-                "name":"",
+                "name":"Southern Road",
                 "location": [
-                    
+                    -300,
+                    420
+                ]
+            },
+            {
+                "name":"Mountain Pass",
+                "location": [
+                    -176,
+                    -9
+                ]
+            },
+            {
+                "name":"Path to Shoreline",
+                "location": [
+                    -363,
+                    -124
+                ]
+            },
+            {
+                "name":"Passage by the Lake",
+                "location": [
+                    -365,
+                    -555
+                ]
+            },
+            {
+                "name":"Road to Military Base V-Ex",
+                "location": [
+                    -330,
+                    -790
+                ]
+            },
+            {
+                "name":"Northern Checkpoint",
+                "location": [
+                    110,
+                    -990
+                ]
+            }
+        ],
+        "shared_extracts": [
+            {
+                "name":"Armored Train",
+                "location": [
+                    10,
+                    -875
+                ]
+            },
+            {
+                "name":"Side Tunnel (Co-Op)",
+                "location": [
+                    -75,
+                    -310
                 ]
             }
         ]
