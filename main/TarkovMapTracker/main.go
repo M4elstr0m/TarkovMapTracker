@@ -498,47 +498,5 @@ func main() {
 
 }
 
-/*
-func resetZoom(tarmap, player *canvas.Image, containerIcons *fyne.Container, player_coords screenshots.ExtractedData, Window fyne.Window) {
-	// --- Reset map size to original ---
-	origMapWidth := float32(tarmap.Image.Bounds().Dx())
-	origMapHeight := float32(tarmap.Image.Bounds().Dy())
-	tarmap.Resize(fyne.NewSize(origMapWidth, origMapHeight))
-
-	// --- Window size ---
-	winSize := Window.Canvas().Size()
-
-	// --- Player coordinates ---
-	playerX := float32(player_coords.X)
-	playerY := float32(player_coords.Z)
-
-	// --- Centering offset ---
-	centerX := winSize.Width / 2
-	centerY := winSize.Height / 2
-	offsetX := centerX - playerX
-	offsetY := centerY - playerY
-
-	// Move the map to center
-	tarmap.Move(fyne.NewPos(offsetX, offsetY))
-
-	// Reset icon positions
-	for _, obj := range containerIcons.Objects {
-		if c, ok := obj.(*fyne.Container); ok {
-			for _, child := range c.Objects {
-				child.Move(fyne.NewPos(child.Position().X-offsetX, child.Position().Y-offsetY))
-			}
-		}
-	}
-
-	// Reset player position
-	player.Move(fyne.NewPos(playerX+offsetX, playerY+offsetY))
-
-	// Refresh canvas to apply changes
-	tarmap.Refresh()
-	player.Refresh()
-	containerIcons.Refresh()
-}
-*/
-
 // go build -trimpath -ldflags="-s -w -H=windowsgui" -o "TarkovMapTracker.exe"
 // go build -trimpath -ldflags="-s -w -H=windowsgui" -o "TarkovMapTracker.exe" .\main\TarkovMapTracker
