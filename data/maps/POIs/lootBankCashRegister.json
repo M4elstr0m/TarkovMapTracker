@@ -1,0 +1,18 @@
+{
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    65.961,
+                                                    233.0485
+                                                ],
+                                "name":  "bankcashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    67.778,
+                                                    233.0485
+                                                ],
+                                "name":  "bankcashregister"
+                            }
+                        ]
+}

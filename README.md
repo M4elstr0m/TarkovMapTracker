@@ -1,171 +1,87 @@
-## <h1 align="center">🧭 Tarkov Map Tracker by M4elstr0m</h1>
-<p align="center">Watch your realtime Escape From Tarkov in-game location 🗺️</p>
+# Welcome to Your New Wails3 Project
 
-<div align="center">
+Congratulations on generating your Wails3 application! This README will guide you through the next steps to get your project up and running.
 
-![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=M4elstr0m.TarkovMapTracker&left_text=Visitors&right_color=orange) ![GitHub Repo stars](https://img.shields.io/github/stars/M4elstr0m/TarkovMapTracker)
- ![Static Badge](https://img.shields.io/badge/License-CC_BY--NC--ND_4.0-lightgrey) ![Static Badge](https://img.shields.io/badge/Size-43_Mo-green) ![Static Badge](https://img.shields.io/badge/Languages-1-blue) ![Static Badge](https://img.shields.io/badge/Platform-Windows-red)
+## Getting Started
 
-<!-- ![Github All Releases](https://img.shields.io/github/downloads/M4elstr0m/TarkovMapTracker/total.svg) -->
+1. Navigate to your project directory in the terminal.
 
-</div>
+2. To run your application in development mode, use the following command:
 
-<div align="center">
-  <!-- social preview (when sharing this repo)
-  <img src='https://repository-images.githubusercontent.com/822545180/b541e06a-a1ca-4e8c-8104-d6867d34d42c' alt="social media preview banner" style="width:60%; height: auto; display: inline-block; border: 2px solid #000; border-radius: 15px; padding: 0px; background-color: #fff;" >
-  -->
+   ```sh
+   wails3 dev
+   ```
 
-  <img src='https://raw.githubusercontent.com/M4elstr0m/TarkovMapTracker/main/assets/icons/app.png' alt="Icon of the Tarkov Map Tracker" style="width:50%; height: auto">
-</div>
+   This will start your application and enable hot-reloading for both frontend and backend changes.
 
-<ins>**Languages:**</ins>
+3. To build your application for production, use:
 
-<div>
+   ```sh
+   wails3 build
+   ```
 
-[![English](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/GB.svg)](.)
-<!--
-[![Français](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FR.svg)](README.fr.md)
-[![Russian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/RU.svg)](README.ru.md)
--->
-</div>
+   This will create a production-ready executable in the `build` directory.
 
----
+## Exploring Wails3 Features
 
-## <p align="center">Please [star](https://github.com/M4elstr0m/TarkovMapTracker/stargazers) this repository if you find it useful ⭐</p>
+Now that you have your project set up, it's time to explore the features that Wails3 offers:
 
-<h6>
+1. **Check out the examples**: The best way to learn is by example. Visit the `examples` directory in the `v3/examples` directory to see various sample applications.
 
-**Tarkov Map Tracker** is designed to help beginners to find themselves on the huge maps of <a href="https://www.escapefromtarkov.com/">Escape From Tarkov</a>
+2. **Run an example**: To run any of the examples, navigate to the example's directory and use:
 
-</h6>
-<h6>
+   ```sh
+   go run .
+   ```
 
-Do not hesitate to reach me, using the links on <a href="https://github.com/M4elstr0m/">my profile</a>
+   Note: Some examples may be under development during the alpha phase.
 
-</h6>
+3. **Explore the documentation**: Visit the [Wails3 documentation](https://v3.wails.io/) for in-depth guides and API references.
 
-## ⚠️ <ins>Disclaimer</ins>
+4. **Join the community**: Have questions or want to share your progress? Join the [Wails Discord](https://discord.gg/JDdSxwjhGf) or visit the [Wails discussions on GitHub](https://github.com/wailsapp/wails/discussions).
 
-**What this app can't do:**
-- Access location of in-game elements such as loot or enemies
-- Modify your own in-game location
+## Project Structure
 
-**This is not a cheat since it only uses external stuff of the game, but use this software at your own risk. If there is a rule about this in the future please contact me ⚠️ <ins>Still, I am not responsible of any loss**</ins><br>
+Take a moment to familiarize yourself with your project structure:
 
-## 📦 Installation
+- `frontend/`: Contains your frontend code (HTML, CSS, JavaScript/TypeScript)
+- `main.go`: The entry point of your Go backend
+- `app.go`: Define your application structure and methods here
+- `wails.json`: Configuration file for your Wails project
 
-Download the [latest](https://github.com/M4elstr0m/TarkovMapTracker/releases/latest) TarkovMapTracker version from the [releases tab](https://github.com/M4elstr0m/TarkovMapTracker/releases)
+## Next Steps
 
-Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTracker/releases/latest) to see what's new!
+1. Modify the frontend in the `frontend/` directory to create your desired UI.
+2. Add backend functionality in `main.go`.
+3. Use `wails3 dev` to see your changes in real-time.
+4. When ready, build your application with `wails3 build`.
 
-## 📚 Usage
-Just extract the archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
+Happy coding with Wails3! If you encounter any issues or have questions, don't hesitate to consult the documentation or reach out to the Wails community.
 
-<br>
+https://github.com/the-hideout/tarkov-dev-svg-maps
+https://api.tarkov.dev/
+To get map data
 
-To display your position correctly, you will have to select among the maps the one you are going to play. To do so, simply press the **Maps** button. Then take an in-game screenshots (using the EFT game hotkey), and that's all!
+{
+  maps {
+    name
+    extracts {
+      position {
+        x
+        z
+      }
+      faction
+      name
+    }
+    transits {
+      position {
+        x
+        z
+      }
+      description
+    }
+  }
+}
 
-<br>
-
-<div align="center">
-<img src='https://github.com/user-attachments/assets/68742bc5-2924-4515-ba2c-a80d38b4e393' alt="v2.0.0 Version Screenshot" style="width:50%; height: 50%">
-<br>
-<figure><i>Screenshot of the main window of the TarkovMapTracker v2.0.0</i></figure>
-</div>
-
-## 🛠️ Settings
-
-<details>
-<summary><h3>Force Path</h3></summary>
-
-This settings allows you to overwrite the default EFT's screenshots path (`C:\Users\USERNAME\Documents\Escape from Tarkov`) with a new path. For example if your screenshots are on your Desktop you should put fill this entry with: `C:/Users/USERNAME/Desktop`
-
-Do not input quotes (`"` or `'`), the software handles it automatically.
-
-This feature was implemented as a fix for [this issue](https://github.com/M4elstr0m/TarkovMapTracker/discussions/2).
-
-</details>
-
-<details>
-<summary><h3>Theme</h3></summary>
-
-This settings allows you to choose your own color scheme for this app. In the [v1.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v1.0.0) users were not able to change to something else than the "Dark" theme.
-
-I may add more themes if requested. 
-
-</details>
-
-<details>
-<summary><h3>Map Size</h3></summary>
-
-This settings allows you to resize the map in pixels unit, therefore the whole window. Do not scale it bigger than your monitor :)
-</details>
-
-<details>
-<summary><h3>Icons Size</h3></summary>
-
-These settings allows you to change icons size, like the player or the extracts. I suggest you only to only change player's size if needed but not the others.
-
-</details>
-
-<details>
-<summary><h3>Zoom Level</h3></summary>
-
-This settings allows you to zoom-in on your player. This also centers the player at the middle of the screen.
-
-This feature was requested [here](https://github.com/M4elstr0m/TarkovMapTracker/discussions/3)
-
-</details>
-
-<details>
-<summary><h3>Scan Speed</h3></summary>
-
-This settings allows you to change the frequency of window's refresh (if a new position appeared). `60` means that the window will be refreshed each second.
-
-</details>
-
-<details>
-<summary><h3>Show Icons Checkmarks</h3></summary>
-
-This settings allows you to display, or not, a category of icons on the map (like extracts, possible loot location). This is greatly inspired by Tarkov.dev
-
-</details>
-
-<br>
-
-<div align="center">
-<img alt="v2.0.0 Version Settings Panel" src="https://github.com/user-attachments/assets/990228f7-bc3c-4493-9de0-6b1ffd53c4e5" style="width:20%; height:20%"/>
- <br>
-<figure><i>Screenshot of the settings panel of the TarkovMapTracker v2.0.0</i></figure>
-</div>
-
-## 🖥️ Platforms
-This software is only for **Windows** and is only helpful when you have Escape From Tarkov installed on your computer
-
-## 🚧 Known Issues
-<!-- 🚧✅ --->
-
-Don't hesitate to post an issue!
-
-## 🗺️ Roadmap
-
-You can see every changelogs in the [releases](https://github.com/M4elstr0m/TarkovMapTracker/releases) tab
-
-- [x] Initial project setup [v1.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v1.0.0)
-- [x] Complete overhaul and QoL improvements [v2.0.0](https://github.com/M4elstr0m/TarkovMapTracker/releases/tag/v2.0.0)
-- [x] Add more points of interest in each map (such as extracts)
-- [ ] A UI Panel to place custom point of interest on maps (such as quests)
-- [ ] Github's Social Preview update 
-- [ ] Tutorial/Showcase footage
-- [ ] Keybind to zoom-in without opening the Settings panel
-- [ ] Source code refactoring
-- [ ] Open Source maybe?!
-- [ ] Who knows!
-
-## 🗒️ Credits
-<a href="https://www.escapefromtarkov.com/">Escape From Tarkov</a>: this software has been made for this game after all
-<a href="https://tarkov.dev">Tarkov.dev</a> and <a href="https://github.com/Shebuka">Shebuka</a>: for the maps used in this software and their help to check for potential copyright issues
-This software has been created using the following Golang modules: ```fyne/v2```, ```disintegration/imaging```, ```pkg/browser```
-
-<div align="center"><img src="https://media.tenor.com/TCMWkxIkF9IAAAAi/dancing-gopher.gif"></div>
-<div align="center"><b>This is Golang.</b></div>
+wails3 dev
+wails3 build

@@ -1,0 +1,345 @@
+{
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          139.0972,
+                                          -729.2941
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -542.6853,
+                                          -201.209839
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          289.470367,
+                                          -510.597961
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          309.532867,
+                                          -457.436584
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -202.029327,
+                                          203.53
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -177.977188,
+                                          253.780441
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -179.214844,
+                                          232.413361
+                                      ],
+                      "name":  "rationsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -192.634537,
+                                          221.914886
+                                      ],
+                      "name":  "rationsupplycrate"
+                  }
+              ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -30.4993744,
+                                                    317.430481
+                                                ],
+                                "name":  "rationsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -81.05666,
+                                                    346.148773
+                                                ],
+                                "name":  "rationsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -223.355347,
+                                                    245.8598
+                                                ],
+                                "name":  "rationsupplycrate"
+                            }
+                        ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            197.741119,
+                                            -101.102554
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            198.780029,
+                                            -102.970215
+                                        ],
+                        "name":  "rationsupplycrate"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               383.00708,
+                                               556.8701
+                                           ],
+                           "name":  "rationsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -123.364059,
+                                               -861.9347
+                                           ],
+                           "name":  "rationsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -109.336166,
+                                               -883.733154
+                                           ],
+                           "name":  "rationsupplycrate"
+                       }
+                   ],
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -595.323547,
+                                              -179.493683
+                                          ],
+                          "name":  "rationsupplycrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -613.2644,
+                                              -176.072662
+                                          ],
+                          "name":  "rationsupplycrate"
+                      }
+                  ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            228.311356,
+                                            -52.5020027
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            78.7841949,
+                                            -130.6369
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -114.163582,
+                                            28.4254227
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            70.06889,
+                                            -136.668228
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -149.558243,
+                                            -27.6789017
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -114.165627,
+                                            -15.3390455
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            48.8924179,
+                                            -189.224762
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            54.0995636,
+                                            -190.58519
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            82.4677,
+                                            -131.612686
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            80.42121,
+                                            -135.0366
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            88.37404,
+                                            -77.794136
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            85.79839,
+                                            -82.45365
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            73.07207,
+                                            -139.852356
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            68.02147,
+                                            -143.792267
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            60.0092468,
+                                            -147.356979
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            61.6376152,
+                                            -144.874481
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            69.9785156,
+                                            -139.617584
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -112.042923,
+                                            27.2850418
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -111.641808,
+                                            22.70399
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            50.45835,
+                                            -71.88048
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            60.0254822,
+                                            -75.21385
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -118.435867,
+                                            46.57653
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -112.561363,
+                                            43.8522263
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -133.118546,
+                                            -31.8272285
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -135.414185,
+                                            -29.9110088
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            86.7926559,
+                                            -93.140274
+                                        ],
+                        "name":  "rationsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            93.7537842,
+                                            -85.70262
+                                        ],
+                        "name":  "rationsupplycrate"
+                    }
+                ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  122.281052,
+                                                  144.039856
+                                              ],
+                              "name":  "rationsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  121.028595,
+                                                  137.8912
+                                              ],
+                              "name":  "rationsupplycrate"
+                          }
+                      ]
+}

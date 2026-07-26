@@ -1,0 +1,57 @@
+package client
+
+import (
+	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/version"
+	"github.com/wailsapp/wails/v3/pkg/application"
+)
+
+type App struct{}
+
+type VersionInfo struct {
+	IsLatest    bool   `json:"is_latest"`
+	CurrentTag  string `json:"current_tag"`
+	LatestTag   string `json:"latest_tag"`
+	ReleaseBody string `json:"body"`
+}
+
+func (a *App) GetVersionInfo() VersionInfo {
+	r, err := version.GetLatestRelease()
+	if err != nil {
+		return VersionInfo{
+			IsLatest:    false,
+			CurrentTag:  version.CurrentTag,
+			LatestTag:   "?",
+			ReleaseBody: "Error fetching latest version data.",
+		}
+	}
+
+	return VersionInfo{
+		IsLatest:    version.IsLatestVersion(r),
+		CurrentTag:  version.CurrentTag,
+		LatestTag:   r.TagName,
+		ReleaseBody: r.Body,
+	}
+}
+
+func (a *App) OpenGitHubInBrowser() {
+	utils.OpenURL(version.RepoLink)
+}
+
+func (a *App) OpenURL(url string) {
+	utils.OpenURL(url)
+}
+
+func (a *App) OpenScreenshotsFolder() {
+	utils.OpenExplorer(config.Current.ScreenshotsPath)
+}
+
+func (a *App) OpenLogsFolder() {
+	utils.OpenExplorer(config.AppDataFolder)
+}
+
+func (a *App) ShutdownApp() {
+	app := application.Get()
+	app.Quit()
+}

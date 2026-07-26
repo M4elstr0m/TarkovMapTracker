@@ -1,0 +1,106 @@
+{
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  79.82588,
+                                                  242.33963
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  80.5135345,
+                                                  81.70165
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  79.63353,
+                                                  107.287682
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  74.83217,
+                                                  91.8819962
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  234.438126,
+                                                  62.4971
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  44.65702,
+                                                  150.05304
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  29.564785,
+                                                  8.718109
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  51.836998,
+                                                  -54.6975327
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  61.65975,
+                                                  89.4429855
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  147.49707,
+                                                  -95.24186
+                                              ],
+                              "name":  "civilianbody"
+                          },
+                          {
+                              "coordinates":  [
+                                                  175.599411,
+                                                  -10.8448105
+                                              ],
+                              "name":  "civilianbody"
+                          }
+                      ],
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          -201.749512,
+                                          232.528412
+                                      ],
+                      "name":  "civilianbody"
+                  },
+                  {
+                      "coordinates":  [
+                                          -205.951965,
+                                          222.4184
+                                      ],
+                      "name":  "civilianbody"
+                  }
+              ],
+    "labs":  [
+                   {
+                       "coordinates":  [
+                                           -114.83699,
+                                           -430.366
+                                       ],
+                       "name":  "civilianbody"
+                   }
+               ]
+}

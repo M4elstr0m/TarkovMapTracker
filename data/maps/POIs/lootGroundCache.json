@@ -1,0 +1,775 @@
+{
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          197.82901,
+                                          53.7150269
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          235.643463,
+                                          295.008636
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -314.127,
+                                          -51.3580322
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -314.758484,
+                                          136.44342
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          232.593048,
+                                          58.474
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -335.727,
+                                          -418.1706
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -422.241974,
+                                          -509.887634
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -602.153931,
+                                          -239.978577
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -176.0753,
+                                          -414.846375
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -41.73297,
+                                          -344.49762
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -149.044983,
+                                          -583.79364
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          80.00101,
+                                          -475.3416
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          296.644562,
+                                          -746.5369
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          385.350983,
+                                          -417.460632
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          185.711578,
+                                          -797.978943
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          485.812042,
+                                          -156.819611
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          160.622833,
+                                          -577.408142
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -522.738037,
+                                          38.537384
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -7.436981,
+                                          -588.244568
+                                      ],
+                      "name":  "groundcache"
+                  },
+                  {
+                      "coordinates":  [
+                                          -215.207977,
+                                          -397.16864
+                                      ],
+                      "name":  "groundcache"
+                  }
+              ],
+    "interchange":  [
+                        {
+                            "coordinates":  [
+                                                31.064,
+                                                330.852
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                82.818,
+                                                356.873
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                113.385,
+                                                355.688
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                129.111,
+                                                310.563
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                117.665,
+                                                367.982
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                165.042,
+                                                375.12
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                197.643,
+                                                358.037
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                236.606,
+                                                358.325
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -123.979912,
+                                                238.488
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -98.775,
+                                                264.885
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -61.399,
+                                                297.325
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -47.306,
+                                                231.468
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -252.486725,
+                                                -256.05014
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -254.516,
+                                                -309.241
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -227.75,
+                                                -389.235
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -215.076,
+                                                -283.032
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                339.125641,
+                                                -158.080765
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                307.04,
+                                                -229.308
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                344.23,
+                                                -266.361
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                378.662,
+                                                -228.832
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                496.411,
+                                                -250.487
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                484.71,
+                                                -291
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                497.674,
+                                                -326.421
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                427.399,
+                                                -299.107
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                161.8909,
+                                                -266.850677
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                118.237,
+                                                -272.071
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                119.292,
+                                                -198.215
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                217.653,
+                                                -138.706
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                69.398,
+                                                298.609
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                10.571,
+                                                301.892
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -13.055,
+                                                258.497
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -85.896,
+                                                221.214
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                66.9327,
+                                                -396.7644
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                -2.216,
+                                                -379.478
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                64.714,
+                                                -341.047
+                                            ],
+                            "name":  "groundcache"
+                        },
+                        {
+                            "coordinates":  [
+                                                88.823,
+                                                -370.011
+                                            ],
+                            "name":  "groundcache"
+                        }
+                    ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            277.826,
+                                            72.766
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            428.027466,
+                                            -10.7794647
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            560.603,
+                                            115.131
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            554.848,
+                                            192.654
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            607.301636,
+                                            -37.1151123
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            670.25,
+                                            -47.57
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            656.736,
+                                            -149.654
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            -40.483,
+                                            -76.69699
+                                        ],
+                        "name":  "groundcache"
+                    },
+                    {
+                        "coordinates":  [
+                                            184.295,
+                                            -227.100983
+                                        ],
+                        "name":  "groundcache"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               74.466,
+                                               389.256958
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -88.366,
+                                               423.068
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -103.136116,
+                                               -955.653137
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -310.73,
+                                               -644.725
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -313.59,
+                                               -540.652
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -453.840027,
+                                               -388.36
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               150.482254,
+                                               -693.401062
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               59.3379974,
+                                               -276.623
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -180.997,
+                                               446.219
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -9.281006,
+                                               584.6279
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               71.85899,
+                                               35.65503
+                                           ],
+                           "name":  "groundcache"
+                       },
+                       {
+                           "coordinates":  [
+                                               -165.0594,
+                                               257.00647
+                                           ],
+                           "name":  "groundcache"
+                       }
+                   ],
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -471.1435,
+                                              398.8624
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -718.889465,
+                                              255.646408
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -1008.87408,
+                                              354.334045
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -788.512,
+                                              210.177841
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -912.255432,
+                                              127.120041
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -640.7978,
+                                              23.605072
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -354.39,
+                                              188.041016
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -153.034988,
+                                              75.11401
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              349.05127,
+                                              -115.500092
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              420.52655,
+                                              58.71042
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              166.894852,
+                                              -102.224121
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -71.88298,
+                                              -374.13797
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -176.778,
+                                              -365.897
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -414.921448,
+                                              -373.61264
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -750.2575,
+                                              3.7572937
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              305.248535,
+                                              134.35611
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              142.83,
+                                              190.331009
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -546.869446,
+                                              -340.7596
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -671.323669,
+                                              382.47226
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -288.09552,
+                                              348.9124
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -238.803482,
+                                              245.340942
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -456.9317,
+                                              291.993866
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -899.033,
+                                              335.616577
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -565.5281,
+                                              151.424255
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -440.3764,
+                                              103.700195
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -405.219482,
+                                              -184.3906
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -69.6804657,
+                                              285.5014
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              322.084351,
+                                              274.5868
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -34.0384674,
+                                              71.07941
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -295.9225,
+                                              -253.366608
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -954.1695,
+                                              267.503418
+                                          ],
+                          "name":  "groundcache"
+                      },
+                      {
+                          "coordinates":  [
+                                              -276.879028,
+                                              76.2428
+                                          ],
+                          "name":  "groundcache"
+                      }
+                  ]
+}

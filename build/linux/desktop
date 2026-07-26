@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Name=My Product
+Comment=A devTarkovMapTracker application
+# The Exec line includes %u to pass the URL to the application
+Exec=/usr/local/bin/devtarkovmaptracker.exe %u
+Terminal=false
+Type=Application
+Icon=devtarkovmaptracker.exe
+Categories=Utility;
+StartupWMClass=devtarkovmaptracker.exe
+
+ 

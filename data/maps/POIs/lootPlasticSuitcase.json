@@ -1,0 +1,455 @@
+{
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -324.819763,
+                                              -77.7373657
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -650.4528,
+                                              -218.049408
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -654.557434,
+                                              -229.358856
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -628.9228,
+                                              -232.281525
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -605.096863,
+                                              -170.666321
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -915.875061,
+                                              256.1025
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -931.54364,
+                                              287.66
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -523.466,
+                                              -353.8862
+                                          ],
+                          "name":  "plasticsuitcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              221.350266,
+                                              -162.596985
+                                          ],
+                          "name":  "plasticsuitcase"
+                      }
+                  ],
+    "interchange":  [
+                        {
+                            "coordinates":  [
+                                                165.2966,
+                                                136.843277
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                178.557846,
+                                                24.009985
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                166.14563,
+                                                88.9443
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                153.36348,
+                                                43.34418
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                110.578293,
+                                                -137.788071
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                108.409935,
+                                                154.041229
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                278.725159,
+                                                72.97958
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                244.260162,
+                                                208.527908
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                275.506744,
+                                                -99.0130539
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                250.654068,
+                                                11.6683292
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                260.8376,
+                                                202.49791
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                275.1806,
+                                                -382.566071
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                253.674591,
+                                                8.679923
+                                            ],
+                            "name":  "plasticsuitcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                265.147552,
+                                                347.628174
+                                            ],
+                            "name":  "plasticsuitcase"
+                        }
+                    ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  175.877,
+                                                  12.4037781
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  191.036942,
+                                                  100.784889
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  183.467987,
+                                                  -8.171883
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  193.637314,
+                                                  103.124832
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -29.8643417,
+                                                  31.0687637
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -45.04013,
+                                                  44.009552
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -19.9933014,
+                                                  -26.7181244
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -25.4580688,
+                                                  -0.6469574
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -22.69133,
+                                                  56.9218559
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -31.020462,
+                                                  27.0169983
+                                              ],
+                              "name":  "plasticsuitcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -31.75856,
+                                                  35.0340042
+                                              ],
+                              "name":  "plasticsuitcase"
+                          }
+                      ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               6.92951965,
+                                               277.563
+                                           ],
+                           "name":  "plasticsuitcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -7.146042,
+                                               275.3656
+                                           ],
+                           "name":  "plasticsuitcase"
+                       }
+                   ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    56.5513153,
+                                                    -135.049377
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    61.5076637,
+                                                    -138.68779
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -69.9172,
+                                                    65.35402
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -88.60966,
+                                                    70.0338745
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -93.60044,
+                                                    123.289207
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -93.1208344,
+                                                    125.240974
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -127.5009,
+                                                    68.80687
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -22.6833267,
+                                                    67.44202
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -88.1358948,
+                                                    128.167313
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -57.29825,
+                                                    91.21305
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -36.7476654,
+                                                    168.228485
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -151.514359,
+                                                    256.486572
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -151.746552,
+                                                    242.289276
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -82.07708,
+                                                    414.576355
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -6.76046,
+                                                    415.134521
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    169.135117,
+                                                    44.21154
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    166.753662,
+                                                    45.0678253
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    214.446564,
+                                                    169.647217
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    157.010712,
+                                                    190.4903
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    48.190464,
+                                                    149.9121
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    262.290344,
+                                                    395.817139
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    247.492416,
+                                                    405.799438
+                                                ],
+                                "name":  "plasticsuitcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    264.5674,
+                                                    381.600464
+                                                ],
+                                "name":  "plasticsuitcase"
+                            }
+                        ],
+    "labs":  [
+                   {
+                       "coordinates":  [
+                                           -257.819519,
+                                           -368.886749
+                                       ],
+                       "name":  "plasticsuitcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -249.7874,
+                                           -359.648346
+                                       ],
+                       "name":  "plasticsuitcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -233.670517,
+                                           -323.211151
+                                       ],
+                       "name":  "plasticsuitcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -231.065781,
+                                           -355.796448
+                                       ],
+                       "name":  "plasticsuitcase"
+                   }
+               ]
+}

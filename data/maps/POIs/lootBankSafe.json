@@ -1,0 +1,34 @@
+{
+    "factory":  [
+                    {
+                        "coordinates":  [
+                                            -23.7311745,
+                                            46.6397858
+                                        ],
+                        "name":  "banksafe"
+                    },
+                    {
+                        "coordinates":  [
+                                            -20.8287239,
+                                            48.518734
+                                        ],
+                        "name":  "banksafe"
+                    }
+                ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    69.24284,
+                                                    232.872589
+                                                ],
+                                "name":  "banksafe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    67.34284,
+                                                    232.872589
+                                                ],
+                                "name":  "banksafe"
+                            }
+                        ]
+}

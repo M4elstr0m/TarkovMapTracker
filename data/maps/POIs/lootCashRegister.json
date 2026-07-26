@@ -1,0 +1,1612 @@
+{
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -347.478882,
+                                              513.795654
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -121.599167,
+                                              -18.2015076
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -192.07579,
+                                              377.349121
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              405.5979,
+                                              100.99353
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -251.614273,
+                                              -142.210052
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -260.948,
+                                              -34.15146
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -319.688782,
+                                              484.076752
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              396.12,
+                                              137.6016
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -190.218521,
+                                              376.8486
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -239.054,
+                                              -142.215485
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              405.1834,
+                                              99.2470245
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -267.7392,
+                                              -142.2457
+                                          ],
+                          "name":  "cashregister"
+                      },
+                      {
+                          "coordinates":  [
+                                              -188.718826,
+                                              376.468933
+                                          ],
+                          "name":  "cashregister"
+                      }
+                  ],
+    "interchange":  [
+                        {
+                            "coordinates":  [
+                                                66.80673,
+                                                11.3500013
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -30.2141151,
+                                                -81.75656
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                97.3931351,
+                                                -89.36079
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                36.61355,
+                                                -71.83396
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                65.948,
+                                                43.5956841
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -98.704
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                68.45382,
+                                                -131.054291
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -27.4120026,
+                                                -101.593
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                66.39205,
+                                                -86.73896
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                60.6179848,
+                                                43.5956841
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                98.11862,
+                                                -152.523132
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -21.013,
+                                                -27.6050014
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -14.5850849,
+                                                -98.86226
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                68.47073,
+                                                11.3500013
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                97.35689,
+                                                45.223
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                74.56418,
+                                                -159.066574
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                95.7336,
+                                                -128.6646
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                69.987,
+                                                11.3500013
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.41218,
+                                                -26.159193
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                16.6429958,
+                                                -30.9230042
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -32.25999,
+                                                -7.44205761
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -15.8295641,
+                                                -98.8788
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -57.0515823,
+                                                -100.4599
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                57.9926529,
+                                                -34.2593956
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -89.228,
+                                                37.6970444
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -16.0420265,
+                                                -18.477
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                36.3583832,
+                                                -69.8682861
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                68.10306,
+                                                -258.82196
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -97.37299
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                94.0307,
+                                                18.919
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -30.2141151,
+                                                -88.22456
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                22.003624,
+                                                -151.64534
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                80.77603,
+                                                -294.292
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -12.9537773,
+                                                -138.376678
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                68.07676,
+                                                -257.210419
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -30.847,
+                                                -24.2110023
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -95.94699
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                94.00032,
+                                                17.2553139
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                78.97584,
+                                                -294.297638
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                36.3005066,
+                                                -73.44863
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -28.9099884,
+                                                -101.593
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -89.228,
+                                                32.8160324
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -87.53999
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.457,
+                                                -29.4480019
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -95.88899,
+                                                31.5300369
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -30.5650024,
+                                                -101.593
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -32.3350067,
+                                                -101.593
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -89.33399
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.515,
+                                                -22.1000023
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -91.29
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.515,
+                                                -19.7700024
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -30.07106,
+                                                -7.448985
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.515,
+                                                -9.231002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -83.05
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.515,
+                                                -10.2190008
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                47.878006,
+                                                -15.45198
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -81.0939941
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.515,
+                                                -11.1920042
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                76.40201,
+                                                -79.2999954
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.6221828,
+                                                -256.030029
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.5921783,
+                                                -256.549042
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.6221828,
+                                                -249.37999
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.5921783,
+                                                -249.899017
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.62219,
+                                                -242.510971
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.592186,
+                                                -243.03
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.62219,
+                                                -235.93602
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.592186,
+                                                -236.455048
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.62219,
+                                                -229.114
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.592186,
+                                                -229.633026
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.62219,
+                                                -222.498978
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.592186,
+                                                -223.018
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.62219,
+                                                -215.786942
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.592186,
+                                                -216.305969
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.6221828,
+                                                -262.87
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.5921783,
+                                                -263.389
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.6221828,
+                                                -269.569946
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.5921783,
+                                                -270.088959
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                24.6221828,
+                                                -276.300049
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                26.5921783,
+                                                -276.819061
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -80.73459,
+                                                -68.17702
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -92.362114,
+                                                -104.179
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.62959,
+                                                9.555013
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -87.5038452,
+                                                -49.0153542
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.70695,
+                                                -50.30275
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -84.3212,
+                                                -66.45119
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -82.89711,
+                                                -72.61372
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.40048,
+                                                -95.97089
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -82.9019852,
+                                                -108.0699
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.26354,
+                                                -122.391174
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.40048,
+                                                -98.66789
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.40048,
+                                                -101.475891
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -84.3846,
+                                                -126.089035
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.40048,
+                                                -104.292892
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -18.1169949
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.62959,
+                                                7.08700657
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.86401,
+                                                -118.549377
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.62959,
+                                                4.674012
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -84.46201,
+                                                -124.023407
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.62959,
+                                                2.1070106
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.62959,
+                                                -0.466994464
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -15.6399975
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -20.4
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -22.876997
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -32.6340027
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -30.1569958
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -25.3969936
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -83.51459,
+                                                -27.873991
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                25.5200043,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                25.0009174,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                6.55998325,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                6.04089642,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                15.9400492,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                15.4209623,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -22.0699,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -22.5889874,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -40.5799065,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -41.09899,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -31.4499626,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -31.96905,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -12.4899435,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -13.00903,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -49.9599724,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -50.4790573,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -3.10987759,
+                                                99.57
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                -3.62896442,
+                                                97.60002
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                51.8855133,
+                                                -13.3815708
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                51.8855133,
+                                                -14.4775715
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                88.27148,
+                                                -55.361
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                94.6577454,
+                                                34.75051
+                                            ],
+                            "name":  "cashregister"
+                        },
+                        {
+                            "coordinates":  [
+                                                92.90279,
+                                                34.72861
+                                            ],
+                            "name":  "cashregister"
+                        }
+                    ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            417.2687,
+                                            31.18905
+                                        ],
+                        "name":  "cashregister"
+                    },
+                    {
+                        "coordinates":  [
+                                            416.6318,
+                                            25.85398
+                                        ],
+                        "name":  "cashregister"
+                    },
+                    {
+                        "coordinates":  [
+                                            417.050934,
+                                            29.6683464
+                                        ],
+                        "name":  "cashregister"
+                    },
+                    {
+                        "coordinates":  [
+                                            416.837616,
+                                            27.73898
+                                        ],
+                        "name":  "cashregister"
+                    },
+                    {
+                        "coordinates":  [
+                                            174.010666,
+                                            124.872749
+                                        ],
+                        "name":  "cashregister"
+                    },
+                    {
+                        "coordinates":  [
+                                            15.7364807,
+                                            35.38472
+                                        ],
+                        "name":  "cashregister"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               -54.6319427,
+                                               -294.370972
+                                           ],
+                           "name":  "cashregister"
+                       }
+                   ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -111.517181,
+                                                    -29.353138
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -81.67691,
+                                                    -35.4160576
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -110.670052,
+                                                    -27.5950928
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -127.853561,
+                                                    -25.97873
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -130.616547,
+                                                    -25.97773
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -148.211914,
+                                                    -45.17159
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -162.112671,
+                                                    -33.32418
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -59.2975,
+                                                    -46.07668
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -69.91179,
+                                                    -58.9870262
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -134.944824,
+                                                    -24.1701679
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -149.5436,
+                                                    -17.1691666
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -120.945686,
+                                                    -18.7775745
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -122.64463,
+                                                    -27.4516659
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -122.169456,
+                                                    -25.1888027
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -164.743088,
+                                                    -12.967804
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -148.062637,
+                                                    -7.8103447
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -161.531311,
+                                                    -10.05143
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -154.5995,
+                                                    -16.9509029
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -118.323669,
+                                                    -19.2405739
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -135.323334,
+                                                    -26.20739
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -122.970856,
+                                                    -29.7336884
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -151.0132,
+                                                    -24.884306
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -166.093124,
+                                                    -20.8906612
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -59.29653,
+                                                    -43.3136749
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -130.036118,
+                                                    -49.8078041
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -120.156662,
+                                                    -29.1468353
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -163.437134,
+                                                    -21.3626728
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -128.574951,
+                                                    -12.6260548
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -162.533127,
+                                                    -16.4606667
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -164.276657,
+                                                    -10.3226128
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -20.375782,
+                                                    -133.913879
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    75.05681,
+                                                    -30.2789917
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    104.546,
+                                                    -25.4301834
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    236.205,
+                                                    -100.361
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    236.8355,
+                                                    -90.235
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    5.8650856,
+                                                    -5.26570129
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    11.3696213,
+                                                    -10.0587959
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -249.111847,
+                                                    156.5628
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -34.8340454,
+                                                    139.46434
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -34.5658646,
+                                                    141.0975
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -34.32316,
+                                                    142.575684
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -81.2226639,
+                                                    175.812851
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -81.79016,
+                                                    172.503143
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -35.1208344,
+                                                    137.717743
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -208.95,
+                                                    182.011
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -164.282974,
+                                                    178.633972
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -208.95,
+                                                    179.655991
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -224.6298,
+                                                    275.2406
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -178.8975,
+                                                    413.577484
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -30.65358,
+                                                    468.8241
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -182.8033,
+                                                    460.893982
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -170.0923,
+                                                    463.708282
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -166.320816,
+                                                    463.71405
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -145.843033,
+                                                    463.736969
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -148.367889,
+                                                    463.736969
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -150.80603,
+                                                    463.736969
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    39.9149,
+                                                    195.709152
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    178.974,
+                                                    236.5204
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    40.281208,
+                                                    41.9676361
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    59.4015,
+                                                    35.1925964
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    208.9317,
+                                                    105.855438
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    35.4640236,
+                                                    102.0002
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    37.7234077,
+                                                    64.15222
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    245.580811,
+                                                    53.9637451
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    147.8237,
+                                                    36.858
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    43.0814972,
+                                                    208.297
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    276.124084,
+                                                    387.531
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    276.024,
+                                                    385.638977
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    137.1655,
+                                                    381.361084
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    151.65567,
+                                                    293.954285
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    161.664673,
+                                                    293.954285
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    148.297668,
+                                                    293.952271
+                                                ],
+                                "name":  "cashregister"
+                            },
+                            {
+                                "coordinates":  [
+                                                    158.306671,
+                                                    293.952271
+                                                ],
+                                "name":  "cashregister"
+                            }
+                        ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  17.7421112,
+                                                  69.9996643
+                                              ],
+                              "name":  "cashregister"
+                          },
+                          {
+                              "coordinates":  [
+                                                  28.6802139,
+                                                  340.9612
+                                              ],
+                              "name":  "cashregister"
+                          },
+                          {
+                              "coordinates":  [
+                                                  172.97,
+                                                  27.45401
+                                              ],
+                              "name":  "cashregister"
+                          }
+                      ],
+    "labs":  [
+                   {
+                       "coordinates":  [
+                                           -227.689133,
+                                           -299.214661
+                                       ],
+                       "name":  "cashregister"
+                   },
+                   {
+                       "coordinates":  [
+                                           -234.353134,
+                                           -299.214661
+                                       ],
+                       "name":  "cashregister"
+                   }
+               ]
+}
