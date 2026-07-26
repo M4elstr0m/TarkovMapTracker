@@ -184,6 +184,22 @@
             ]
         }
     ],
+    "labyrinth": [
+        {
+            "name": "The Way Up",
+            "coordinates": [
+                -7,
+                40
+            ]
+        },
+        {
+            "name": "Ariadne's Path",
+            "coordinates": [
+                20,
+                0
+            ]
+        }
+    ],
     "lighthouse": [
         {
             "name": "Southern Road",
@@ -381,7 +397,15 @@
             ]
         }
     ],
-    "terminal": [],
+    "terminal": [
+        {
+            "name": "Zubr Boat",
+            "coordinates": [
+                -290,
+                72
+            ]
+        }
+    ],
     "woods": [
         {
             "name": "ZB-014",

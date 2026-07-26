@@ -193,6 +193,14 @@ export function SaveCustomPOIs() {
  * @param {string} value
  * @returns {$CancellablePromise<void>}
  */
+export function SaveOptLocale(value) {
+    return $Call.ByID(3910351688, value);
+}
+
+/**
+ * @param {string} value
+ * @returns {$CancellablePromise<void>}
+ */
 export function SaveOptScreenshotsPath(value) {
     return $Call.ByID(3830826020, value);
 }

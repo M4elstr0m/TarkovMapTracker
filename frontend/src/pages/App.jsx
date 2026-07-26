@@ -5,6 +5,7 @@ import Map from "@components/Map";
 import LoadingScreen from "@components/LoadingScreen";
 import StartupOverlay from "@components/StartupOverlay";
 import { GetVersionInfo, FetchConfig } from "@bindings/client/app";
+import i18n, { SUPPORTED_LOCALES } from "../i18n";
 
 function App() {
   const [config, setConfig] = useState(null);
@@ -15,7 +16,12 @@ function App() {
 
   useEffect(() => {
     FetchConfig()
-      .then(setConfig)
+      .then((cfg) => {
+        setConfig(cfg);
+        if (cfg?.locale && SUPPORTED_LOCALES.includes(cfg.locale)) {
+          i18n.changeLanguage(cfg.locale);
+        }
+      })
       .catch((err) => console.error("Config fetch error:", err));
 
     GetVersionInfo()

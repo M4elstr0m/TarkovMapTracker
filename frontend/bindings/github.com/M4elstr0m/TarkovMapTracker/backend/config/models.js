@@ -54,6 +54,13 @@ export class Config {
              */
             this["current_map"] = "";
         }
+        if (!("locale" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["locale"] = "";
+        }
         if (!("zoom_level_min" in $$source)) {
             /**
              * @member
@@ -340,17 +347,17 @@ export class Config {
      */
     static createFrom($$source = {}) {
         const $$createField1_0 = $$createType0;
-        const $$createField7_0 = $$createType1;
-        const $$createField8_0 = $$createType2;
+        const $$createField8_0 = $$createType1;
+        const $$createField9_0 = $$createType2;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("system_window" in $$parsedSource) {
             $$parsedSource["system_window"] = $$createField1_0($$parsedSource["system_window"]);
         }
         if ("user_last_location" in $$parsedSource) {
-            $$parsedSource["user_last_location"] = $$createField7_0($$parsedSource["user_last_location"]);
+            $$parsedSource["user_last_location"] = $$createField8_0($$parsedSource["user_last_location"]);
         }
         if ("user_last_history" in $$parsedSource) {
-            $$parsedSource["user_last_history"] = $$createField8_0($$parsedSource["user_last_history"]);
+            $$parsedSource["user_last_history"] = $$createField9_0($$parsedSource["user_last_history"]);
         }
         return new Config(/** @type {Partial<Config>} */($$parsedSource));
     }

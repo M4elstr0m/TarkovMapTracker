@@ -38,6 +38,8 @@ var (
 	// // NO DefaultOptScreenshotsPath
 	DefaultOptCurrentMap string = "customs"
 
+	DefaultOptLocale string = "en"
+
 	DefaultOptZoomLevelMin uint = 1
 	DefaultOptZoomLevelMax uint = 10
 
@@ -55,6 +57,8 @@ const (
 	OptScreenshotsPath ConfigOpt = "ScreenshotsPath"
 
 	OptCurrentMap ConfigOpt = "CurrentMap"
+
+	OptLocale ConfigOpt = "Locale"
 
 	OptZoomLevelMin ConfigOpt = "ZoomLevelMin"
 	OptZoomLevelMax ConfigOpt = "ZoomLevelMax"
@@ -105,6 +109,8 @@ type Config struct {
 
 	// // Others
 	CurrentMap string `json:"current_map"`
+
+	Locale string `json:"locale"`
 
 	ZoomLevelMin uint `json:"zoom_level_min"`
 	ZoomLevelMax uint `json:"zoom_level_max"`
@@ -230,6 +236,10 @@ func Default(only ...ConfigOpt) Config {
 
 	if doAll || slices.Contains(only, OptCurrentMap) {
 		cfg.CurrentMap = DefaultOptCurrentMap
+	}
+
+	if doAll || slices.Contains(only, OptLocale) {
+		cfg.Locale = DefaultOptLocale
 	}
 
 	if doAll || slices.Contains(only, OptZoomLevelMin) || slices.Contains(only, OptZoomLevelMax) {

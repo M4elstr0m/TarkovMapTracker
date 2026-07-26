@@ -85,7 +85,7 @@ func (coords *Coordinates) Convert() (X, Y, R float64) {
 		Y = (1 - u) * float64(mapHeight)
 
 		if coords.Rotation {
-			R = (quaternion.Quaternion{X: coords.Qx, Y: coords.Qy, Z: coords.Qz, W: coords.Qw}.YawDegrees() - float64(mapData.Global.CoordinatesRotation))
+			R = (quaternion.Quaternion{X: coords.Qx, Y: coords.Qy, Z: coords.Qz, W: coords.Qw}.YawDegrees() - float64(mapData.Global.CoordinatesRotation-90))
 		}
 	default:
 		log.Fatalln(glu.Fatal()+"invalid map coordinates rotation hardcoded in source:", mapData.Global.CoordinatesRotation)

@@ -1,0 +1,360 @@
+{
+  "common": {
+    "resetView": "重置视图",
+    "findPlayer": "查找玩家",
+    "addPin": "添加标记",
+    "close": "关闭",
+    "cancel": "取消",
+    "delete": "删除"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "zh": "中文",
+    "ru": "Русский"
+  },
+  "footer": {
+    "by": "作者",
+    "appName": "TARKOV MAP TRACKER",
+    "selectMap": "选择地图"
+  },
+  "settings": {
+    "statusStamp": "系统配置",
+    "title": "设置",
+    "username": "用户名",
+    "screenshotsDirectory": "截图目录",
+    "language": "语言",
+    "logsFolder": "日志文件夹",
+    "screenshotsFolder": "截图文件夹",
+    "clearLogsArmed": "清除日志（已启用）",
+    "clearLogsOnExit": "退出时清除日志",
+    "clearAllArmed": "全部清除（已启用）",
+    "clearPreferences": "清除偏好设置",
+    "saved": "已保存",
+    "saveConfig": "保存设置"
+  },
+  "pingPanel": {
+    "statusStamp": "自定义标记面板",
+    "titleModify": "修改标记",
+    "titleCreate": "创建标记",
+    "defaultName": "新标记",
+    "name": "名称",
+    "namePlaceholder": "输入名称…",
+    "description": "描述",
+    "descriptionPlaceholder": "输入描述…",
+    "coordinates": "坐标",
+    "coordinatesXPlaceholder": "输入 X 坐标…",
+    "coordinatesZPlaceholder": "输入 Z 坐标…",
+    "coordinatesHint": "您可以在 TARKOV.DEV 上找到坐标",
+    "applied": "已应用",
+    "apply": "应用",
+    "errorNameEmpty": "名称不能为空",
+    "errorCoordinatesEmpty": "坐标不能为空"
+  },
+  "map": {
+    "loadingMap": "地图加载中…",
+    "filters": "筛选",
+    "mapLegends": "地图图例:",
+    "yourHistory": "我的历史",
+    "friendlyPlayers": "友方玩家",
+    "friendlyHistory": "友方历史",
+    "allPois": "全部标记点",
+    "localTime": "本地时间"
+  },
+  "mapNames": {
+    "customs": "海关",
+    "factory": "工厂",
+    "groundzero": "中心区",
+    "interchange": "立交桥",
+    "labs": "实验室",
+    "labyrinth": "迷宫",
+    "lighthouse": "灯塔",
+    "reserve": "储备站",
+    "shoreline": "海岸线",
+    "streets": "塔科夫街区",
+    "terminal": "码头",
+    "woods": "森林"
+  },
+  "poi": {
+    "extractPmc": "撤离点 - PMC",
+    "extractScav": "撤离点 - SCAV",
+    "extractShared": "撤离点 - 共用",
+    "extractTransit": "撤离点 - 中转",
+    "lootBankCashRegister": "战利品 - 银行收银机",
+    "lootBankSafe": "战利品 - 银行保险箱",
+    "lootBuriedBarrelCache": "战利品 - 埋藏木桶",
+    "lootCashRegister": "战利品 - 收银机",
+    "lootCivilianBody": "战利品 - 平民尸体",
+    "lootDeadScav": "战利品 - 死亡清道夫",
+    "lootDrawer": "战利品 - 抽屉",
+    "lootDuffleBag": "战利品 - 行李袋",
+    "lootGrenadeBox": "战利品 - 手榴弹箱",
+    "lootGroundCache": "战利品 - 地面藏匿点",
+    "lootJacket": "战利品 - 夹克",
+    "lootLabTechnicianBody": "战利品 - 实验室技术员尸体",
+    "lootMedbagSmu06": "战利品 - 医疗包 (SMU06)",
+    "lootMedcase": "战利品 - 医疗箱",
+    "lootMedicalSupplyCrate": "战利品 - 医疗补给箱",
+    "lootPcBlock": "战利品 - 电脑主机",
+    "lootPlasticSuitcase": "战利品 - 塑料手提箱",
+    "lootPmcBody": "战利品 - PMC 尸体",
+    "lootRationSupplyCrate": "战利品 - 口粮补给箱",
+    "lootSafe": "战利品 - 保险箱",
+    "lootScavBody": "战利品 - 清道夫尸体",
+    "lootShturmansStash": "战利品 - 舒图曼的藏匿点",
+    "lootTechnicalSupplyCrate": "战利品 - 技术补给箱",
+    "lootToolbox": "战利品 - 工具箱",
+    "lootWeaponBox": "战利品 - 武器箱",
+    "lootWoodenAmmoBox": "战利品 - 木制弹药箱",
+    "lootWoodenCrate": "战利品 - 木箱",
+    "custom": "自定义 - 标记"
+  },
+  "extracts": {
+    "extractPmc": {
+      "customs": {
+        "ZB-1011": "ZB-1011",
+        "ZB-1012": "ZB-1012",
+        "Old Gas Station": "老加油站",
+        "ZB-013": "ZB-013",
+        "Dorms V-Ex": "宿舍车辆撤离点",
+        "RUAF Roadblock": "联邦军路障",
+        "Smugglers' Boat": "走私者之船",
+        "Trailer Park": "拖车公园",
+        "Railroad Passage (Flare)": "铁路通道（信号弹）"
+      },
+      "factory": {
+        "Gate 3": "3号大门",
+        "Cellars": "地窖",
+        "Smugglers' Passage": "走私者通道",
+        "Courtyard Gate": "庭院大门",
+        "Med Tent": "医疗帐篷",
+        "Gate 0": "0号大门"
+      },
+      "groundzero": {
+        "Police Cordon V-Ex": "警戒线车辆撤离点",
+        "Tartowers Sales Office": "塔尔塔大厦销售处",
+        "Mira Ave (Flare)": "米拉大道（信号弹）"
+      },
+      "interchange": {
+        "Power Station V-Ex": "变电站车辆撤离点",
+        "Hole in the Fence": "围栏破洞",
+        "Saferoom Exfil": "安全屋撤离点"
+      },
+      "labs": {
+        "Parking Gate": "停车场大门",
+        "Ventilation Shaft": "通风井",
+        "Hangar Gate": "机库大门",
+        "Sewage Conduit": "污水管道"
+      },
+      "labyrinth": {
+        "The Way Up": "向上之路",
+        "Ariadne's Path": "阿里阿德涅之路"
+      },
+      "lighthouse": {
+        "Southern Road": "南部道路",
+        "Mountain Pass": "山口",
+        "Path to Shoreline": "通往海岸线之路",
+        "Passage by the Lake": "湖边通道",
+        "Road to Military Base V-Ex": "通往军事基地车辆撤离点",
+        "Northern Checkpoint": "北部检查站"
+      },
+      "reserve": {
+        "Exit to Woods": "通往林地出口",
+        "Cliff Descent": "悬崖下降处",
+        "D-2": "D-2"
+      },
+      "shoreline": {
+        "Path to Lighthouse": "通往灯塔之路",
+        "Tunnel": "隧道",
+        "Pier Boat": "码头船只",
+        "Climber's Trail": "攀登者小径",
+        "Mountain Bunker": "山地掩体",
+        "Road to North V-Ex": "北部道路车辆撤离点",
+        "Road to Customs": "通往海关之路",
+        "Railway Bridge": "铁路桥"
+      },
+      "streets": {
+        "Expo Checkpoint": "展览中心检查站",
+        "Stylobate Building Elevator": "基座大楼电梯",
+        "Smugglers' Basement": "走私者地下室",
+        "Klimov Street (Flare)": "克里莫夫街（信号弹）",
+        "Collapsed Crane": "倒塌的起重机",
+        "Sewer River": "下水道河",
+        "Damaged House": "受损房屋",
+        "Crash Site": "坠机地点",
+        "Primorsky Ave Taxi V-Ex": "滨海大道出租车撤离点",
+        "Courtyard": "庭院"
+      },
+      "terminal": {
+        "Zubr Boat": "祖布尔号"
+      },
+      "woods": {
+        "ZB-014": "ZB-014",
+        "Power Line Passage (Flare)": "电力线通道（信号弹）",
+        "Bridge V-Ex": "桥梁车辆撤离点",
+        "Northern UN Roadblock": "北部联合国路障",
+        "ZB-016": "ZB-016",
+        "RUAF Gate": "联邦军大门"
+      }
+    },
+    "extractScav": {
+      "customs": {
+        "Military Base CP": "军事基地检查站",
+        "Passage Between Rocks": "岩石间通道",
+        "Railroad to Military Base": "通往军事基地铁路",
+        "Old Road Gate": "旧公路大门",
+        "Sniper Roadblock": "狙击手路障",
+        "Railroad to Port": "通往港口铁路",
+        "Trailer Park Workers' Shack": "拖车公园工人小屋",
+        "Railroad to Tarkov": "通往塔科夫铁路",
+        "RUAF Roadblock": "联邦军路障",
+        "Warehouse 17": "17号仓库",
+        "Factory Shacks": "工厂棚屋",
+        "Warehouse 4": "4号仓库",
+        "Old Gas Station Gate": "老加油站大门",
+        "Factory Far Corner": "工厂远角",
+        "Administration Gate": "行政楼大门",
+        "Scav Checkpoint": "清道夫检查站"
+      },
+      "factory": {
+        "Gate 3": "3号大门",
+        "Camera Bunker Door": "监控地堡门",
+        "Office Window": "办公室窗户"
+      },
+      "lighthouse": {
+        "Path to Shoreline": "通往海岸线之路",
+        "Southern Road Landslide": "南部道路山体滑坡处",
+        "Hideout Under the Landing Stage": "栈桥下藏身处",
+        "Scav Hideout at the Grotto": "洞穴清道夫藏身处",
+        "Industrial Zone Gates": "工业区大门"
+      },
+      "reserve": {
+        "Hole in the Wall by the Mountains": "山边墙洞",
+        "Heating Pipe": "供暖管道",
+        "Depot Hermetic Door": "仓库密封门",
+        "Checkpoint Fence": "检查站围栏"
+      },
+      "shoreline": {
+        "Road to Customs": "通往海关之路",
+        "Lighthouse": "灯塔",
+        "Ruined Road": "废弃道路",
+        "East Wing Gym Entrance": "东翼健身房入口",
+        "Admin Basement": "行政楼地下室"
+      },
+      "streets": {
+        "Entrance to Catacombs": "地下墓穴入口",
+        "Ventilation Shaft": "通风井",
+        "Sewer Manhole": "下水道井盖",
+        "Near Kamchatskaya Arch": "堪察加拱门附近",
+        "Cardinal Apartment Complex Parking": "卡迪纳尔公寓停车场",
+        "Klimov Shopping Mall Exfil": "克里莫夫购物中心撤离点"
+      },
+      "woods": {
+        "Dead Man's Place": "死人之地",
+        "Boat": "船只",
+        "Scav House": "清道夫小屋",
+        "Scav Bunker": "清道夫地堡",
+        "Mountain Stash": "山地藏匿点",
+        "Eastern Rocks": "东部岩石",
+        "Old Railway Depot": "老铁路仓库",
+        "RUAF Roadblock": "联邦军路障"
+      }
+    },
+    "extractShared": {
+      "customs": {
+        "Crossroads": "十字路口",
+        "Boiler Room Basement (Co-Op)": "锅炉房地下室（合作）"
+      },
+      "groundzero": {
+        "Emercom Checkpoint": "紧急情况部检查站",
+        "Scav Checkpoint (Co-Op)": "清道夫检查站（合作）",
+        "Nakatani Basement Stairs": "中谷大厦地下室楼梯"
+      },
+      "interchange": {
+        "Railway Exfil": "铁路撤离点",
+        "Emercom Checkpoint": "紧急情况部检查站",
+        "Scav Camp (Co-Op)": "清道夫营地（合作）"
+      },
+      "labs": {
+        "Main Elevator": "主电梯",
+        "Cargo Elevator": "货运电梯",
+        "Medical Block Elevator": "医疗区电梯"
+      },
+      "lighthouse": {
+        "Armored Train": "装甲列车",
+        "Side Tunnel (Co-Op)": "侧隧道（合作）"
+      },
+      "reserve": {
+        "Bunker Hermetic Door": "地堡密封门",
+        "Armored Train": "装甲列车",
+        "Scav Lands (Co-Op)": "清道夫领地（合作）",
+        "Sewer Manhole": "下水道井盖"
+      },
+      "shoreline": {
+        "Smugglers' Path (Co-Op)": "走私者小径（合作）"
+      },
+      "streets": {
+        "Pinewood Basement (Co-Op)": "松木大厦地下室（合作）"
+      },
+      "woods": {
+        "Friendship Bridge (Co-Op)": "友谊桥（合作）",
+        "UN Roadblock": "联合国路障",
+        "Outskirts": "郊区"
+      }
+    },
+    "extractTransit": {
+      "customs": {
+        "Transit to Reserve": "中转 - 前往储备站",
+        "Transit to Factory": "中转 - 前往工厂",
+        "Transit to Interchange": "中转 - 前往立交桥",
+        "Transit to Shoreline": "中转 - 前往海岸线"
+      },
+      "factory": {
+        "Transit to Woods": "中转 - 前往森林",
+        "Transit to Customs": "中转 - 前往海关",
+        "Transit to The Lab": "中转 - 前往实验室"
+      },
+      "groundzero": {
+        "Transit to Streets of Tarkov": "中转 - 前往塔科夫街区"
+      },
+      "interchange": {
+        "Transit to Customs": "中转 - 前往海关",
+        "Transit to Streets of Tarkov": "中转 - 前往塔科夫街区"
+      },
+      "labs": {
+        "Transit to Streets of Tarkov": "中转 - 前往塔科夫街区"
+      },
+      "lighthouse": {
+        "Transit to Shoreline": "中转 - 前往海岸线",
+        "Transit to Reserve": "中转 - 前往储备站",
+        "Transit to Woods": "中转 - 前往森林"
+      },
+      "reserve": {
+        "Transit to Customs": "中转 - 前往海关",
+        "Transit to Woods": "中转 - 前往森林",
+        "Transit to Lighthouse": "中转 - 前往灯塔"
+      },
+      "shoreline": {
+        "Transit to Lighthouse": "中转 - 前往灯塔",
+        "Transit to Terminal": "中转 - 前往码头"
+      },
+      "streets": {
+        "Transit to Ground Zero": "中转 - 前往中心区",
+        "Transit to Interchange": "中转 - 前往立交桥",
+        "Transit to The Lab": "中转 - 前往实验室"
+      },
+      "woods": {
+        "Transit to Factory": "中转 - 前往工厂",
+        "Transit to Reserve": "中转 - 前往储备站",
+        "Transit to Lighthouse": "中转 - 前往灯塔",
+        "Transit to Customs": "中转 - 前往海关"
+      }
+    }
+  },
+  "startup": {
+    "statusStamp": "检测到系统更新",
+    "description": "有可用的应用程序新版本。",
+    "update": "更新",
+    "maybeLater": "稍后再说"
+  }
+}

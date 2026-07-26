@@ -3,15 +3,19 @@ import {
   OpenLogsFolder,
   SaveOptUsername,
   SaveOptScreenshotsPath,
+  PushConfig,
   SaveConfig,
   SetClearLogsOnExit,
   SetClearAllDataOnExit,
 } from "@bindings/client/app";
 import { useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
+import i18n, { SUPPORTED_LOCALES } from "../i18n";
 import {
   Settings2,
   User,
   Folder,
+  Globe,
   Undo2,
   Save,
   X,
@@ -36,10 +40,12 @@ const getSessionValue = (key, defaultValue) => {
 };
 
 function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
+  const { t } = useTranslation();
   const [OptUsername, setOptUsername] = useState(config["username"]);
   const [OptScreenshotsPath, setOptScreenshotsPath] = useState(
     config["screenshots_path"],
   );
+  const [OptLocale, setOptLocale] = useState(config["locale"]);
 
   const [IsSaved, setIsSaved] = useState(() =>
     getSessionValue("isSaved", true),
@@ -92,17 +98,41 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
 
   const handleSave = () => {
     setIsSaved(true);
-    if (OptUsername !== config["username"]) {
-      SaveOptUsername(OptUsername);
-      setConfig((prev) => ({ ...prev, ["username"]: OptUsername }));
+
+    const usernameChanged = OptUsername !== config["username"];
+    const screenshotsPathChanged =
+      OptScreenshotsPath !== config["screenshots_path"];
+    const localeChanged = OptLocale !== config["locale"];
+
+    if (localeChanged) {
+      PushConfig({
+        ...config,
+        username: OptUsername,
+        screenshots_path: OptScreenshotsPath,
+        locale: OptLocale,
+      });
     }
-    if (OptScreenshotsPath !== config["screenshots_path"]) {
+
+    if (usernameChanged) {
+      SaveOptUsername(OptUsername);
+    }
+    if (screenshotsPathChanged) {
       SaveOptScreenshotsPath(OptScreenshotsPath);
+    }
+
+    if (usernameChanged || screenshotsPathChanged || localeChanged) {
       setConfig((prev) => ({
         ...prev,
-        ["screenshots_path"]: OptScreenshotsPath,
+        username: OptUsername,
+        screenshots_path: OptScreenshotsPath,
+        locale: OptLocale,
       }));
     }
+
+    if (localeChanged) {
+      i18n.changeLanguage(OptLocale);
+    }
+
     SaveConfig();
   };
 
@@ -132,9 +162,11 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
         <div className={S.layout.header}>
           <div className="flex items-center gap-2">
             <Settings2 size={14} className="text-emerald-800" />
-            <span className={S.text.statusStamp}>SYSTEM CONFIGURATION</span>
+            <span className={S.text.statusStamp}>
+              {t("settings.statusStamp")}
+            </span>
           </div>
-          <h2 className={S.text.title}>SETTINGS</h2>
+          <h2 className={S.text.title}>{t("settings.title")}</h2>
         </div>
 
         <div className={S.layout.contentBody}>
@@ -142,7 +174,7 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
           <div className={S.layout.settingGroup}>
             <div className="flex items-center gap-2 mb-1">
               <User size={10} className="text-emerald-900" />
-              <h3 className={S.text.label}>Username</h3>
+              <h3 className={S.text.label}>{t("settings.username")}</h3>
             </div>
             <div className="flex gap-2">
               <input
@@ -165,7 +197,9 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
           <div className={S.layout.settingGroup}>
             <div className="flex items-center gap-2 mb-1">
               <Folder size={10} className="text-emerald-900" />
-              <h3 className={S.text.label}>Screenshots Directory</h3>
+              <h3 className={S.text.label}>
+                {t("settings.screenshotsDirectory")}
+              </h3>
             </div>
             <div className="flex gap-2">
               <input
@@ -189,19 +223,51 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
             </div>
           </div>
 
+          <div className={S.layout.settingGroup}>
+            <div className="flex items-center gap-2 mb-1">
+              <Globe size={10} className="text-emerald-900" />
+              <h3 className={S.text.label}>{t("settings.language")}</h3>
+            </div>
+            <div className="flex gap-2">
+              <select
+                value={OptLocale}
+                onChange={(e) => {
+                  setIsSaved(false);
+                  setOptLocale(e.target.value);
+                }}
+                className={S.decor.input}
+              >
+                {SUPPORTED_LOCALES.map((locale) => (
+                  <option key={locale} value={locale}>
+                    {t(`languages.${locale}`)}
+                  </option>
+                ))}
+              </select>
+              <button
+                className={S.decor.buttonInline}
+                onClick={() => setOptLocale(config["locale"])}
+                disabled={OptLocale === config["locale"]}
+              >
+                <Undo2 size={12} />
+              </button>
+            </div>
+          </div>
+
           {/* Quick Access Folders */}
           <div className="grid grid-cols-2 gap-3 mt-2">
             <button
               onClick={() => OpenLogsFolder()}
               className={S.decor.buttonSecondary}
             >
-              <Terminal size={12} className="mr-2 opacity-50" /> LOGS FOLDER
+              <Terminal size={12} className="mr-2 opacity-50" />{" "}
+              {t("settings.logsFolder")}
             </button>
             <button
               onClick={() => OpenScreenshotsFolder()}
               className={S.decor.buttonSecondary}
             >
-              <Image size={12} className="mr-2 opacity-50" /> SCREENSHOTS FOLDER
+              <Image size={12} className="mr-2 opacity-50" />{" "}
+              {t("settings.screenshotsFolder")}
             </button>
             <button
               onClick={async () => {
@@ -219,7 +285,9 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
                 size={12}
                 className={`mr-2 transition-opacity ${clearLogs ? "opacity-100 text-amber-500" : "opacity-50"}`}
               />
-              {clearLogs ? "CLEAR LOGS (ARMED)" : "CLEAR LOGS ON EXIT"}
+              {clearLogs
+                ? t("settings.clearLogsArmed")
+                : t("settings.clearLogsOnExit")}
             </button>
             <button
               onClick={async () => {
@@ -237,7 +305,9 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
                 size={12}
                 className={`mr-2 transition-opacity ${clearAll ? "opacity-100 text-red-500" : "opacity-50"}`}
               />
-              {clearAll ? "CLEAR ALL (ARMED)" : "CLEAR PREFERENCES"}
+              {clearAll
+                ? t("settings.clearAllArmed")
+                : t("settings.clearPreferences")}
             </button>
           </div>
         </div>
@@ -253,10 +323,10 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
             ) : (
               <Save size={14} className="mr-2" />
             )}
-            {IsSaved ? "SAVED" : "SAVE CONFIG"}
+            {IsSaved ? t("settings.saved") : t("settings.saveConfig")}
           </button>
           <button onClick={handleClose} className={S.decor.buttonGhost}>
-            <X size={14} className="mr-2" /> CLOSE
+            <X size={14} className="mr-2" /> {t("common.close")}
           </button>
         </div>
       </div>

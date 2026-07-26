@@ -7,7 +7,8 @@ import {
   Sun,
   Moon,
 } from "lucide-react";
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, useMemo } from "react";
+import { useTranslation } from "react-i18next";
 import { Events } from "@wailsio/runtime";
 import MapImage from "@components/MapImage";
 import Player from "@components/Player";
@@ -31,7 +32,7 @@ const POI_OVERRIDES = {
   lootBuriedBarrelCache: "LOOT - BURIED BARREL",
 };
 
-const formatPoiLabel = (key) => {
+const autoFormatPoiLabel = (key) => {
   // 1. Check if we have a hand-written name first
   if (POI_OVERRIDES[key]) return POI_OVERRIDES[key].toUpperCase();
 
@@ -50,7 +51,11 @@ const formatPoiLabel = (key) => {
   );
 };
 
+const formatPoiLabel = (t, key) =>
+  t(`poi.${key}`, { defaultValue: autoFormatPoiLabel(key) });
+
 function Map({ config, setConfig }) {
+  const { t } = useTranslation();
   const containerRef = useRef(null);
   const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
 
@@ -67,6 +72,23 @@ function Map({ config, setConfig }) {
   const [ShowPOICreationOverlay, setShowPOICreationOverlay] = useState(false);
   const [selectedCustomPOIName, setSelectedCustomPOIName] = useState(null);
 
+  // Derived purely from the map's own config (xmin/xmax/zmin/zmax), never
+  // from the live-measured "map-view" size below: sizing the wrapper off a
+  // measurement of its own descendant creates a resize feedback loop
+  // (wrapper aspect-ratio -> layout -> map-view size -> ResizeObserver ->
+  // wrapper aspect-ratio -> ...), which is what was causing the map-view
+  // size to oscillate forever and starve the POI/player position sync.
+  const mapAspectRatio = useMemo(() => {
+    if (!mapData) return null;
+
+    const xdis = Math.abs(mapData.xmax - mapData.xmin);
+    const zdis = Math.abs(mapData.zmax - mapData.zmin);
+
+    // coordinates_rotation 90/270 swap which world axis maps to screen
+    // width vs height (see backend/coordinates/coordinates.go Convert()).
+    return mapData.coordinates_rotation === 180 ? xdis / zdis : zdis / xdis;
+  }, [mapData]);
+
   // Initial fetch for static data & initial data
   useEffect(() => {
     FetchCurrentGlobalMapData()
@@ -79,6 +101,11 @@ function Map({ config, setConfig }) {
     if (!containerRef.current) return;
 
     let stabilizationTimer = null;
+    // Bumped on every dispatched backend sync so that if multiple resize
+    // bursts overlap (e.g. a slow/stepped window drag firing more than
+    // 200ms apart), an older dispatch resolving after a newer one can't
+    // clobber it with stale player/POI positions.
+    let requestId = 0;
 
     // Create the observer to watch for size changes
     const resizeObserver = new ResizeObserver((entries) => {
@@ -94,14 +121,22 @@ function Map({ config, setConfig }) {
         if (stabilizationTimer) clearTimeout(stabilizationTimer);
 
         stabilizationTimer = setTimeout(() => {
+          const thisRequestId = ++requestId;
+
           SetInternalMapDimensions(wRounded, hRounded)
             .then(() => {
+              if (thisRequestId !== requestId) return;
+
               GetAllPlayersLocation()
-                .then(setPlayersData)
+                .then((data) => {
+                  if (thisRequestId === requestId) setPlayersData(data);
+                })
                 .catch((err) => console.error("Player fetch error:", err));
 
               FetchCurrentMapPOIs()
-                .then(setMapPOIs)
+                .then((data) => {
+                  if (thisRequestId === requestId) setMapPOIs(data);
+                })
                 .catch((err) => console.error("POIs fetch error:", err));
             })
             .catch((err) => {
@@ -266,7 +301,7 @@ function Map({ config, setConfig }) {
                 size={14}
                 className={`${S.effects.iconSpacing} ${S.effects.pulse}`}
               />
-              <span className={S.text.btnLabel}>Filters</span>
+              <span className={S.text.btnLabel}>{t("map.filters")}</span>
             </div>
             <span className="opacity-40 text-[9px]">▼</span>
           </div>
@@ -275,29 +310,29 @@ function Map({ config, setConfig }) {
           <div className={S.layout.filterDropdownWrapper}>
             <div className={S.layout.filtersContainer}>
               <div className={S.text.filtersHeader}>
-                <span className="animate-pulse mr-1.5">{">"}</span> MAP_LEGENDS:
-                0x0999_TMT
+                <span className="animate-pulse mr-1.5">{">"}</span>{" "}
+                {t("map.mapLegends")} 0x0999_TMT
               </div>
 
               {/* PLAYER TRACKING */}
               {[
                 {
-                  id: "Your History",
+                  id: "map.yourHistory",
                   key: "mapdisplayfilter_player_selfHistory",
                 },
                 {
-                  id: "Friendly Players",
+                  id: "map.friendlyPlayers",
                   key: "mapdisplayfilter_player_friendlyPlayer",
                 },
                 {
-                  id: "Friendly History",
+                  id: "map.friendlyHistory",
                   key: "mapdisplayfilter_player_friendlyPlayerHistory",
                 },
               ].map((item) => (
                 <div key={item.key}>
                   <label className={S.layout.filterRow}>
                     <span className={S.text.filterLabel}>
-                      {item.id.toUpperCase()}
+                      {t(item.id).toUpperCase()}
                     </span>
                     <input
                       type="checkbox"
@@ -315,7 +350,9 @@ function Map({ config, setConfig }) {
               <label
                 className={`${S.layout.filterRow} cursor-pointer group/master`}
               >
-                <span className={S.text.masterLabel}>ALL POIS</span>
+                <span className={S.text.masterLabel}>
+                  {t("map.allPois")}
+                </span>
                 <input
                   type="checkbox"
                   checked={allPoisSelected}
@@ -332,7 +369,7 @@ function Map({ config, setConfig }) {
                   <div key={filterKey}>
                     <label className={S.layout.filterRow}>
                       <span className={S.text.filterLabel}>
-                        {formatPoiLabel(poiType)}
+                        {formatPoiLabel(t, poiType)}
                       </span>
                       <input
                         type="checkbox"
@@ -395,7 +432,9 @@ function Map({ config, setConfig }) {
       </span>
     );
   } else {
-    loadingScreen = <span className={S.text.masterLabel}>Loading Map...</span>;
+    loadingScreen = (
+      <span className={S.text.masterLabel}>{t("map.loadingMap")}</span>
+    );
   }
 
   return (
@@ -424,7 +463,7 @@ function Map({ config, setConfig }) {
                 size={14}
                 className={`${S.effects.iconSpacing} ${S.effects.spin}`}
               />
-              <span className={S.text.btnLabel}>RESET VIEW</span>
+              <span className={S.text.btnLabel}>{t("common.resetView")}</span>
             </button>
 
             <button
@@ -437,7 +476,7 @@ function Map({ config, setConfig }) {
                 size={14}
                 className={`${S.effects.iconSpacing} ${S.effects.pulse}`}
               />
-              <span className={S.text.btnLabel}>FIND PLAYER</span>
+              <span className={S.text.btnLabel}>{t("common.findPlayer")}</span>
             </button>
 
             <button
@@ -451,7 +490,7 @@ function Map({ config, setConfig }) {
                 size={14}
                 className={`${S.effects.iconSpacing} ${S.effects.pulse}`}
               />
-              <span className={S.text.btnLabel}>ADD PIN</span>
+              <span className={S.text.btnLabel}>{t("common.addPin")}</span>
             </button>
 
             {/* Filters is now part of the column at the end */}
@@ -471,7 +510,9 @@ function Map({ config, setConfig }) {
                   ) : (
                     <Moon size={12} className={S.text.timeIcon} />
                   )}
-                  <div className={S.text.timeLabel}>LOCAL TIME</div>
+                  <div className={S.text.timeLabel}>
+                    {t("map.localTime")}
+                  </div>
                 </div>
                 <p className={S.text.timeValue}>{InGameTime}</p>
               </div>
@@ -482,7 +523,7 @@ function Map({ config, setConfig }) {
         <div
           className="h-[65vh] w-auto border border-gray-300 overflow-visible relative"
           style={{
-            aspectRatio: `${dimensions.width} / ${dimensions.height}`,
+            aspectRatio: mapAspectRatio ?? undefined,
             borderWidth: `${displayFrameBorder ? "1" : "0"}px`,
           }}
         >

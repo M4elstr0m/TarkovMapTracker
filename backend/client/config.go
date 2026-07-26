@@ -31,6 +31,10 @@ func (a *App) SaveOptUsername(value string) {
 	config.Current.Username = value
 }
 
+func (a *App) SaveOptLocale(value string) {
+	config.Current.Locale = value
+}
+
 func (a *App) SaveOptScreenshotsPath(value string) {
 	config.Current.ScreenshotsPath = utils.NormalizePath(value)
 	watcher.Service.Replace(config.Current.ScreenshotsPath)

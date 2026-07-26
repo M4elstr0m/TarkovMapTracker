@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import {
   GetCustomPOIInformations,
   AddCustomPOI,
@@ -22,10 +23,11 @@ import {
 import toast from "react-hot-toast";
 
 function PingPanel({ setOverlayVisibility, name, coordinates }) {
+  const { t } = useTranslation();
   const isExisting = !!name;
 
   const [POIObject, setPOIObject] = useState(null);
-  const [POIName, setPOIName] = useState("New Pin");
+  const [POIName, setPOIName] = useState(() => t("pingPanel.defaultName"));
   const [POIDescription, setPOIDescription] = useState("");
   const [POICoordinates, setPOICoordinates] = useState([0, 0]);
 
@@ -160,10 +162,14 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
         <div className={S.layout.header}>
           <div className="flex items-center gap-2">
             <MapPin size={14} className="text-emerald-800" />
-            <span className={S.text.statusStamp}>CUSTOM PIN PANEL</span>
+            <span className={S.text.statusStamp}>
+              {t("pingPanel.statusStamp")}
+            </span>
           </div>
           <h2 className={S.text.title}>
-            {isExisting ? "PIN MODIFICATION" : "PIN CREATION"}
+            {isExisting
+              ? t("pingPanel.titleModify")
+              : t("pingPanel.titleCreate")}
           </h2>
         </div>
 
@@ -172,13 +178,13 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
           <div className={S.layout.settingGroup}>
             <div className="flex items-center gap-2 mb-1">
               <TextCursorInput size={10} className="text-emerald-900" />
-              <h3 className={S.text.label}>Name</h3>
+              <h3 className={S.text.label}>{t("pingPanel.name")}</h3>
             </div>
             <div className="flex gap-2">
               <input
                 type="text"
                 value={POIName}
-                placeholder="Enter a name..."
+                placeholder={t("pingPanel.namePlaceholder")}
                 onChange={handleChangeName}
                 className={S.decor.input}
               />
@@ -201,13 +207,13 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
           <div className={S.layout.settingGroup}>
             <div className="flex items-center gap-2 mb-1">
               <ScrollText size={10} className="text-emerald-900" />
-              <h3 className={S.text.label}>Description</h3>
+              <h3 className={S.text.label}>{t("pingPanel.description")}</h3>
             </div>
             <div className="flex gap-2">
               <textarea
                 rows={4}
                 value={POIDescription}
-                placeholder="Enter a description..."
+                placeholder={t("pingPanel.descriptionPlaceholder")}
                 onChange={handleChangeDescription}
                 className={`${S.decor.input} custom-scrollbar resize-none h-auto`}
               />
@@ -232,13 +238,13 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
           <div className={S.layout.settingGroup}>
             <div className="flex items-center gap-2 mb-1">
               <Compass size={10} className="text-emerald-900" />
-              <h3 className={S.text.label}>Coordinates</h3>
+              <h3 className={S.text.label}>{t("pingPanel.coordinates")}</h3>
             </div>
             <div className="flex gap-2">
               <input
                 type="number"
                 value={!POICoordinates ? 0 : POICoordinates[0]}
-                placeholder="Enter X coordinates..."
+                placeholder={t("pingPanel.coordinatesXPlaceholder")}
                 onChange={handleChangeCoordinatesX}
                 className={`
                   ${S.decor.input}
@@ -248,7 +254,7 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
               <input
                 type="number"
                 value={!POICoordinates ? 0 : POICoordinates[1]}
-                placeholder="Enter Z coordinates..."
+                placeholder={t("pingPanel.coordinatesZPlaceholder")}
                 onChange={handleChangeCoordinatesZ}
                 className={`
                   ${S.decor.input}
@@ -277,7 +283,7 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
                 marginLeft: "2rem",
               }}
             >
-              YOU CAN FIND COORDINATES ON TARKOV.DEV
+              {t("pingPanel.coordinatesHint")}
             </div>
             <div className="mt-2 ml-auto">
               <button
@@ -291,7 +297,7 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
                 disabled={!isExisting}
               >
                 <Trash size={14} className="mr-2" />
-                DELETE
+                {t("common.delete")}
               </button>
             </div>
           </div>
@@ -303,7 +309,7 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
               let hasError = false;
 
               if (!POIName.trim()) {
-                toast.error("NAME CANNOT BE EMPTY");
+                toast.error(t("pingPanel.errorNameEmpty"));
                 hasError = true;
               }
 
@@ -313,7 +319,7 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
                 !POICoordinates ||
                 POICoordinates.some((coord) => coord.toString().trim() === "")
               ) {
-                toast.error("COORDINATES CANNOT BE EMPTY");
+                toast.error(t("pingPanel.errorCoordinatesEmpty"));
                 hasError = true;
               }
 
@@ -337,14 +343,12 @@ function PingPanel({ setOverlayVisibility, name, coordinates }) {
             )}
             {isExisting
               ? isSaved
-                ? "APPLIED"
-                : "APPLY"
-              : isSaved
-                ? "ADD PIN"
-                : "ADD PIN"}
+                ? t("pingPanel.applied")
+                : t("pingPanel.apply")
+              : t("common.addPin")}
           </button>
           <button onClick={handleClose} className={S.decor.buttonGhost}>
-            <X size={14} className="mr-2" /> CANCEL
+            <X size={14} className="mr-2" /> {t("common.cancel")}
           </button>
         </div>
       </div>

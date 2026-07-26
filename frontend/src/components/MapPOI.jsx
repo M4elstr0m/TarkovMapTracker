@@ -9,6 +9,7 @@
 // };
 
 import { useMemo } from "react";
+import { useTranslation } from "react-i18next";
 
 // This creates an object where keys are file paths and values are the image URLs
 const icons = import.meta.glob("@assets/icons/POIs/*.png", {
@@ -31,8 +32,15 @@ function MapPOI({
   setPOIOverlayVisibility,
   setSelectedCustomPOIName,
 }) {
+  const { t } = useTranslation();
   const isExtract = poi.type.startsWith("extract");
   const isCustom = poi.type === "custom";
+
+  const displayName = isExtract
+    ? t(`extracts.${poi.type}.${config.current_map}.${poi.name}`, {
+        defaultValue: poi.name,
+      })
+    : poi.name;
 
   const minSize = isExtract || isCustom ? 3 : 1;
   const maxSize = isExtract || isCustom ? 10 : 8; // export settings to config.go ??
@@ -118,7 +126,7 @@ function MapPOI({
   return (
     <span key={keyValue} style={containerStyle}>
       <span style={captionStyle} className="uppercase">
-        {isExtract || isCustom ? poi.name : null}
+        {isExtract || isCustom ? displayName : null}
       </span>
       <span
         onClick={() => {
@@ -132,7 +140,7 @@ function MapPOI({
         <img
           src={poiAsset} // new icon
           style={iconStyle}
-          alt={poi.type + ": " + poi.name + " (POI)"}
+          alt={poi.type + ": " + displayName + " (POI)"}
         />
       </span>
     </span>

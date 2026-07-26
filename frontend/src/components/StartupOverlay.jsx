@@ -4,9 +4,11 @@ import {
   ShutdownApp,
 } from "@bindings/client/app";
 import { useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 import Markdown from "react-markdown";
 
 function StartupOverlay({ versionInfo, setOverlayVisibility }) {
+  const { t } = useTranslation();
   const [isEntering, setIsEntering] = useState(false);
   const [isClosing, setIsClosing] = useState(false);
 
@@ -50,16 +52,16 @@ function StartupOverlay({ versionInfo, setOverlayVisibility }) {
         <div className={S.decor.cornerBL} />
 
         <div className={S.layout.header}>
-          <span className={S.text.statusStamp}>SYSTEM UPDATE DETECTED</span>
+          <span className={S.text.statusStamp}>
+            {t("startup.statusStamp")}
+          </span>
           <h2 className={S.text.title}>
             {versionInfo.current_tag} <span className="opacity-30">→</span>{" "}
             {versionInfo.latest_tag}
           </h2>
         </div>
 
-        <p className={S.text.description}>
-          A newer version of the application is available.
-        </p>
+        <p className={S.text.description}>{t("startup.description")}</p>
 
         <div className={S.layout.contentBody}>
           <div className={`${S.layout.scrollArea} markdown-body`}>
@@ -103,10 +105,10 @@ function StartupOverlay({ versionInfo, setOverlayVisibility }) {
             }}
             className={S.decor.buttonPrimary}
           >
-            UPDATE
+            {t("startup.update")}
           </button>
           <button onClick={handleClose} className={S.decor.buttonSecondary}>
-            MAYBE LATER
+            {t("startup.maybeLater")}
           </button>
         </div>
       </div>

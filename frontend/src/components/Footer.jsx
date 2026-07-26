@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import SettingsPanel from "@components/SettingsPanel";
 import {
   GetMapsObjects,
@@ -8,6 +9,7 @@ import {
 import { Settings } from "lucide-react";
 
 function Footer({ config, setConfig }) {
+  const { t } = useTranslation();
   const [mapObjects, setMapObjects] = useState(null);
   const [showSettingsOverlay, setShowSettingsOverlay] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
@@ -34,20 +36,20 @@ function Footer({ config, setConfig }) {
       {/* 2. THE FOOTER HUD */}
       <div className={S.layout.footerWrapper}>
         <span className={S.text.statusStamp}>
-          BY <span className="text-emerald-500/50">M4ELSTR0M</span>
+          {t("footer.by")} <span className="text-emerald-500/50">M4ELSTR0M</span>
         </span>
 
         <div className={S.layout.controlsGroup}>
           {!mapObjects ? null : (
             <div className={S.layout.selectContainer}>
-              <label className={S.text.selectLabel}>TARKOV MAP TRACKER</label>
+              <label className={S.text.selectLabel}>{t("footer.appName")}</label>
 
               {/* Display for the currently selected map */}
               <button
                 onClick={() => setIsOpen(!isOpen)}
                 className={S.decor.selectField}
               >
-                SELECT MAP
+                {t("footer.selectMap")}
                 <span className="absolute right-3 opacity-30 text-[10px]">
                   ▼
                 </span>
@@ -67,7 +69,9 @@ function Footer({ config, setConfig }) {
                           setIsOpen(false);
                         }}
                       >
-                        {mapobj.display_name}
+                        {t(`mapNames.${mapobj.name}`, {
+                          defaultValue: mapobj.display_name,
+                        })}
                       </div>
                     ))}
                 </div>
