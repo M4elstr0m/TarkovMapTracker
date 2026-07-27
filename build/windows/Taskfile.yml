@@ -40,6 +40,7 @@ tasks:
             ref: .DEV
       - task: common:generate:icons
     cmds:
+      - task: sync:version
       - task: generate:syso
       - go build {{.BUILD_FLAGS}} -o {{.BIN_DIR}}/{{.APP_NAME}}.exe
       - cmd: powershell Remove-item *.syso
@@ -67,6 +68,7 @@ tasks:
           Docker image '{{.CROSS_IMAGE}}' not found.
           Build it first: wails3 task setup:docker
     cmds:
+      - task: sync:version
       - task: generate:syso
       - docker run --rm -v "{{.ROOT_DIR}}:/app" {{.GO_CACHE_MOUNT}} {{.REPLACE_MOUNTS}} -e APP_NAME={{.APP_NAME}} {{.CROSS_IMAGE}} windows {{.DOCKER_ARCH}}
       - docker run --rm -v "{{.ROOT_DIR}}:/app" alpine chown -R $(id -u):$(id -g) /app/bin
@@ -97,6 +99,12 @@ tasks:
       - task: '{{if eq (.FORMAT | default "nsis") "msix"}}create:msix:package{{else}}create:nsis:installer{{end}}'
     vars:
       FORMAT: '{{.FORMAT | default "nsis"}}'
+
+  sync:version:
+    summary: Syncs backend/version/version.go's CurrentTag into build/windows/info.json
+    internal: true
+    cmds:
+      - go run build/sync-version.go
 
   generate:syso:
     summary: Generates Windows `.syso` file

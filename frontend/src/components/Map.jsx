@@ -25,11 +25,11 @@ import PlayerHistory from "@components/PlayerHistory";
 import PingPanel from "./PingPanel";
 
 const POI_OVERRIDES = {
-  custom: "CUSTOM - PINS",
-  lootMedbagSmu06: "LOOT - MEDICAL BAG (SMU06)",
-  lootPcBlock: "LOOT - COMPUTER TOWER",
-  lootShturmansStash: "LOOT - SHTURMAN'S STASH",
-  lootBuriedBarrelCache: "LOOT - BURIED BARREL",
+  custom: "PINS",
+  lootMedbagSmu06: "MEDICAL BAG (SMU06)",
+  lootPcBlock: "COMPUTER TOWER",
+  lootShturmansStash: "SHTURMAN'S STASH",
+  lootBuriedBarrelCache: "BURIED BARREL",
 };
 
 const autoFormatPoiLabel = (key) => {
@@ -41,8 +41,8 @@ const autoFormatPoiLabel = (key) => {
     key
       // Add space before capital letters and numbers
       .replace(/([A-Z0-9])/g, " $1")
-      // Target the prefix specifically
-      .replace(/^(extract|loot)/i, (match) => match.toUpperCase() + " -")
+      // Strip the category prefix (shown by the category header instead)
+      .replace(/^(extract|loot|spawn)/i, "")
       // Clean up
       .toUpperCase()
       .trim()
@@ -53,6 +53,16 @@ const autoFormatPoiLabel = (key) => {
 
 const formatPoiLabel = (t, key) =>
   t(`poi.${key}`, { defaultValue: autoFormatPoiLabel(key) });
+
+const POI_CATEGORY_ORDER = ["custom", "extract", "loot", "spawn", "other"];
+
+const getPoiCategory = (poiType) => {
+  if (poiType === "custom") return "custom";
+  if (poiType.startsWith("extract")) return "extract";
+  if (poiType.startsWith("loot")) return "loot";
+  if (poiType.startsWith("spawn")) return "spawn";
+  return "other";
+};
 
 function Map({ config, setConfig }) {
   const { t } = useTranslation();
@@ -272,9 +282,28 @@ function Map({ config, setConfig }) {
         SetDisplayFilter(key, newValue);
       };
 
-      const poiKeys = Object.keys(mapPOIs).map(
+      const orderedPoiTypes = Object.keys(mapPOIs).sort();
+      const btrStopIndex = orderedPoiTypes.indexOf("btrStop");
+      if (btrStopIndex !== -1) {
+        orderedPoiTypes.splice(btrStopIndex, 1);
+        const spawnPmcIndex = orderedPoiTypes.indexOf("spawnPmc");
+        orderedPoiTypes.splice(
+          spawnPmcIndex === -1 ? orderedPoiTypes.length : spawnPmcIndex + 1,
+          0,
+          "btrStop",
+        );
+      }
+
+      const poiKeys = orderedPoiTypes.map(
         (type) => `mapdisplayfilter_poi_${type}`,
       );
+
+      const poiCategories = POI_CATEGORY_ORDER.map((category) => ({
+        category,
+        types: orderedPoiTypes.filter(
+          (type) => getPoiCategory(type) === category,
+        ),
+      })).filter((group) => group.types.length > 0);
 
       // 2. Determine if all are checked (to control the master checkbox state)
       const allPoisSelected = poiKeys.every((key) => !!config[key]);
@@ -361,23 +390,55 @@ function Map({ config, setConfig }) {
                 />
               </label>
 
-              {/* INDIVIDUAL POIS */}
-              {Object.entries(mapPOIs).map(([poiType]) => {
-                const filterKey = `mapdisplayfilter_poi_${poiType}`;
+              {/* POIS BY CATEGORY */}
+              {poiCategories.map(({ category, types }) => {
+                const categoryKeys = types.map(
+                  (type) => `mapdisplayfilter_poi_${type}`,
+                );
+                const categorySelected = categoryKeys.every(
+                  (key) => !!config[key],
+                );
+
+                const toggleCategory = () => {
+                  const newValue = !categorySelected;
+                  categoryKeys.forEach((key) => {
+                    if (!!config[key] !== newValue) handleCheckboxOnChange(key);
+                  });
+                };
 
                 return (
-                  <div key={filterKey}>
-                    <label className={S.layout.filterRow}>
-                      <span className={S.text.filterLabel}>
-                        {formatPoiLabel(t, poiType)}
+                  <div key={category}>
+                    <label className={`${S.layout.filterRow} cursor-pointer`}>
+                      <span className={S.text.masterLabel}>
+                        {t(`poiCategories.${category}`)}
                       </span>
                       <input
                         type="checkbox"
-                        checked={!!config[filterKey]}
-                        onChange={() => handleCheckboxOnChange(filterKey)}
+                        checked={categorySelected}
+                        onChange={toggleCategory}
                         className={S.decor.checkbox}
                       />
                     </label>
+
+                    {types.map((poiType) => {
+                      const filterKey = `mapdisplayfilter_poi_${poiType}`;
+
+                      return (
+                        <div key={filterKey} className="pl-3">
+                          <label className={S.layout.filterRow}>
+                            <span className={S.text.filterLabel}>
+                              {formatPoiLabel(t, poiType)}
+                            </span>
+                            <input
+                              type="checkbox"
+                              checked={!!config[filterKey]}
+                              onChange={() => handleCheckboxOnChange(filterKey)}
+                              className={S.decor.checkbox}
+                            />
+                          </label>
+                        </div>
+                      );
+                    })}
                   </div>
                 );
               })}

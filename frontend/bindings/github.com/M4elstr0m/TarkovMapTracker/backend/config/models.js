@@ -140,6 +140,13 @@ export class Config {
              */
             this["mapdisplayfilter_poi_extractTransit"] = false;
         }
+        if (!("mapdisplayfilter_poi_spawnPmc" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_poi_spawnPmc"] = false;
+        }
         if (!("mapdisplayfilter_poi_lootBankCashRegister" in $$source)) {
             /**
              * @member
@@ -328,6 +335,13 @@ export class Config {
              * @type {boolean}
              */
             this["mapdisplayfilter_poi_lootWoodenCrate"] = false;
+        }
+        if (!("mapdisplayfilter_poi_btrStop" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_poi_btrStop"] = false;
         }
         if (!("mapdisplayfilter_poi_custom" in $$source)) {
             /**

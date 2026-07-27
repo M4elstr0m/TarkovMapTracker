@@ -24,6 +24,8 @@ const POI_ASSETS = Object.entries(icons).reduce((acc, [path, url]) => {
   return acc;
 }, {});
 
+const SECONDARY_LABEL_TYPES = ["btrStop"];
+
 function MapPOI({
   poi,
   config,
@@ -35,14 +37,17 @@ function MapPOI({
   const { t } = useTranslation();
   const isExtract = poi.type.startsWith("extract");
   const isCustom = poi.type === "custom";
+  const isSecondaryLabel = SECONDARY_LABEL_TYPES.includes(poi.type);
+  const hasCaption = isExtract || isCustom || isSecondaryLabel;
 
-  const displayName = isExtract
-    ? t(`extracts.${poi.type}.${config.current_map}.${poi.name}`, {
-        defaultValue: poi.name,
-      })
-    : poi.name;
+  const displayName =
+    isExtract || isSecondaryLabel
+      ? t(`extracts.${poi.type}.${config.current_map}.${poi.name}`, {
+          defaultValue: poi.name,
+        })
+      : poi.name;
 
-  const minSize = isExtract || isCustom ? 3 : 1;
+  const minSize = isExtract || isCustom || isSecondaryLabel ? 3 : 1;
   const maxSize = isExtract || isCustom ? 10 : 8; // export settings to config.go ??
   const minGap = isCustom ? 0.1 : 0.4;
   const maxGap = isCustom ? 0.2 : 0.6;
@@ -106,11 +111,11 @@ function MapPOI({
     transform: "translateX(-50%)", // Center text horizontally relative to icon
     // marginBottom: `${gap}px`, // Gap between name and icon
 
-    fontSize: `${size * 0.3}px`,
+    fontSize: `${size * (isSecondaryLabel ? 0.23 : 0.3)}px`,
     fontWeight: "bold",
-    WebkitTextStroke: "0.05px black",
-    color: `${getExtractColor(poi.type)}`,
-    textShadow: "1px 1px 2px black",
+    WebkitTextStroke: isSecondaryLabel ? "0.01px black" : "0.05px black",
+    color: isSecondaryLabel ? "#FFFFFF" : `${getExtractColor(poi.type)}`,
+    textShadow: isSecondaryLabel ? "1px 1px 1px black" : "1px 1px 2px black",
     whiteSpace: "nowrap",
 
     pointerEvents: "none",
@@ -126,7 +131,7 @@ function MapPOI({
   return (
     <span key={keyValue} style={containerStyle}>
       <span style={captionStyle} className="uppercase">
-        {isExtract || isCustom ? displayName : null}
+        {hasCaption ? displayName : null}
       </span>
       <span
         onClick={() => {

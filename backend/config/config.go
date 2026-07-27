@@ -131,6 +131,8 @@ type Config struct {
 	MapDisplayFilter_POI_ExtractScav    bool `json:"mapdisplayfilter_poi_extractScav"`
 	MapDisplayFilter_POI_ExtractTransit bool `json:"mapdisplayfilter_poi_extractTransit"`
 
+	MapDisplayFilter_POI_SpawnPmc bool `json:"mapdisplayfilter_poi_spawnPmc"`
+
 	MapDisplayFilter_POI_LootBankCashRegister     bool `json:"mapdisplayfilter_poi_lootBankCashRegister"`
 	MapDisplayFilter_POI_LootBankSafe             bool `json:"mapdisplayfilter_poi_lootBankSafe"`
 	MapDisplayFilter_POI_LootBuriedBarrelCache    bool `json:"mapdisplayfilter_poi_lootBuriedBarrelCache"`
@@ -159,6 +161,8 @@ type Config struct {
 	MapDisplayFilter_POI_LootWoodenAmmoBox        bool `json:"mapdisplayfilter_poi_lootWoodenAmmoBox"`
 	MapDisplayFilter_POI_LootWoodenCrate          bool `json:"mapdisplayfilter_poi_lootWoodenCrate"`
 
+	MapDisplayFilter_POI_BtrStop bool `json:"mapdisplayfilter_poi_btrStop"`
+
 	MapDisplayFilter_POI_Custom bool `json:"mapdisplayfilter_poi_custom"`
 }
 
@@ -172,6 +176,8 @@ func (cfg *Config) GenerateCurrentMapDisplayFiltersDict() map[string]*bool {
 		"mapdisplayfilter_poi_extractShared":  &cfg.MapDisplayFilter_POI_ExtractShared,
 		"mapdisplayfilter_poi_extractScav":    &cfg.MapDisplayFilter_POI_ExtractScav,
 		"mapdisplayfilter_poi_extractTransit": &cfg.MapDisplayFilter_POI_ExtractTransit,
+
+		"mapdisplayfilter_poi_spawnPmc": &cfg.MapDisplayFilter_POI_SpawnPmc,
 
 		"mapdisplayfilter_poi_lootBankCashRegister":     &cfg.MapDisplayFilter_POI_LootBankCashRegister,
 		"mapdisplayfilter_poi_lootBankSafe":             &cfg.MapDisplayFilter_POI_LootBankSafe,
@@ -200,6 +206,8 @@ func (cfg *Config) GenerateCurrentMapDisplayFiltersDict() map[string]*bool {
 		"mapdisplayfilter_poi_lootWeaponBox":            &cfg.MapDisplayFilter_POI_LootWeaponBox,
 		"mapdisplayfilter_poi_lootWoodenAmmoBox":        &cfg.MapDisplayFilter_POI_LootWoodenAmmoBox,
 		"mapdisplayfilter_poi_lootWoodenCrate":          &cfg.MapDisplayFilter_POI_LootWoodenCrate,
+
+		"mapdisplayfilter_poi_btrStop": &cfg.MapDisplayFilter_POI_BtrStop,
 
 		"mapdisplayfilter_poi_custom": &cfg.MapDisplayFilter_POI_Custom,
 	}
