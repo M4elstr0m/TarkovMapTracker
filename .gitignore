@@ -1,5 +1,6 @@
 .task
-bin
+bin/*.exe
+bin/TarkovMapTracker-*/
 frontend/dist
 frontend/node_modules
 node_modules
