@@ -1,9 +1,9 @@
 .task
-bin/*.exe
-bin/TarkovMapTracker-*/
+
 frontend/dist
 frontend/node_modules
 node_modules
+
 build/linux/appimage/build
 build/windows/nsis/MicrosoftEdgeWebview2Setup.exe
 build/android/.gradle
@@ -12,3 +12,7 @@ build/android/build
 testing
 
 *.log
+
+bin/*.exe
+bin/TarkovMapTracker-*/
+bin/TarkovMapTracker-*.zip
