@@ -23,6 +23,7 @@ import {
   Terminal,
   ShieldCheck,
   TriangleAlert,
+  Crosshair,
 } from "lucide-react";
 import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
@@ -46,6 +47,9 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
     config["screenshots_path"],
   );
   const [OptLocale, setOptLocale] = useState(config["locale"]);
+  const [OptAutoFindPlayer, setOptAutoFindPlayer] = useState(
+    config["auto_find_player"],
+  );
 
   const [IsSaved, setIsSaved] = useState(() =>
     getSessionValue("isSaved", true),
@@ -103,13 +107,16 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
     const screenshotsPathChanged =
       OptScreenshotsPath !== config["screenshots_path"];
     const localeChanged = OptLocale !== config["locale"];
+    const autoFindPlayerChanged =
+      OptAutoFindPlayer !== config["auto_find_player"];
 
-    if (localeChanged) {
+    if (localeChanged || autoFindPlayerChanged) {
       PushConfig({
         ...config,
         username: OptUsername,
         screenshots_path: OptScreenshotsPath,
         locale: OptLocale,
+        auto_find_player: OptAutoFindPlayer,
       });
     }
 
@@ -120,12 +127,18 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
       SaveOptScreenshotsPath(OptScreenshotsPath);
     }
 
-    if (usernameChanged || screenshotsPathChanged || localeChanged) {
+    if (
+      usernameChanged ||
+      screenshotsPathChanged ||
+      localeChanged ||
+      autoFindPlayerChanged
+    ) {
       setConfig((prev) => ({
         ...prev,
         username: OptUsername,
         screenshots_path: OptScreenshotsPath,
         locale: OptLocale,
+        auto_find_player: OptAutoFindPlayer,
       }));
     }
 
@@ -251,6 +264,32 @@ function SettingsPanel({ config, setConfig, setOverlayVisibility }) {
                 <Undo2 size={12} />
               </button>
             </div>
+          </div>
+
+          {/* Map Behavior Section */}
+          <div className={S.layout.settingGroup}>
+            <div className="flex items-center gap-2 mb-1">
+              <Crosshair size={10} className="text-emerald-900" />
+              <h3 className={S.text.label}>{t("settings.mapBehavior")}</h3>
+            </div>
+            <button
+              onClick={() => {
+                setIsSaved(false);
+                setOptAutoFindPlayer(!OptAutoFindPlayer);
+              }}
+              className={cn(
+                S.decor.buttonSecondary,
+                "w-full",
+                OptAutoFindPlayer &&
+                  "border-emerald-500/60 bg-emerald-900/30 text-emerald-400",
+              )}
+            >
+              <Crosshair
+                size={12}
+                className={`mr-2 transition-opacity ${OptAutoFindPlayer ? "opacity-100" : "opacity-50"}`}
+              />
+              {t("settings.autoFindPlayer")}
+            </button>
           </div>
 
           {/* Quick Access Folders */}

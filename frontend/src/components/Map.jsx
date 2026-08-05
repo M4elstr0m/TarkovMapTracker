@@ -77,6 +77,9 @@ function Map({ config, setConfig }) {
   const [zoomLevel, setZoomLevel] = useState(1);
   const transformWrapperRef = useRef(null);
 
+  // view-only, never persisted: resets to 0 on every map change
+  const [mapRotation, setMapRotation] = useState(0);
+
   const displayFrameBorder = false;
 
   const [ShowPOICreationOverlay, setShowPOICreationOverlay] = useState(false);
@@ -171,13 +174,26 @@ function Map({ config, setConfig }) {
     // 2. Setup the Listener
     const unsubscribe = Events.On("tmt:map:player-change", (event) => {
       setPlayersData(event.data);
+
+      if (config.auto_find_player) {
+        const self = event.data.find((player) => player.is_self);
+        if (self?.valid) {
+          // the player marker animates to its new position over 0.05s
+          // (see Player.jsx's containerStyle transition) - zooming
+          // immediately would center on the marker's pre-transition
+          // position, so wait for the transition to finish first
+          setTimeout(() => {
+            transformWrapperRef.current?.zoomToElement("player-self");
+          }, 100);
+        }
+      }
     });
 
     // 3. Cleanup: Stop listening when component unmounts
     return () => {
       unsubscribe();
     };
-  }, []);
+  }, [config.auto_find_player]);
 
   useEffect(() => {
     const unsubscribe = Events.On("tmt:map:time-change", (event) => {
@@ -196,6 +212,8 @@ function Map({ config, setConfig }) {
         ...prevConfig,
         ["current_map"]: event.data,
       }));
+
+      setMapRotation(0);
 
       FetchCurrentGlobalMapData()
         .then(setMapData)
@@ -259,6 +277,7 @@ function Map({ config, setConfig }) {
                   poi={poi}
                   config={config}
                   zoomPercent={zoomPercent}
+                  mapRotation={mapRotation}
                   setPOIOverlayVisibility={setShowPOICreationOverlay}
                   setSelectedCustomPOIName={setSelectedCustomPOIName}
                 />
@@ -468,6 +487,7 @@ function Map({ config, setConfig }) {
                   playerData={player}
                   config={config}
                   zoomPercent={zoomPercent}
+                  mapRotation={mapRotation}
                 />
 
                 {showHistory && (
@@ -554,6 +574,25 @@ function Map({ config, setConfig }) {
               <span className={S.text.btnLabel}>{t("common.addPin")}</span>
             </button>
 
+            <div className={S.decor.sliderBox}>
+              <div className="flex items-center justify-between">
+                <span className={S.text.btnLabel}>
+                  {t("common.rotateView")}
+                </span>
+                <span className={S.text.sliderValue}>{mapRotation}°</span>
+              </div>
+              <input
+                type="range"
+                min={0}
+                max={360}
+                step={1}
+                value={mapRotation}
+                onChange={(e) => setMapRotation(Number(e.target.value))}
+                onDoubleClick={() => setMapRotation(0)}
+                className={S.decor.slider}
+              />
+            </div>
+
             {/* Filters is now part of the column at the end */}
             {filtersSettingsContent}
           </div>
@@ -619,7 +658,11 @@ function Map({ config, setConfig }) {
               <div
                 className="map-view relative overflow-visible"
                 ref={containerRef}
-                style={{ "--wails-draggable": "no-drag" }}
+                style={{
+                  "--wails-draggable": "no-drag",
+                  transform: `rotate(${mapRotation}deg)`,
+                  transition: "transform 0.1s linear",
+                }}
                 onContextMenu={(e) => e.preventDefault()}
               >
                 {mapViewContent}
@@ -692,9 +735,14 @@ const S = {
     checkbox:
       "appearance-none w-3.5 h-3.5 border border-emerald-500/40 checked:bg-emerald-500 checked:border-emerald-400 hover:border-emerald-500 cursor-pointer transition-all",
     divider: "border-b border-emerald-900/40 my-2 w-full",
+    sliderBox:
+      "flex flex-col gap-1 px-4 py-2 w-44 bg-black/60 border border-emerald-900/60 text-emerald-500 font-mono",
+    slider:
+      "w-full h-1 accent-emerald-500 cursor-pointer bg-emerald-900/40 appearance-none",
   },
   text: {
     btnLabel: "text-[11px] font-bold tracking-[0.2em] uppercase",
+    sliderValue: "text-[11px] font-bold tracking-[0.1em] text-emerald-400",
     filtersHeader:
       "text-[10px] text-emerald-500/50 font-mono font-bold tracking-widest mb-2 border-b border-emerald-900/20 pb-1 flex items-center",
     timeLabel:

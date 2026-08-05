@@ -2,7 +2,7 @@ import PlayerIcon from "@assets/icons/player.png";
 import FriendlyPlayerIcon from "@assets/icons/friendly_player.png";
 import { useMemo } from "react";
 
-function Player({ playerData, config, zoomPercent, key }) {
+function Player({ playerData, config, zoomPercent, mapRotation = 0, key }) {
   playerData.is_self = true;
 
   const minSize = playerData.is_self ? 3 : 2;
@@ -49,7 +49,9 @@ function Player({ playerData, config, zoomPercent, key }) {
     position: "absolute",
     bottom: "60%", // Position it exactly above the top of the container
     left: "50%",
-    transform: "translateX(-50%)", // Center text horizontally relative to icon
+    // Cancel out the map's own rotation so the caption stays screen-upright
+    // (the icon itself is left alone - its heading should rotate with the map)
+    transform: `translateX(-50%) rotate(${-mapRotation}deg)`,
     marginBottom: `${gap}px`, // Gap between name and icon
 
     fontSize: `${size * 0.2 + 0.7}px`,

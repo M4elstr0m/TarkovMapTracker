@@ -30,6 +30,7 @@ function MapPOI({
   poi,
   config,
   zoomPercent,
+  mapRotation = 0,
   keyValue,
   setPOIOverlayVisibility,
   setSelectedCustomPOIName,
@@ -70,8 +71,9 @@ function MapPOI({
     top: `${poi.coordinates.y}px`,
     width: `${size}px`,
     height: `${size}px`,
-    // This centers the entire "player box" on the coordinates
-    transform: "translate(-50%, -50%)",
+    // This centers the entire "player box" on the coordinates, and cancels
+    // out the map's own rotation so the icon+caption stay screen-upright
+    transform: `translate(-50%, -50%) rotate(${-mapRotation}deg)`,
     transition: "all 0.05s linear",
     zIndex: isCustom ? 8 : isExtract ? 7 : 6,
   };

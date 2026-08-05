@@ -3,6 +3,7 @@
     "resetView": "RÉINITIALISER LA VUE",
     "findPlayer": "TROUVER LE JOUEUR",
     "addPin": "AJOUTER UN POINT",
+    "rotateView": "PIVOTER LA VUE",
     "close": "FERMER",
     "cancel": "ANNULER",
     "delete": "SUPPRIMER"
@@ -24,6 +25,8 @@
     "username": "Pseudo",
     "screenshotsDirectory": "Dossier des captures d'écran",
     "language": "Langue",
+    "mapBehavior": "Comportement de la carte",
+    "autoFindPlayer": "CENTRER SUR LE JOUEUR À CHAQUE CAPTURE",
     "logsFolder": "DOSSIER DES JOURNAUX",
     "screenshotsFolder": "DOSSIER DES CAPTURES",
     "clearLogsArmed": "EFFACEMENT DES JOURNAUX (ARMÉ)",

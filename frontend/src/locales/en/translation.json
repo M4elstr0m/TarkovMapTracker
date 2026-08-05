@@ -3,6 +3,7 @@
     "resetView": "RESET VIEW",
     "findPlayer": "FIND PLAYER",
     "addPin": "ADD PIN",
+    "rotateView": "ROTATE VIEW",
     "close": "CLOSE",
     "cancel": "CANCEL",
     "delete": "DELETE"
@@ -24,6 +25,8 @@
     "username": "Username",
     "screenshotsDirectory": "Screenshots Directory",
     "language": "Language",
+    "mapBehavior": "Map Behavior",
+    "autoFindPlayer": "AUTO FIND PLAYER ON SCREENSHOT",
     "logsFolder": "LOGS FOLDER",
     "screenshotsFolder": "SCREENSHOTS FOLDER",
     "clearLogsArmed": "CLEAR LOGS (ARMED)",

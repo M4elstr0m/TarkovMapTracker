@@ -3,6 +3,7 @@
     "resetView": "重置视图",
     "findPlayer": "查找玩家",
     "addPin": "添加标记",
+    "rotateView": "旋转视图",
     "close": "关闭",
     "cancel": "取消",
     "delete": "删除"
@@ -24,6 +25,8 @@
     "username": "用户名",
     "screenshotsDirectory": "截图目录",
     "language": "语言",
+    "mapBehavior": "地图行为",
+    "autoFindPlayer": "截图时自动定位玩家",
     "logsFolder": "日志文件夹",
     "screenshotsFolder": "截图文件夹",
     "clearLogsArmed": "清除日志（已启用）",

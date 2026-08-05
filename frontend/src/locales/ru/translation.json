@@ -3,6 +3,7 @@
     "resetView": "СБРОСИТЬ ВИД",
     "findPlayer": "НАЙТИ ИГРОКА",
     "addPin": "ДОБАВИТЬ МЕТКУ",
+    "rotateView": "ПОВЕРНУТЬ ВИД",
     "close": "ЗАКРЫТЬ",
     "cancel": "ОТМЕНА",
     "delete": "УДАЛИТЬ"
@@ -24,6 +25,8 @@
     "username": "Имя пользователя",
     "screenshotsDirectory": "Папка со скриншотами",
     "language": "Язык",
+    "mapBehavior": "Поведение карты",
+    "autoFindPlayer": "ЦЕНТРИРОВАТЬ НА ИГРОКЕ ПРИ СКРИНШОТЕ",
     "logsFolder": "ПАПКА ЖУРНАЛОВ",
     "screenshotsFolder": "ПАПКА СО СКРИНШОТАМИ",
     "clearLogsArmed": "ОЧИСТКА ЖУРНАЛОВ (АКТИВНА)",
