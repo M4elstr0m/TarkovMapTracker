@@ -33,7 +33,12 @@ func NewPusher(target, token string) (*Pusher, error) {
 		target: u,
 		token:  token,
 		ch:     make(chan string, 32),
-		client: &http.Client{Timeout: 5 * time.Second},
+		client: &http.Client{
+			Timeout: 5 * time.Second,
+			CheckRedirect: func(req *http.Request, via []*http.Request) error {
+				return http.ErrUseLastResponse
+			},
+		},
 	}, nil
 }
 
@@ -51,6 +56,12 @@ func normalizePushURL(s string) (string, error) {
 	}
 	if u.Host == "" {
 		return "", fmt.Errorf("push URL has no host: %q", s)
+	}
+	if u.User != nil {
+		return "", fmt.Errorf("push URL must not contain credentials: %q", s)
+	}
+	if !isLocalHost(u.Hostname()) {
+		return "", fmt.Errorf("push URL host %q is not local: only loopback or private LAN addresses (RFC1918, ULA, link-local) are allowed", u.Hostname())
 	}
 	if u.Path == "" || u.Path == "/" {
 		u.Path = "/api/ingest"

@@ -20,10 +20,10 @@ func main() {
 	log.SetPrefix("[tmt] ")
 
 	var (
-		listenAddr  = flag.String("listen", "127.0.0.1:17321", "HTTP listen address for the localhost UI/API")
+		listenAddr  = flag.String("listen", "127.0.0.1:17321", "HTTP listen address: loopback or private LAN IP only (e.g. 192.168.1.50:17321)")
 		watchPath   = flag.String("watch", "", "screenshots directory (overrides saved config; accepts the parent 'Escape from Tarkov' folder too)")
 		mapName     = flag.String("map", "", "initial map name (overrides saved config)")
-		pushTarget  = flag.String("push", "", "forward new screenshot filenames to another instance, e.g. http://192.168.1.20:17321")
+		pushTarget  = flag.String("push", "", "forward new screenshot filenames to a loopback or private LAN target, e.g. http://192.168.1.50:17321")
 		token       = flag.String("token", os.Getenv("TMT_TOKEN"), "shared secret for /api/ingest (X-TMT-Token header or ?token=)")
 		dataDirFlag = flag.String("data-dir", "", "config/pins directory (default: user config dir/tarkov-map-tracker)")
 		poll        = flag.Duration("poll", 250*time.Millisecond, "screenshots folder poll interval")
@@ -85,13 +85,17 @@ func main() {
 	cfg := app.Config()
 	var srv *http.Server
 	if !*noServer {
-		ln, err := net.Listen("tcp", *listenAddr)
+		safeListen, err := normalizeLocalListen(*listenAddr)
 		if err != nil {
-			log.Fatalf("listen %s: %v", *listenAddr, err)
+			log.Fatalf("listen: %v", err)
+		}
+		ln, err := net.Listen("tcp", safeListen)
+		if err != nil {
+			log.Fatalf("listen %s: %v", safeListen, err)
 		}
 		browserURL := "http://" + browserHostPort(ln.Addr().String()) + "/"
 		srv = &http.Server{
-			Handler:           app.Handler(),
+			Handler:           localOnly(app.Handler()),
 			ReadHeaderTimeout: 5 * time.Second,
 		}
 		go func() {
@@ -101,6 +105,7 @@ func main() {
 			}
 		}()
 		log.Printf("Tarkov Map Tracker %s (upstream UI) listening on %s", appVersion, browserURL)
+		log.Printf("network exposure: localhost/private LAN only (no UPnP/NAT-PMP/port forwarding)")
 		log.Printf("data directory: %s", dataDir)
 		if *noWatch {
 			log.Printf("screenshot watching disabled (--no-watch)")
