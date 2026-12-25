@@ -46,6 +46,11 @@ func TestParseLogMapLine(t *testing.T) {
 			"lighthouse", true,
 		},
 		{
+			"transit with trailing fields",
+			`2026-12-16 09:46:20.412|Debug|application|[Transit] Flag:Common, RaidId:abc, Count:0, Locations:bigmap -> shoreline, Extra: value`,
+			"shoreline", true,
+		},
+		{
 			"unknown map ignored",
 			`TRACE-NetworkGameCreate Location: arena_unknown, Sid: x`,
 			"", false,

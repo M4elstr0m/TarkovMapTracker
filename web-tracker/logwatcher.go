@@ -297,7 +297,11 @@ func parseLogMapLine(line string) (string, bool) {
 		if m := logTransitRe.FindStringSubmatch(line); len(m) > 1 {
 			last := ""
 			for _, part := range strings.Split(m[1], "->") {
-				token := strings.TrimSpace(strings.Trim(part, "',.;\""))
+				fields := strings.Fields(part)
+				if len(fields) == 0 {
+					continue
+				}
+				token := strings.Trim(fields[0], "',.;\"")
 				if token != "" {
 					last = token
 				}
