@@ -10,7 +10,6 @@ import (
 	"path/filepath"
 	"regexp"
 	"runtime"
-	"sort"
 	"strings"
 	"time"
 )
@@ -89,6 +88,9 @@ func discoverLogsPath() string {
 		`C:\Battlestate Games\Escape from Tarkov\Logs`,
 		`C:\Battlestate Games\EscapeFromTarkov\Logs`,
 		`C:\Battlestate Games\EFT\Logs`,
+		`C:\Battlestate Games\Escape from Tarkov\build\Logs`,
+		`C:\Games\Escape from Tarkov\Logs`,
+		`C:\Games\EscapeFromTarkov\Logs`,
 		`C:\Program Files\Battlestate Games\EscapeFromTarkov\Logs`,
 		`C:\Program Files\Battlestate Games\Escape from Tarkov\Logs`,
 		`C:\Program Files (x86)\Battlestate Games\EscapeFromTarkov\Logs`,
@@ -99,15 +101,54 @@ func discoverLogsPath() string {
 	} {
 		add(root)
 	}
+	oneDrive := strings.TrimSpace(os.Getenv("OneDrive"))
+	if oneDrive != "" {
+		add(filepath.Join(oneDrive, "Documents", "Escape from Tarkov", "Logs"))
+		add(filepath.Join(oneDrive, "Documents", "Battlestate Games", "EscapeFromTarkov", "Logs"))
+	}
 	for c := 'D'; c <= 'Z'; c++ {
 		add(fmt.Sprintf(`%c:\Battlestate Games\Escape from Tarkov\Logs`, c))
 		add(fmt.Sprintf(`%c:\Battlestate Games\EscapeFromTarkov\Logs`, c))
 		add(fmt.Sprintf(`%c:\Battlestate Games\EFT\Logs`, c))
+		add(fmt.Sprintf(`%c:\Escape from Tarkov\Logs`, c))
+		add(fmt.Sprintf(`%c:\EFT\Logs`, c))
+		add(fmt.Sprintf(`%c:\Games\Escape from Tarkov\Logs`, c))
+		add(fmt.Sprintf(`%c:\Games\EscapeFromTarkov\Logs`, c))
 		add(fmt.Sprintf(`%c:\SteamLibrary\steamapps\common\Escape from Tarkov\Logs`, c))
 		add(fmt.Sprintf(`%c:\SteamLibrary\steamapps\common\Escape from Tarkov\build\Logs`, c))
 		add(fmt.Sprintf(`%c:\Program Files (x86)\Steam\steamapps\common\Escape from Tarkov\Logs`, c))
 	}
 	for _, candidate := range candidates {
+		if existingDir(candidate) {
+			return candidate
+		}
+	}
+	if running := runningGameLogsPath(); running != "" {
+		return running
+	}
+	return ""
+}
+
+// runningGameLogsPath derives the Logs folder from the running game process
+// when the game was installed to a non-standard drive/folder.
+func runningGameLogsPath() string {
+	if runtime.GOOS != "windows" {
+		return ""
+	}
+	ctx, cancel := context.WithTimeout(context.Background(), 3*time.Second)
+	defer cancel()
+	raw, err := exec.CommandContext(ctx, "powershell", "-NoProfile", "-NonInteractive", "-WindowStyle", "Hidden", "-Command",
+		`(Get-Process -Name EscapeFromTarkov -ErrorAction SilentlyContinue | Select-Object -First 1).Path`).Output()
+	if err != nil {
+		return ""
+	}
+	exe := strings.TrimSpace(string(raw))
+	if exe == "" {
+		return ""
+	}
+	base := filepath.Dir(exe)
+	for _, rel := range []string{"Logs", filepath.Join("build", "Logs"), filepath.Join("..", "Logs")} {
+		candidate := filepath.Clean(filepath.Join(base, rel))
 		if existingDir(candidate) {
 			return candidate
 		}
@@ -231,41 +272,42 @@ func findApplicationLog(root string) (string, error) {
 	if !st.IsDir() {
 		return root, nil
 	}
-	if file, ok := newestApplicationLog(root); ok {
+	if file, _, ok := latestApplicationLog(root); ok {
 		return file, nil
 	}
 	entries, err := os.ReadDir(root)
 	if err != nil {
 		return "", err
 	}
-	dirs := make([]os.DirEntry, 0, len(entries))
+	var best string
+	var bestMod time.Time
 	for _, ent := range entries {
-		if ent.IsDir() {
-			dirs = append(dirs, ent)
+		if !ent.IsDir() {
+			continue
+		}
+		file, mod, ok := latestApplicationLog(filepath.Join(root, ent.Name()))
+		if !ok {
+			continue
+		}
+		if best == "" || mod.After(bestMod) {
+			best, bestMod = file, mod
 		}
 	}
-	sort.SliceStable(dirs, func(i, j int) bool {
-		// Tarkov log folder names start with log_YYYY.MM.DD_HH-MM-SS and sort
-		// chronologically as strings; fall back to mod time on ties.
-		if dirs[i].Name() != dirs[j].Name() {
-			return dirs[i].Name() > dirs[j].Name()
-		}
-		ai, _ := dirs[i].Info()
-		aj, _ := dirs[j].Info()
-		return ai.ModTime().After(aj.ModTime())
-	})
-	for _, ent := range dirs {
-		if file, ok := newestApplicationLog(filepath.Join(root, ent.Name())); ok {
-			return file, nil
-		}
+	if best != "" {
+		return best, nil
 	}
 	return "", fmt.Errorf("no application*.log found")
 }
 
 func newestApplicationLog(dir string) (string, bool) {
+	file, _, ok := latestApplicationLog(dir)
+	return file, ok
+}
+
+func latestApplicationLog(dir string) (string, time.Time, bool) {
 	entries, err := os.ReadDir(dir)
 	if err != nil {
-		return "", false
+		return "", time.Time{}, false
 	}
 	var best string
 	var bestMod time.Time
@@ -286,7 +328,7 @@ func newestApplicationLog(dir string) (string, bool) {
 			best, bestMod = full, info.ModTime()
 		}
 	}
-	return best, best != ""
+	return best, bestMod, best != ""
 }
 
 func (l *LogWatcher) tailFile(path string) {

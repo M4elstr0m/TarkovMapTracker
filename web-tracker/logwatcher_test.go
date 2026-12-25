@@ -105,6 +105,46 @@ func TestFindRotatedApplicationLogAndDiscovery(t *testing.T) {
 	}
 }
 
+func TestFindApplicationLogPicksNewestSessionByTime(t *testing.T) {
+	root := t.TempDir()
+	// Tarkov folder timestamps are not zero-padded; lexicographic ordering would
+	// put "7-47-45" after "10-00-00" on the same day.
+	oldDir := filepath.Join(root, "log_2026.12.25_7-47-45_1.3.5.1.49322")
+	newDir := filepath.Join(root, "log_2026.12.25_10-00-00_1.3.5.1.49322")
+	for _, dir := range []string{oldDir, newDir} {
+		if err := os.MkdirAll(dir, 0o755); err != nil {
+			t.Fatal(err)
+		}
+	}
+	oldFile := filepath.Join(oldDir, "application.log")
+	newFile := filepath.Join(newDir, "application.log")
+	if err := os.WriteFile(oldFile, []byte("old\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(newFile, []byte("new\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	oldTime := time.Now().Add(-time.Minute)
+	if err := os.Chtimes(oldFile, oldTime, oldTime); err != nil {
+		t.Fatal(err)
+	}
+	got, err := findApplicationLog(root)
+	if err != nil {
+		t.Fatalf("findApplicationLog: %v", err)
+	}
+	if got != newFile {
+		t.Fatalf("findApplicationLog = %q; want %q", got, newFile)
+	}
+	// Passing the exact session folder given in the Windows log report must work.
+	got, err = findApplicationLog(oldDir)
+	if err != nil {
+		t.Fatalf("findApplicationLog(session): %v", err)
+	}
+	if got != oldFile {
+		t.Fatalf("findApplicationLog(session) = %q; want %q", got, oldFile)
+	}
+}
+
 func TestLogWatcherAutoSwitchesMap(t *testing.T) {
 	app, err := NewApp(t.TempDir(), "")
 	if err != nil {
