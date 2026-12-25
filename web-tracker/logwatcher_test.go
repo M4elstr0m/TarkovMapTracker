@@ -56,8 +56,13 @@ func TestParseLogMapLine(t *testing.T) {
 			"", false,
 		},
 		{
-			"unrelated line ignored",
+			"generic Location line",
 			`2026-12-16 09:46:20.412|Info|application|Something else Location: woods`,
+			"woods", true,
+		},
+		{
+			"non-map Location ignored",
+			`2026-12-16 09:46:20.412|Info|application|Something else Location: unknown_place`,
 			"", false,
 		},
 	}
@@ -66,6 +71,37 @@ func TestParseLogMapLine(t *testing.T) {
 		if tc.ok != ok || got != tc.want {
 			t.Errorf("%s: parseLogMapLine = (%q, %v); want (%q, %v)", tc.name, got, ok, tc.want, tc.ok)
 		}
+	}
+}
+
+func TestFindRotatedApplicationLogAndDiscovery(t *testing.T) {
+	root := t.TempDir()
+	logDir := filepath.Join(root, "log_2026.12.25_09-00-00_test")
+	if err := os.MkdirAll(logDir, 0o755); err != nil {
+		t.Fatal(err)
+	}
+	oldFile := filepath.Join(logDir, "application.log")
+	newerFile := filepath.Join(logDir, "application_000.log")
+	if err := os.WriteFile(oldFile, []byte("old\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(newerFile, []byte("new\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	oldTime := time.Now().Add(-time.Minute)
+	if err := os.Chtimes(oldFile, oldTime, oldTime); err != nil {
+		t.Fatal(err)
+	}
+	got, err := findApplicationLog(root)
+	if err != nil {
+		t.Fatalf("findApplicationLog: %v", err)
+	}
+	if got != newerFile {
+		t.Fatalf("findApplicationLog = %q; want %q", got, newerFile)
+	}
+	t.Setenv("TARKOV_LOGS_PATH", root)
+	if discovered := discoverLogsPath(); discovered != root {
+		t.Fatalf("discoverLogsPath = %q; want %q", discovered, root)
 	}
 }
 

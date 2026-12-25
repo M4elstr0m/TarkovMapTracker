@@ -61,9 +61,10 @@ The watcher accepts either `…\Escape from Tarkov\Screenshots` or its parent `�
 
 By default the app also tails Tarkov's newest `Logs\log_*\application.log` and switches the active map automatically when the game reports a raid location:
 
-- Windows auto-detects `%LOCALAPPDATA%\Battlestate Games\EFT\Logs`.
+- Windows auto-discovers the Logs folder like other companion tools: environment `TARKOV_LOGS_PATH`, Uninstall registry `InstallLocation\Logs`, `%LOCALAPPDATA%\Battlestate Games\...\Logs`, Documents, standard Battlestate/Steam install paths, and other fixed drives.
 - Linux/mounted logs: pass `--logs "/path/to/EFT/Logs"` or set `TARKOV_LOGS_PATH` (can be the Logs root, a `log_*` folder, or `application.log`).
-- Parsed lines include `TRACE-NetworkGameCreate ... Location: bigmap`, `LocationLoaded ... Location: Interchange`, and PvE `[Transit] ... Locations:bigmap -> woods` (last entry is the current map).
+- Picks the newest `log_*` directory and newest `application*.log` file (including rotated `application_000.log`).
+- Parses any map `Location:` value in `application*.log` (such as `TRACE-NetworkGameCreate ... Location: bigmap` or `LocationLoaded ... Location: Interchange`) and PvE `[Transit] ... Locations:bigmap -> woods` (last entry is the current map).
 - Internal IDs map to the bundled UI maps: `bigmap`→customs, `factory4_day`/`factory4_night`→factory, `shopping_mall`→interchange, `laboratory`/`labs`→labs, `rezervbase`→reserve, `tarkovstreets`/`city`→streets, `sandbox`/`sandbox_high`→groundzero, plus shoreline, lighthouse, woods, labyrinth, terminal.
 - In Windows→Linux push mode the detected map is pushed before the screenshot, and `/api/ingest` accepts map-only `{"map":"customs"}` updates.
 - Disable with `--no-logs` if you prefer manual map selection.
