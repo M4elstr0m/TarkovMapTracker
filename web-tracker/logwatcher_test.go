@@ -105,6 +105,22 @@ func TestFindRotatedApplicationLogAndDiscovery(t *testing.T) {
 	}
 }
 
+func TestLatestApplicationLogWithTarkovPrefix(t *testing.T) {
+	dir := t.TempDir()
+	appLog := filepath.Join(dir, "2026.12.25_7-47-45_1.3.5.1.49322 application_000.log")
+	other := filepath.Join(dir, "2026.12.25_7-47-45_1.3.5.1.49322 files-checker_000.log")
+	if err := os.WriteFile(appLog, []byte("{}"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(other, []byte("{}"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	got, ok := newestApplicationLog(dir)
+	if !ok || got != appLog {
+		t.Fatalf("newestApplicationLog = (%q, %v); want (%q, true)", got, ok, appLog)
+	}
+}
+
 func TestFindApplicationLogPicksNewestSessionByTime(t *testing.T) {
 	root := t.TempDir()
 	// Tarkov folder timestamps are not zero-padded; lexicographic ordering would

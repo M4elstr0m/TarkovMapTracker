@@ -316,7 +316,7 @@ func latestApplicationLog(dir string) (string, time.Time, bool) {
 			continue
 		}
 		name := strings.ToLower(ent.Name())
-		if !strings.HasPrefix(name, "application") || !strings.HasSuffix(name, ".log") {
+		if !strings.Contains(name, "application") || !strings.HasSuffix(name, ".log") {
 			continue
 		}
 		info, err := ent.Info()

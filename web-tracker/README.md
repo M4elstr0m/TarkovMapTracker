@@ -64,7 +64,8 @@ By default the app also tails Tarkov's newest `Logs\log_*\application.log` and s
 - Windows auto-discovers the Logs folder like other companion tools: environment `TARKOV_LOGS_PATH`, Uninstall registry `InstallLocation\Logs`, `%LOCALAPPDATA%\Battlestate Games\...\Logs`, Documents, standard Battlestate/Steam install paths, and other fixed drives.
 - Linux/mounted logs: pass `--logs "/path/to/EFT/Logs"` or set `TARKOV_LOGS_PATH` (can be the Logs root, a `log_*` folder, or `application.log`).
 - Picks the newest `application*.log` across all `log_*` directories by file modification time (including rotated `application_000.log` and non-zero-padded folder times such as `log_2026.12.25_7-47-45_...`). `--logs` may point to the `Logs` root, a specific `log_*` session folder, or `application.log`.
-- Parses any map `Location:` value in `application*.log` (such as `TRACE-NetworkGameCreate ... Location: bigmap` or `LocationLoaded ... Location: Interchange`) and PvE `[Transit] ... Locations:bigmap -> woods` (last entry is the current map).
+- Recognizes Tarkov's timestamp-prefixed log filenames such as `2026.12.25_7-47-45_1.3.5.1.49322 application_000.log` as well as plain `application.log`.
+- Parses any map `Location:` value in the application log (such as `TRACE-NetworkGameCreate ... Location: bigmap` or `LocationLoaded ... Location: Interchange`) and PvE `[Transit] ... Locations:bigmap -> woods` (last entry is the current map).
 - Internal IDs map to the bundled UI maps: `bigmap`→customs, `factory4_day`/`factory4_night`→factory, `shopping_mall`→interchange, `laboratory`/`labs`→labs, `rezervbase`→reserve, `tarkovstreets`/`city`→streets, `sandbox`/`sandbox_high`→groundzero, plus shoreline, lighthouse, woods, labyrinth, terminal.
 - In Windows→Linux push mode the detected map is pushed before the screenshot, and `/api/ingest` accepts map-only `{"map":"customs"}` updates.
 - Disable with `--no-logs` if you prefer manual map selection.
