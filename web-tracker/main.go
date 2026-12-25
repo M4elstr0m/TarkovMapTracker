@@ -20,13 +20,15 @@ func main() {
 	log.SetPrefix("[tmt] ")
 
 	var (
-		listenAddr  = flag.String("listen", "127.0.0.1:17321", "HTTP listen address: loopback or private LAN IP only (e.g. 192.168.1.50:17321)")
+		listenAddr  = flag.String("listen", "0.0.0.0:17321", "HTTP listen address: wildcard, loopback or private LAN IP (default 0.0.0.0:17321; app rejects public clients)")
 		watchPath   = flag.String("watch", "", "screenshots directory (overrides saved config; accepts the parent 'Escape from Tarkov' folder too)")
 		mapName     = flag.String("map", "", "initial map name (overrides saved config)")
-		pushTarget  = flag.String("push", "", "forward new screenshot filenames to a loopback or private LAN target, e.g. http://192.168.1.50:17321")
+		pushTarget  = flag.String("push", "", "forward new screenshot/map updates to a loopback or private LAN target, e.g. http://192.168.1.50:17321")
+		logsPath    = flag.String("logs", os.Getenv("TARKOV_LOGS_PATH"), "Tarkov Logs directory or application.log for automatic map detection (auto-detected on Windows)")
+		noLogs      = flag.Bool("no-logs", false, "disable automatic map detection from Tarkov game logs")
 		token       = flag.String("token", os.Getenv("TMT_TOKEN"), "shared secret for /api/ingest (X-TMT-Token header or ?token=)")
 		dataDirFlag = flag.String("data-dir", "", "config/pins directory (default: user config dir/tarkov-map-tracker)")
-		poll        = flag.Duration("poll", 250*time.Millisecond, "screenshots folder poll interval")
+		poll        = flag.Duration("poll", 250*time.Millisecond, "screenshot/log poll interval")
 		noOpen      = flag.Bool("no-open", false, "do not open the browser on startup")
 		noServer    = flag.Bool("no-server", false, "watcher only; requires --push")
 		noWatch     = flag.Bool("no-watch", false, "server only; do not watch the screenshots folder")
@@ -78,6 +80,9 @@ func main() {
 	if !*noWatch {
 		go NewWatcher(app, *poll, pusher).Run(ctx)
 	}
+	if !*noLogs {
+		go NewLogWatcher(app, *logsPath, *poll, pusher).Run(ctx)
+	}
 	if pusher != nil {
 		go pusher.Run(ctx)
 	}
@@ -105,7 +110,7 @@ func main() {
 			}
 		}()
 		log.Printf("Tarkov Map Tracker %s (upstream UI) listening on %s", appVersion, browserURL)
-		log.Printf("network exposure: localhost/private LAN only (no UPnP/NAT-PMP/port forwarding)")
+		log.Printf("network exposure: listen=%s; HTTP requests restricted to localhost/private LAN (no UPnP/NAT-PMP/port forwarding)", ln.Addr().String())
 		log.Printf("data directory: %s", dataDir)
 		if *noWatch {
 			log.Printf("screenshot watching disabled (--no-watch)")
@@ -114,8 +119,11 @@ func main() {
 		} else {
 			log.Printf("screenshots folder not configured; set it in Settings, pass --watch, or push from Windows with --push")
 		}
+		if *noLogs {
+			log.Printf("game-log map auto-detection disabled (--no-logs)")
+		}
 		if pusher != nil {
-			log.Printf("forwarding new screenshots to %s", pusher.target)
+			log.Printf("forwarding new screenshots/map updates to %s", pusher.target)
 		}
 		if !*noOpen {
 			go func() {
@@ -138,8 +146,11 @@ func main() {
 		} else {
 			log.Printf("screenshots folder not configured; pass --watch")
 		}
+		if *noLogs {
+			log.Printf("game-log map auto-detection disabled (--no-logs)")
+		}
 		if pusher != nil {
-			log.Printf("forwarding new screenshots to %s", pusher.target)
+			log.Printf("forwarding new screenshots/map updates to %s", pusher.target)
 		}
 	}
 

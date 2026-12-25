@@ -17,10 +17,25 @@ import (
 // Pusher forwards newly detected screenshot filenames to another instance of
 // this app (for example the Linux machine showing the map while Windows runs
 // the game). The receiving instance re-parses the filename.
+type pushUpdate struct {
+	Filename string `json:"filename,omitempty"`
+	Map      string `json:"map,omitempty"`
+}
+
+func (u pushUpdate) label() string {
+	if u.Map != "" && u.Filename == "" {
+		return "map " + u.Map
+	}
+	if u.Map != "" {
+		return "map " + u.Map + " / " + u.Filename
+	}
+	return u.Filename
+}
+
 type Pusher struct {
 	target string
 	token  string
-	ch     chan string
+	ch     chan pushUpdate
 	client *http.Client
 }
 
@@ -32,7 +47,7 @@ func NewPusher(target, token string) (*Pusher, error) {
 	return &Pusher{
 		target: u,
 		token:  token,
-		ch:     make(chan string, 32),
+		ch:     make(chan pushUpdate, 32),
 		client: &http.Client{
 			Timeout: 5 * time.Second,
 			CheckRedirect: func(req *http.Request, via []*http.Request) error {
@@ -70,10 +85,21 @@ func normalizePushURL(s string) (string, error) {
 }
 
 func (p *Pusher) Enqueue(name string) {
+	p.EnqueueUpdate(pushUpdate{Filename: name})
+}
+
+func (p *Pusher) EnqueueMap(mapName string) {
+	p.EnqueueUpdate(pushUpdate{Map: mapName})
+}
+
+func (p *Pusher) EnqueueUpdate(update pushUpdate) {
+	if update.Filename == "" && update.Map == "" {
+		return
+	}
 	select {
-	case p.ch <- name:
+	case p.ch <- update:
 	default:
-		log.Printf("push queue full, dropping %s", name)
+		log.Printf("push queue full, dropping %s", update.label())
 	}
 }
 
@@ -82,16 +108,19 @@ func (p *Pusher) Run(ctx context.Context) {
 		select {
 		case <-ctx.Done():
 			return
-		case name := <-p.ch:
-			if err := p.send(ctx, name); err != nil && !errors.Is(err, context.Canceled) {
-				log.Printf("push %s -> %s failed: %v", name, p.target, err)
+		case update := <-p.ch:
+			if err := p.send(ctx, update); err != nil && !errors.Is(err, context.Canceled) {
+				log.Printf("push %s -> %s failed: %v", update.label(), p.target, err)
 			}
 		}
 	}
 }
 
-func (p *Pusher) send(ctx context.Context, name string) error {
-	body, err := json.Marshal(map[string]string{"filename": name})
+func (p *Pusher) send(ctx context.Context, update pushUpdate) error {
+	if update.Filename == "" && update.Map == "" {
+		return errors.New("empty push update")
+	}
+	body, err := json.Marshal(update)
 	if err != nil {
 		return err
 	}

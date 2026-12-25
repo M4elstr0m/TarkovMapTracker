@@ -24,7 +24,7 @@ import (
 	"time"
 )
 
-const appVersion = "0.2.0"
+const appVersion = "0.2.1"
 
 const (
 	maxHistory      = 9
@@ -1415,6 +1415,18 @@ func (a *App) handleIngest(w http.ResponseWriter, r *http.Request) {
 		req.Filename = string(body)
 	}
 
+	mapOverride := strings.TrimSpace(req.Map)
+	if strings.TrimSpace(req.Filename) == "" && mapOverride != "" &&
+		req.X == nil && req.Y == nil && req.Z == nil &&
+		req.Qx == nil && req.Qy == nil && req.Qz == nil && req.Qw == nil {
+		if err := a.bindChangeMap(mapOverride); err != nil {
+			respondError(w, http.StatusBadRequest, err.Error())
+			return
+		}
+		respondJSON(w, http.StatusAccepted, map[string]any{"ok": true, "map": mapOverride})
+		return
+	}
+
 	var data ScreenshotData
 	if strings.TrimSpace(req.Filename) != "" {
 		d, err := ParseScreenshotFilename(req.Filename)
@@ -1447,7 +1459,7 @@ func (a *App) handleIngest(w http.ResponseWriter, r *http.Request) {
 		}
 		data.YawDeg = YawDegrees(data.Qx, data.Qy, data.Qz, data.Qw)
 	}
-	if err := a.ApplyScreenshot(data, strings.TrimSpace(req.Map)); err != nil {
+	if err := a.ApplyScreenshot(data, mapOverride); err != nil {
 		respondError(w, http.StatusBadRequest, err.Error())
 		return
 	}

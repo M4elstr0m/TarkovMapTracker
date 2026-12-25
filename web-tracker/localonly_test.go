@@ -19,6 +19,8 @@ func TestNormalizeLocalListen(t *testing.T) {
 		"172.16.0.1:17321":     "172.16.0.1:17321",
 		"[fd00::1]:17321":      "[fd00::1]:17321",
 		"[fe80::1%eth0]:17321": "[fe80::1%eth0]:17321",
+		"0.0.0.0:17321":        "0.0.0.0:17321",
+		"[::]:17321":           "[::]:17321",
 	}
 	for in, want := range valid {
 		got, err := normalizeLocalListen(in)
@@ -27,7 +29,7 @@ func TestNormalizeLocalListen(t *testing.T) {
 		}
 	}
 	invalid := []string{
-		"", "127.0.0.1", ":17321", "0.0.0.0:17321", "[::]:17321",
+		"", "127.0.0.1", ":17321",
 		"8.8.8.8:17321", "172.32.0.1:17321", "192.169.1.1:17321",
 		"100.64.0.1:17321", "example.com:17321", "[2001:db8::1]:17321",
 	}
@@ -129,7 +131,7 @@ func TestPusherDoesNotFollowRedirects(t *testing.T) {
 	if err != nil {
 		t.Fatalf("NewPusher: %v", err)
 	}
-	if err := p.send(context.Background(), "2026-09-04[18-33]_1, 2, 3_1, 2, 3, 4_5.0 (0).png"); err == nil {
+	if err := p.send(context.Background(), pushUpdate{Filename: "2026-09-04[18-33]_1, 2, 3_1, 2, 3, 4_5.0 (0).png"}); err == nil {
 		t.Fatal("send succeeded through redirect; want error")
 	}
 	if hit.Load() != 0 {

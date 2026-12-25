@@ -10,9 +10,10 @@ import (
 	"strings"
 )
 
-// normalizeLocalListen accepts loopback or private LAN addresses only. It
-// never performs DNS resolution and rejects wildcard/public binds so the
-// process cannot accidentally listen on a WAN-facing interface.
+// normalizeLocalListen accepts wildcard (0.0.0.0 / ::), loopback or private LAN
+// listen addresses. It never performs DNS resolution and rejects public
+// literals and hostnames. HTTP requests are still restricted to loopback/private
+// clients by localOnly.
 func normalizeLocalListen(addr string) (string, error) {
 	addr = strings.TrimSpace(addr)
 	if addr == "" {
@@ -28,11 +29,26 @@ func normalizeLocalListen(addr string) (string, error) {
 	if strings.EqualFold(host, "localhost") {
 		return net.JoinHostPort("127.0.0.1", port), nil
 	}
-	ip, ok := parseLocalIP(host)
+	ip, ok := parseListenIP(host)
 	if !ok {
-		return "", fmt.Errorf("refusing non-local listen host %q: only loopback or private LAN addresses (RFC1918, ULA, link-local) are allowed", host)
+		return "", fmt.Errorf("refusing non-local listen host %q: only wildcard, loopback or private LAN addresses (RFC1918, ULA, link-local) are allowed", host)
 	}
 	return net.JoinHostPort(ip.String(), port), nil
+}
+
+func parseListenIP(host string) (netip.Addr, bool) {
+	host = strings.TrimSpace(host)
+	host = strings.TrimPrefix(host, "[")
+	host = strings.TrimSuffix(host, "]")
+	ip, err := netip.ParseAddr(host)
+	if err != nil {
+		return netip.Addr{}, false
+	}
+	ip = ip.Unmap()
+	if ip.IsUnspecified() || ip.IsLoopback() || ip.IsPrivate() || ip.IsLinkLocalUnicast() {
+		return ip, true
+	}
+	return netip.Addr{}, false
 }
 
 // parseLocalIP parses a literal loopback or private-LAN IP. Hostnames are
