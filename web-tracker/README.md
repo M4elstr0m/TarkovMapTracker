@@ -8,7 +8,7 @@ The goal: keep using the app on Windows if you want, but also run the same UI as
 
 "Local" means loopback or the private network behind your router — never the public internet.
 
-- Default `--listen` is `0.0.0.0:17321` so the app is reachable from other devices on your LAN without wildcard-public exposure. Wildcard (`0.0.0.0`, `::`), loopback, and private LAN listen addresses are accepted; public literals and hostnames are rejected.
+- Without `--browser`, the executable launches the regular `TarkovMapTracker.exe` UI and starts no server. With `--browser`, the browser app's default `--listen` is `0.0.0.0:17321` so another device on your LAN can reach the map UI. Wildcard (`0.0.0.0`, `::`), loopback, and private LAN listen addresses are accepted; public literals and hostnames are rejected.
 - `--push` targets are restricted to loopback/private LAN addresses. Redirects are not followed, and URL credentials are rejected.
 - The HTTP server rejects requests whose remote address, `Host` header, or `Origin` header is not loopback/private LAN. This blocks public traffic even if the router has an accidental port forward, and blocks browser DNS-rebinding/CSRF. If you want the strictest bind, pass `--listen 127.0.0.1:17321` or `--listen 192.168.1.50:17321`.
 - There is **no UPnP, NAT-PMP, IGD discovery, port mapping, or firewall configuration code**. The app never asks the router to open a port and never configures your router.
@@ -41,25 +41,38 @@ GOOS=windows GOARCH=amd64 go build -o tmt-windows.exe .
 
 ## Run
 
-### Windows only (same as the original, in a browser)
+### Default mode on Windows (regular TarkovMapTracker.exe UI)
+
+With no flags, `tmt-windows.exe` launches the original `TarkovMapTracker.exe` placed beside it (or in the current/parent directory) and exits. Browser-only flags require `--browser`.
+
+### Browser app on Windows (`--browser`)
 
 ```powershell
-tmt-windows.exe --watch "C:\Users\YOU\Documents\Escape from Tarkov\Screenshots"
+tmt-windows.exe --browser --watch "C:\Users\YOU\Documents\Escape from Tarkov\Screenshots"
 ```
 
-Opens `http://127.0.0.1:17321/`. The original `TarkovMapTracker.exe` still works as before.
+Opens the original Wails frontend in a browser tab (the app prints the exact URL). With `--browser` the default listen is `0.0.0.0:17321`; pass `--listen 127.0.0.1:17321` for localhost only.
 
-### Linux with local / mounted screenshots
+### Browser app on Linux (`--browser`)
 
 ```bash
-./tmt-linux --watch "/mnt/windows/Escape from Tarkov/Screenshots" --map interchange
+./tmt-linux --browser --watch "/mnt/windows/Escape from Tarkov/Screenshots" --map interchange
 ```
 
 The watcher accepts either `…\Escape from Tarkov\Screenshots` or its parent `…\Escape from Tarkov` folder. It only reads PNG filenames (Tarkov writes `x, y, z_qx, qy, qz, qw_time (n).png` into the filename); image contents are never opened or uploaded.
 
-### Automatic map detection (Tarkov game logs)
+### Browser/LAN mode (`--browser`)
 
-By default the app also tails Tarkov's newest `Logs\log_*\application.log` and switches the active map automatically when the game reports a raid location:
+Without `--browser`, the executable launches the regular `TarkovMapTracker.exe` desktop UI (Windows only). Pass `--browser` to enable the browser/LAN app built here:
+
+- serves the original Wails UI in a browser tab;
+- default listen becomes `0.0.0.0:17321` (still loopback/private-LAN only, no UPnP);
+- game-log map auto-detection is enabled (and may be disabled with `--no-logs`);
+- screenshot watching, manual map selection, push, and the web UI work as described below.
+
+### Automatic map detection (Tarkov game logs, `--browser` only)
+
+With `--browser`, the app tails Tarkov's newest `Logs\log_*\application.log` and switches the active map automatically when the game reports a raid location:
 
 - Windows auto-discovers the Logs folder like other companion tools: environment `TARKOV_LOGS_PATH`, Uninstall registry `InstallLocation\Logs`, `%LOCALAPPDATA%\Battlestate Games\...\Logs`, Documents, standard Battlestate/Steam install paths, and other fixed drives.
 - Linux/mounted logs: pass `--logs "/path/to/EFT/Logs"` or set `TARKOV_LOGS_PATH` (can be the Logs root, a `log_*` folder, or `application.log`).
@@ -76,16 +89,16 @@ Moonlight does not forward host `localhost` to the client, and this app is not r
 
 ### A. Windows pushes to Linux over the private LAN (simplest)
 
-Linux client (Moonlight + map UI). The default listen address is already `0.0.0.0:17321`; use the Linux machine's private LAN IP from the Windows side, for example `192.168.1.50`:
+Linux client (Moonlight + map UI). With `--browser`, the default listen address is `0.0.0.0:17321`; use the Linux machine's private LAN IP from the Windows side, for example `192.168.1.50`:
 
 ```bash
-./tmt-linux --no-watch --token CHANGE_ME
+./tmt-linux --browser --no-watch --no-logs --token CHANGE_ME
 ```
 
 Windows host (game + watcher only; no UI):
 
 ```powershell
-tmt-windows.exe --no-server --watch "C:\Users\YOU\Documents\Escape from Tarkov\Screenshots" ^
+tmt-windows.exe --browser --no-server --watch "C:\Users\YOU\Documents\Escape from Tarkov\Screenshots" ^
   --push http://192.168.1.50:17321 --token CHANGE_ME
 ```
 
@@ -123,11 +136,12 @@ Mount the Windows screenshots folder over SMB on Linux and run only the Linux ap
 
 | Flag | Default | Meaning |
 | --- | --- | --- |
-| `--listen` | `0.0.0.0:17321` | UI/API listen address: wildcard, loopback or private LAN IP (e.g. `0.0.0.0:17321`, `127.0.0.1:17321`, `192.168.1.50:17321`); public values rejected |
+| `--browser` | off | Launch the browser/LAN app instead of the regular `TarkovMapTracker.exe` UI; defaults to listen `0.0.0.0:17321` and game-log map auto-detection |
+| `--listen` | `0.0.0.0:17321` (with `--browser`) | UI/API listen address: wildcard, loopback or private LAN IP (e.g. `0.0.0.0:17321`, `127.0.0.1:17321`, `192.168.1.50:17321`); public values rejected |
 | `--watch` | saved config | Screenshots directory (or its parent `Escape from Tarkov`) |
 | `--map` | saved config | Initial map name (e.g. `customs`, `interchange`, `woods`) |
-| `--logs` | `$TARKOV_LOGS_PATH` / auto on Windows | Tarkov Logs directory or `application.log` for automatic map detection |
-| `--no-logs` | off | Disable automatic map detection from Tarkov game logs |
+| `--logs` | `$TARKOV_LOGS_PATH` / auto on Windows | Tarkov Logs directory or `application.log` for automatic map detection (`--browser` only) |
+| `--no-logs` | off | Disable automatic map detection from Tarkov game logs (`--browser` only) |
 | `--push` | off | Forward each new screenshot/map update to another loopback/private LAN instance (`http://127.0.0.1:17321` or `http://192.168.1.50:17321`) |
 | `--token` | `$TMT_TOKEN` | Require `X-TMT-Token` / `?token=` on `/api/ingest`; also used by `--push` |
 | `--data-dir` | user config dir | Where `config.json` and `pins.json` live |
@@ -163,7 +177,7 @@ Default data locations:
 - **Clearing preferences on exit** is honoured when the process exits cleanly (Ctrl+C / shutdown binding).
 - **Single player only**: upstream's friendly-player fields are accepted in config but only the self player is produced.
 - **Screenshot watching** polls the folder (works on local disks, SMB/NFS mounts and Wine prefixes). The newest existing Tarkov screenshot is loaded on startup, like the original's last-modified-file scan.
-- **Router-local networking**: default listener is `0.0.0.0:17321` for LAN reachability, while push validation restricts targets to loopback/private LAN and request handling rejects public remote/Host/Origin values; no UPnP/NAT-PMP/IGD/port-mapping libraries or calls exist in this codebase. Cross-machine Moonlight setups use the private LAN, an SSH loopback tunnel, or a shared folder — never a router port forward.
+- **Router-local networking**: with `--browser`, the default listener is `0.0.0.0:17321` for LAN reachability, while push validation restricts targets to loopback/private LAN and request handling rejects public remote/Host/Origin values; no UPnP/NAT-PMP/IGD/port-mapping libraries or calls exist in this codebase. Cross-machine Moonlight setups use the private LAN, an SSH loopback tunnel, or a shared folder — never a router port forward.
 
 ## License / fork caveat
 

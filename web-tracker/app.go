@@ -24,7 +24,7 @@ import (
 	"time"
 )
 
-const appVersion = "0.2.5"
+const appVersion = "0.3.0"
 
 const (
 	maxHistory      = 9
@@ -1104,13 +1104,42 @@ type wailsEvent struct {
 	Data any    `json:"data"`
 }
 
-func (a *App) Emit(name string, data any) {
+func eventJSON(name string, data any) []byte {
 	msg, err := json.Marshal(wailsEvent{Name: name, Data: data})
 	if err != nil {
 		log.Printf("event %s: marshal: %v", name, err)
-		return
+		return nil
 	}
-	a.hub.broadcast(msg)
+	return msg
+}
+
+func (a *App) Emit(name string, data any) {
+	if msg := eventJSON(name, data); msg != nil {
+		a.hub.broadcast(msg)
+	}
+}
+
+// initialEvents returns a state snapshot so a reconnecting browser catches up
+// on map/player changes that happened while its SSE connection was down.
+func (a *App) initialEvents() [][]byte {
+	cfg := a.Config()
+	out := make([][]byte, 0, 3)
+	if cfg.CurrentMap != "" {
+		if msg := eventJSON("tmt:map:map-change", cfg.CurrentMap); msg != nil {
+			out = append(out, msg)
+		}
+	}
+	if players, err := a.bindGetAllPlayersLocation(); err == nil {
+		if msg := eventJSON("tmt:map:player-change", players); msg != nil {
+			out = append(out, msg)
+		}
+	}
+	if cfg.UserLastLocation.Valid {
+		if msg := eventJSON("tmt:map:time-change", formatGameTime(cfg.UserLastLocation.Time.Hours())); msg != nil {
+			out = append(out, msg)
+		}
+	}
+	return out
 }
 
 // ---------- Wails v3 browser runtime shim ----------
@@ -1357,17 +1386,21 @@ func (a *App) handleWailsEvents(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("X-Accel-Buffering", "no")
 	ch := a.hub.subscribe()
 	defer a.hub.unsubscribe(ch)
-	_, _ = io.WriteString(w, ": connected\n\n")
+	_, _ = io.WriteString(w, "retry: 1000\n\n: connected\n\n")
+	for _, msg := range a.initialEvents() {
+		_, _ = fmt.Fprintf(w, "data: %s\n\n", msg)
+	}
 	fl.Flush()
-	ticker := time.NewTicker(15 * time.Second)
+	ticker := time.NewTicker(10 * time.Second)
 	defer ticker.Stop()
+	heartbeat := []byte(`{"name":"tmt:keepalive","data":null}`)
 	for {
 		select {
 		case msg := <-ch:
 			_, _ = fmt.Fprintf(w, "data: %s\n\n", msg)
 			fl.Flush()
 		case <-ticker.C:
-			_, _ = io.WriteString(w, ": keepalive\n\n")
+			_, _ = fmt.Fprintf(w, "data: %s\n\n", heartbeat)
 			fl.Flush()
 		case <-r.Context().Done():
 			return

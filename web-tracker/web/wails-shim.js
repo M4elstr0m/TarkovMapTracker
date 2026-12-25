@@ -58,9 +58,28 @@
   // Poll briefly so events queued before that are delivered, not dropped.
   window.setInterval(flush, 50);
 
-  try {
-    var source = new EventSource("/wails/events");
+  var source = null;
+  var lastSeen = Date.now();
+
+  function connect() {
+    if (source) {
+      try {
+        source.close();
+      } catch (err) {}
+      source = null;
+    }
+    lastSeen = Date.now();
+    try {
+      source = new EventSource("/wails/events");
+    } catch (err) {
+      console.error("[tmt-shim] could not open event stream:", err);
+      return;
+    }
+    source.onopen = function () {
+      lastSeen = Date.now();
+    };
     source.onmessage = function (ev) {
+      lastSeen = Date.now();
       var msg;
       try {
         msg = JSON.parse(ev.data);
@@ -68,11 +87,28 @@
         return;
       }
       if (!msg || typeof msg.name !== "string") return;
+      if (msg.name === "tmt:keepalive") return;
       pending.push(msg);
       if (!flushing) flush();
     };
-    // EventSource reconnects automatically; no custom error handling needed.
-  } catch (err) {
-    console.error("[tmt-shim] could not open event stream:", err);
+    // EventSource reconnects automatically on errors; the watchdog below also
+    // catches half-open connections that never emit an error event.
+    source.onerror = function () {
+      // Leave native EventSource reconnect in place; watchdog handles stalls.
+    };
   }
+
+  connect();
+
+  function checkConnection() {
+    if (document.visibilityState === "hidden") return;
+    if (Date.now() - lastSeen > 30000) {
+      connect();
+    }
+  }
+  window.setInterval(checkConnection, 5000);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "visible") checkConnection();
+  });
+  window.addEventListener("online", connect);
 })();
