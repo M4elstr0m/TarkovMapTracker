@@ -1,0 +1,522 @@
+{
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -222.213913,
+                                              -86.6707153
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -218.673538,
+                                              -86.72055
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -213.612076,
+                                              -88.18875
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -331.62677,
+                                              -75.1362
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -334.4372,
+                                              -76.11319
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -283.513184,
+                                              -86.78958
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -278.3883,
+                                              -87.51477
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -295.47345,
+                                              -89.95227
+                                          ],
+                          "name":  "medcase"
+                      },
+                      {
+                          "coordinates":  [
+                                              -295.5285,
+                                              -88.05429
+                                          ],
+                          "name":  "medcase"
+                      }
+                  ],
+    "interchange":  [
+                        {
+                            "coordinates":  [
+                                                59.1903343,
+                                                -135.519562
+                                            ],
+                            "name":  "medcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                6.34116125,
+                                                -65.1105
+                                            ],
+                            "name":  "medcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                59.70022,
+                                                -127.285248
+                                            ],
+                            "name":  "medcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                65.80839,
+                                                -259.4651
+                                            ],
+                            "name":  "medcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                62.5297546,
+                                                -254.013931
+                                            ],
+                            "name":  "medcase"
+                        },
+                        {
+                            "coordinates":  [
+                                                5.13031,
+                                                -77.46553
+                                            ],
+                            "name":  "medcase"
+                        }
+                    ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            502.828735,
+                                            94.0438461
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            235.154556,
+                                            159.243683
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            -204.660233,
+                                            -33.52762
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            187.2726,
+                                            -102.5111
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            209.9214,
+                                            -140.334579
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            83.70425,
+                                            -144.682953
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            331.371,
+                                            -62.8162956
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            416.48407,
+                                            35.7198944
+                                        ],
+                        "name":  "medcase"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               329.429321,
+                                               483.3413
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               25.8315582,
+                                               -444.4386
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               54.97664,
+                                               -637.981262
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -120.868759,
+                                               80.77258
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -79.14891,
+                                               -67.68567
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -133.303879,
+                                               297.964722
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -132.69017,
+                                               291.6527
+                                           ],
+                           "name":  "medcase"
+                       },
+                       {
+                           "coordinates":  [
+                                               -57.7416229,
+                                               -293.810059
+                                           ],
+                           "name":  "medcase"
+                       }
+                   ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    93.63811,
+                                                    -281.971619
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    84.35997,
+                                                    -281.732971
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    42.4173737,
+                                                    159.953888
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    48.1503754,
+                                                    150.363892
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    18.9636383,
+                                                    242.873077
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -43.9252625,
+                                                    341.942139
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -57.5297,
+                                                    337.765839
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -230.5377,
+                                                    277.913116
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -178.350647,
+                                                    413.529968
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -162.625031,
+                                                    401.334442
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    146.8803,
+                                                    209.3718
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    187.872833,
+                                                    71.1848755
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    108.494316,
+                                                    55.0431137
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    202.33905,
+                                                    112.361374
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    202.247147,
+                                                    104.713524
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    97.04439,
+                                                    316.7496
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    73.50333,
+                                                    265.766174
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    58.1297836,
+                                                    345.493347
+                                                ],
+                                "name":  "medcase"
+                            },
+                            {
+                                "coordinates":  [
+                                                    181.003708,
+                                                    312.662323
+                                                ],
+                                "name":  "medcase"
+                            }
+                        ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  119.224907,
+                                                  155.858292
+                                              ],
+                              "name":  "medcase"
+                          },
+                          {
+                              "coordinates":  [
+                                                  117.371979,
+                                                  138.786057
+                                              ],
+                              "name":  "medcase"
+                          }
+                      ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            -78.20373,
+                                            -21.3138657
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            -81.61306,
+                                            -22.3993435
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            -75.18082,
+                                            -25.7693062
+                                        ],
+                        "name":  "medcase"
+                    },
+                    {
+                        "coordinates":  [
+                                            -74.0179,
+                                            -22.0680275
+                                        ],
+                        "name":  "medcase"
+                    }
+                ],
+    "labs":  [
+                   {
+                       "coordinates":  [
+                                           -135.090775,
+                                           -395.819763
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -137.512711,
+                                           -377.8064
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -134.812576,
+                                           -405.207458
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -122.71019,
+                                           -371.537476
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -139.448227,
+                                           -362.4479
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -108.814133,
+                                           -443.5734
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -90.4386139,
+                                           -428.233154
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -84.97653,
+                                           -437.854156
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -93.98288,
+                                           -432.6432
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -81.71811,
+                                           -437.048767
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -134.119247,
+                                           -394.249481
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -129.084763,
+                                           -398.441772
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -115.474716,
+                                           -410.623169
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -107.501846,
+                                           -419.434448
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -112.709,
+                                           -409.591278
+                                       ],
+                       "name":  "medcase"
+                   },
+                   {
+                       "coordinates":  [
+                                           -139.548233,
+                                           -361.0752
+                                       ],
+                       "name":  "medcase"
+                   }
+               ]
+}

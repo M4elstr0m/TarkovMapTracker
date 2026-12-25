@@ -1,0 +1,576 @@
+{
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          -625.1991,
+                                          125.700592
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -266.739319,
+                                          -414.101074
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -538.8456,
+                                          -207.0423
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -549.565552,
+                                          -208.3623
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          281.172638,
+                                          -434.389221
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          192.654083,
+                                          -586.0557
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          279.5679,
+                                          -504.008362
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          314.069,
+                                          -467.035828
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          193.913727,
+                                          -589.102
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          276.828033,
+                                          -527.1335
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -207.82,
+                                          217.143311
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -207.598,
+                                          205.419312
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -186.977036,
+                                          223.407562
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -185.653168,
+                                          238.042557
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -235.9182,
+                                          -231.544861
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -169.599136,
+                                          -231.47345
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  }
+              ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -110.682617,
+                                                    -62.29756
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -110.362404,
+                                                    -71.13318
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -118.548996,
+                                                    -56.5218658
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -113.924,
+                                                    248.295
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -89.46414,
+                                                    284.958038
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -171.96582,
+                                                    288.14978
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -109.76712,
+                                                    283.232117
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -104.0016,
+                                                    291.9345
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    65.56401,
+                                                    310.732666
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    190.74437,
+                                                    277.673981
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    181.94902,
+                                                    313.677521
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    188.9885,
+                                                    306.947266
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    67.22166,
+                                                    342.560669
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    78.81704,
+                                                    278.550568
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    205.241486,
+                                                    300.395
+                                                ],
+                                "name":  "technicalsupplycrate"
+                            }
+                        ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            623.9413,
+                                            -125.481476
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            223.41008,
+                                            -121.030334
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            232.791016,
+                                            -61.85577
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            219.645737,
+                                            -8.180008
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            208.5864,
+                                            -119.4247
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            201.646332,
+                                            -119.013168
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            96.608696,
+                                            -123.545151
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            97.8213959,
+                                            -116.971451
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               321.245,
+                                               487.880981
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               342.121033,
+                                               517.846436
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               266.50885,
+                                               512.7361
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               341.5628,
+                                               522.2212
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -126.637985,
+                                               -728.003
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -82.69743,
+                                               -566.6605
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               8.443985,
+                                               -470.96
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -98.3508148,
+                                               -493.279419
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -130.780014,
+                                               -731.983
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -61.6929779,
+                                               -695.757
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -121.658005,
+                                               -728.915
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               12.7290192,
+                                               -445.021973
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               14.2733917,
+                                               -535.0799
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -148.3242,
+                                               -735.8973
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -68.66972,
+                                               -655.011658
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       },
+                       {
+                           "coordinates":  [
+                                               -136.228928,
+                                               -221.31665
+                                           ],
+                           "name":  "technicalsupplycrate"
+                       }
+                   ],
+    "factory":  [
+                    {
+                        "coordinates":  [
+                                            -18.6593113,
+                                            -15.9997444
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -8.176986,
+                                            -35.1888771
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    }
+                ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            89.5778351,
+                                            -99.88799
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            76.34417,
+                                            -123.2471
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            57.7164879,
+                                            -111.896049
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            92.13988,
+                                            -77.58291
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            41.8146744,
+                                            -119.170555
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            57.8497124,
+                                            -71.0068741
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -144.733521,
+                                            32.91268
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            36.9390335,
+                                            -186.703461
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -93.2277451,
+                                            39.0125427
+                                        ],
+                        "name":  "technicalsupplycrate"
+                    }
+                ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  46.37985,
+                                                  123.345322
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  68.30266,
+                                                  156.540863
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  65.99105,
+                                                  163.183746
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  71.88733,
+                                                  164.27417
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  63.7859955,
+                                                  26.96196
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  67.9405746,
+                                                  22.5584183
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  65.69703,
+                                                  22.5909882
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  48.0824623,
+                                                  160.134247
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  49.8713,
+                                                  127.30484
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  118.766,
+                                                  137.849
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  101.500092,
+                                                  -9.330994
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  91.85268,
+                                                  14.45797
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  153.991974,
+                                                  32.398632
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  105.923508,
+                                                  3.06318665
+                                              ],
+                              "name":  "technicalsupplycrate"
+                          }
+                      ]
+}

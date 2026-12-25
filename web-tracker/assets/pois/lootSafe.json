@@ -1,0 +1,349 @@
+{
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              94.30867,
+                                              107.246765
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -165.673386,
+                                              -89.0607
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              135.797684,
+                                              124.607788
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -319.853882,
+                                              491.392365
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -266.105225,
+                                              -147.660675
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -242.461655,
+                                              -153.368744
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -313.46228,
+                                              477.947723
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -184.00914,
+                                              377.212219
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              -516.054,
+                                              238.684418
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              93.72075,
+                                              111.96933
+                                          ],
+                          "name":  "safe"
+                      },
+                      {
+                          "coordinates":  [
+                                              135.880508,
+                                              130.6951
+                                          ],
+                          "name":  "safe"
+                      }
+                  ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -13.8762665,
+                                                    95.2995453
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    45.988,
+                                                    -75.58371
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    129.243835,
+                                                    -44.5128555
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -204.306152,
+                                                    289.5959
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -186.6229,
+                                                    225.85582
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    78.58382,
+                                                    124.436005
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    76.5652847,
+                                                    132.9
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    187.217,
+                                                    78.509285
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    208.64621,
+                                                    411.736
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    58.108963,
+                                                    337.674316
+                                                ],
+                                "name":  "safe"
+                            },
+                            {
+                                "coordinates":  [
+                                                    125.53508,
+                                                    289.329071
+                                                ],
+                                "name":  "safe"
+                            }
+                        ],
+    "labs":  [
+                   {
+                       "coordinates":  [
+                                           -189.436661,
+                                           -411.024
+                                       ],
+                       "name":  "safe"
+                   },
+                   {
+                       "coordinates":  [
+                                           -163.068192,
+                                           -347.5723
+                                       ],
+                       "name":  "safe"
+                   },
+                   {
+                       "coordinates":  [
+                                           -256.9547,
+                                           -323.228
+                                       ],
+                       "name":  "safe"
+                   },
+                   {
+                       "coordinates":  [
+                                           -141.486984,
+                                           -400.214722
+                                       ],
+                       "name":  "safe"
+                   }
+               ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            226.868713,
+                                            136.745
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            96.62907,
+                                            45.44298
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            -201.471878,
+                                            -101.93679
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            238.820343,
+                                            160.2232
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            229.108673,
+                                            161.737762
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            176.232086,
+                                            185.2865
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            416.715149,
+                                            40.72584
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            170.936157,
+                                            149.329559
+                                        ],
+                        "name":  "safe"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               -150.6398,
+                                               94.77411
+                                           ],
+                           "name":  "safe"
+                       },
+                       {
+                           "coordinates":  [
+                                               401.029541,
+                                               531.4125
+                                           ],
+                           "name":  "safe"
+                       }
+                   ],
+    "factory":  [
+                    {
+                        "coordinates":  [
+                                            21.10839,
+                                            40.6695251
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            12.2467155,
+                                            38.7536774
+                                        ],
+                        "name":  "safe"
+                    }
+                ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  5.53879166,
+                                                  295.509521
+                                              ],
+                              "name":  "safe"
+                          },
+                          {
+                              "coordinates":  [
+                                                  200.278214,
+                                                  123.839828
+                                              ],
+                              "name":  "safe"
+                          },
+                          {
+                              "coordinates":  [
+                                                  70.93659,
+                                                  313.067932
+                                              ],
+                              "name":  "safe"
+                          },
+                          {
+                              "coordinates":  [
+                                                  54.8078156,
+                                                  155.258392
+                                              ],
+                              "name":  "safe"
+                          }
+                      ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            -43.84639,
+                                            179.841339
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            -43.1613922,
+                                            129.220383
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            -43.0947342,
+                                            168.160461
+                                        ],
+                        "name":  "safe"
+                    },
+                    {
+                        "coordinates":  [
+                                            -41.34165,
+                                            173.931915
+                                        ],
+                        "name":  "safe"
+                    }
+                ],
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          -6.75067139,
+                                          -74.45349
+                                      ],
+                      "name":  "safe"
+                  }
+              ]
+}

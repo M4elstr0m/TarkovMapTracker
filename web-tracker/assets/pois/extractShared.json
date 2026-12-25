@@ -1,0 +1,176 @@
+{
+    "customs": [
+        {
+            "name": "Crossroads",
+            "coordinates": [
+                -335,
+                -90
+            ]
+        },
+        {
+            "name": "Boiler Room Basement (Co-Op)",
+            "coordinates": [
+                100,
+                -45
+            ]
+        }
+    ],
+    "factory": [],
+    "groundzero": [
+        {
+            "name": "Emercom Checkpoint",
+            "coordinates": [
+                150,
+                -100
+            ]
+        },
+        {
+            "name": "Scav Checkpoint (Co-Op)",
+            "coordinates": [
+                25,
+                -80
+            ]
+        },
+        {
+            "name": "Nakatani Basement Stairs",
+            "coordinates": [
+                -18,
+                335
+            ]
+        }
+    ],
+    "interchange": [
+        {
+            "name": "Railway Exfil",
+            "coordinates": [
+                470,
+                -434
+            ]
+        },
+        {
+            "name": "Emercom Checkpoint",
+            "coordinates": [
+                -323,
+                266
+            ]
+        },
+        {
+            "name": "Scav Camp (Co-Op)",
+            "coordinates": [
+                277,
+                -32
+            ]
+        }
+    ],
+    "labs": [
+        {
+            "name": "Main Elevator",
+            "coordinates": [
+                -280,
+                -330
+            ]
+        },
+        {
+            "name": "Cargo Elevator",
+            "coordinates": [
+                -112,
+                -410
+            ]
+        },
+        {
+            "name": "Medical Block Elevator",
+            "coordinates": [
+                -112,
+                -343
+            ]
+        }
+    ],
+    "lighthouse": [
+        {
+            "name": "Armored Train",
+            "coordinates": [
+                10,
+                -875
+            ]
+        },
+        {
+            "name": "Side Tunnel (Co-Op)",
+            "coordinates": [
+                -75,
+                -310
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "Bunker Hermetic Door",
+            "coordinates": [
+                59,
+                -190
+            ]
+        },
+        {
+            "name": "Armored Train",
+            "coordinates": [
+                144,
+                -146
+            ]
+        },
+        {
+            "name": "Scav Lands (Co-Op)",
+            "coordinates": [
+                -127,
+                -144
+            ]
+        },
+        {
+            "name": "Sewer Manhole",
+            "coordinates": [
+                39,
+                74
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "Smugglers' Path (Co-Op)",
+            "coordinates": [
+                -730,
+                -256
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "Pinewood Basement (Co-Op)",
+            "coordinates": [
+                -115,
+                62
+            ]
+        }
+    ],
+    "terminal": [],
+    "woods": [
+        {
+            "name": "Friendship Bridge (Co-Op)",
+            "coordinates": [
+                93,
+                -844
+            ]
+        },
+        {
+            "name": "UN Roadblock",
+            "coordinates": [
+                -540,
+                285
+            ]
+        },
+        {
+            "name": "Outskirts",
+            "coordinates": [
+                350,
+                358
+            ]
+        }
+    ]
+}
