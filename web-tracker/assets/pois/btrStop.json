@@ -1,0 +1,104 @@
+{
+    "streets": [
+        {
+            "name": "Rodina Cinema",
+            "coordinates": [
+                -146.502,
+                402.771
+            ]
+        },
+        {
+            "name": "Tram",
+            "coordinates": [
+                -225.285,
+                236.344
+            ]
+        },
+        {
+            "name": "Pinewood Hotel",
+            "coordinates": [
+                -125.01,
+                72.014
+            ]
+        },
+        {
+            "name": "Old Scav Checkpoint",
+            "coordinates": [
+                126.23,
+                35.47
+            ]
+        },
+        {
+            "name": "Collapsed Crane",
+            "coordinates": [
+                207.25,
+                248.83
+            ]
+        },
+        {
+            "name": "City Center",
+            "coordinates": [
+                -4.03,
+                202.88
+            ]
+        }
+    ],
+    "woods": [
+        {
+            "name": "USEC Checkpoint",
+            "coordinates": [
+                240.12,
+                -65.14
+            ]
+        },
+        {
+            "name": "Sawmill",
+            "coordinates": [
+                -2.15,
+                -139.15
+            ]
+        },
+        {
+            "name": "Scav Bunker",
+            "coordinates": [
+                178.1,
+                -718.51
+            ]
+        },
+        {
+            "name": "Sunken Village",
+            "coordinates": [
+                -175.84,
+                -667.2
+            ]
+        },
+        {
+            "name": "Old Sawmill",
+            "coordinates": [
+                -495.36,
+                -262.64
+            ]
+        },
+        {
+            "name": "Train Depot",
+            "coordinates": [
+                -633.21,
+                141.54
+            ]
+        },
+        {
+            "name": "Junction",
+            "coordinates": [
+                -94.28,
+                -389.26
+            ]
+        },
+        {
+            "name": "Emercom Base",
+            "coordinates": [
+                -138.877,
+                243.119
+            ]
+        }
+    ]
+}

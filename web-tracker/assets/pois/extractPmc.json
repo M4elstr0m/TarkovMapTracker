@@ -1,0 +1,453 @@
+{
+    "customs": [
+        {
+            "name": "ZB-1011",
+            "coordinates": [
+                620,
+                -130
+            ]
+        },
+        {
+            "name": "ZB-1012",
+            "coordinates": [
+                465,
+                -110
+            ]
+        },
+        {
+            "name": "Old Gas Station",
+            "coordinates": [
+                310,
+                -175
+            ]
+        },
+        {
+            "name": "ZB-013",
+            "coordinates": [
+                200,
+                -155
+            ]
+        },
+        {
+            "name": "Dorms V-Ex",
+            "coordinates": [
+                180,
+                210
+            ]
+        },
+        {
+            "name": "RUAF Roadblock",
+            "coordinates": [
+                -10,
+                -140
+            ]
+        },
+        {
+            "name": "Smugglers' Boat",
+            "coordinates": [
+                -42,
+                120
+            ]
+        },
+        {
+            "name": "Trailer Park",
+            "coordinates": [
+                -315,
+                -235
+            ]
+        },
+        {
+            "name": "Railroad Passage (Flare)",
+            "coordinates": [
+                140,
+                -330
+            ]
+        }
+    ],
+    "factory": [
+        {
+            "name": "Gate 3",
+            "coordinates": [
+                59,
+                62
+            ]
+        },
+        {
+            "name": "Cellars",
+            "coordinates": [
+                74,
+                -29
+            ]
+        },
+        {
+            "name": "Smugglers' Passage",
+            "coordinates": [
+                48,
+                -29
+            ]
+        },
+        {
+            "name": "Courtyard Gate",
+            "coordinates": [
+                23,
+                69
+            ]
+        },
+        {
+            "name": "Med Tent",
+            "coordinates": [
+                -18,
+                -61
+            ]
+        },
+        {
+            "name": "Gate 0",
+            "coordinates": [
+                -63,
+                55
+            ]
+        }
+    ],
+    "groundzero": [
+        {
+            "name": "Police Cordon V-Ex",
+            "coordinates": [
+                -20,
+                115
+            ]
+        },
+        {
+            "name": "Tartowers Sales Office",
+            "coordinates": [
+                190,
+                135
+            ]
+        },
+        {
+            "name": "Mira Ave (Flare)",
+            "coordinates": [
+                220,
+                -30
+            ]
+        }
+    ],
+    "interchange": [
+        {
+            "name": "Power Station V-Ex",
+            "coordinates": [
+                -255,
+                -370
+            ]
+        },
+        {
+            "name": "Hole in the Fence",
+            "coordinates": [
+                -220,
+                -37
+            ]
+        },
+        {
+            "name": "Saferoom Exfil",
+            "coordinates": [
+                -48,
+                42
+            ]
+        }
+    ],
+    "labs": [
+        {
+            "name": "Parking Gate",
+            "coordinates": [
+                -230,
+                -430
+            ]
+        },
+        {
+            "name": "Ventilation Shaft",
+            "coordinates": [
+                -145,
+                -396
+            ]
+        },
+        {
+            "name": "Hangar Gate",
+            "coordinates": [
+                -170,
+                -245
+            ]
+        },
+        {
+            "name": "Sewage Conduit",
+            "coordinates": [
+                -122,
+                -258
+            ]
+        }
+    ],
+    "labyrinth": [
+        {
+            "name": "The Way Up",
+            "coordinates": [
+                -7,
+                40
+            ]
+        },
+        {
+            "name": "Ariadne's Path",
+            "coordinates": [
+                20,
+                0
+            ]
+        }
+    ],
+    "lighthouse": [
+        {
+            "name": "Southern Road",
+            "coordinates": [
+                -300,
+                420
+            ]
+        },
+        {
+            "name": "Mountain Pass",
+            "coordinates": [
+                -176,
+                -9
+            ]
+        },
+        {
+            "name": "Path to Shoreline",
+            "coordinates": [
+                -363,
+                -124
+            ]
+        },
+        {
+            "name": "Passage by the Lake",
+            "coordinates": [
+                -365,
+                -555
+            ]
+        },
+        {
+            "name": "Road to Military Base V-Ex",
+            "coordinates": [
+                -330,
+                -790
+            ]
+        },
+        {
+            "name": "Northern Checkpoint",
+            "coordinates": [
+                110,
+                -990
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "Exit to Woods",
+            "coordinates": [
+                35,
+                -222
+            ]
+        },
+        {
+            "name": "Cliff Descent",
+            "coordinates": [
+                -10,
+                210
+            ]
+        },
+        {
+            "name": "D-2",
+            "coordinates": [
+                -120,
+                170
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "Path to Lighthouse",
+            "coordinates": [
+                448,
+                -258
+            ]
+        },
+        {
+            "name": "Tunnel",
+            "coordinates": [
+                373,
+                313
+            ]
+        },
+        {
+            "name": "Pier Boat",
+            "coordinates": [
+                -335,
+                555
+            ]
+        },
+        {
+            "name": "Climber's Trail",
+            "coordinates": [
+                -212,
+                -361
+            ]
+        },
+        {
+            "name": "Mountain Bunker",
+            "coordinates": [
+                -390,
+                -390
+            ]
+        },
+        {
+            "name": "Road to North V-Ex",
+            "coordinates": [
+                -545,
+                -385
+            ]
+        },
+        {
+            "name": "Road to Customs",
+            "coordinates": [
+                -860,
+                0
+            ]
+        },
+        {
+            "name": "Railway Bridge",
+            "coordinates": [
+                -1030,
+                300
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "Expo Checkpoint",
+            "coordinates": [
+                210,
+                -105
+            ]
+        },
+        {
+            "name": "Stylobate Building Elevator",
+            "coordinates": [
+                -45,
+                -71
+            ]
+        },
+        {
+            "name": "Smugglers' Basement",
+            "coordinates": [
+                75,
+                46
+            ]
+        },
+        {
+            "name": "Klimov Street (Flare)",
+            "coordinates": [
+                -263,
+                42
+            ]
+        },
+        {
+            "name": "Collapsed Crane",
+            "coordinates": [
+                214,
+                272
+            ]
+        },
+        {
+            "name": "Sewer River",
+            "coordinates": [
+                -265,
+                220
+            ]
+        },
+        {
+            "name": "Damaged House",
+            "coordinates": [
+                -247,
+                342
+            ]
+        },
+        {
+            "name": "Crash Site",
+            "coordinates": [
+                312,
+                404
+            ]
+        },
+        {
+            "name": "Primorsky Ave Taxi V-Ex",
+            "coordinates": [
+                0,
+                460
+            ]
+        },
+        {
+            "name": "Courtyard",
+            "coordinates": [
+                -150,
+                500
+            ]
+        }
+    ],
+    "terminal": [
+        {
+            "name": "Zubr Boat",
+            "coordinates": [
+                -290,
+                72
+            ]
+        }
+    ],
+    "woods": [
+        {
+            "name": "ZB-014",
+            "coordinates": [
+                444,
+                59
+            ]
+        },
+        {
+            "name": "Power Line Passage (Flare)",
+            "coordinates": [
+                574,
+                -85
+            ]
+        },
+        {
+            "name": "Bridge V-Ex",
+            "coordinates": [
+                -485,
+                -505
+            ]
+        },
+        {
+            "name": "Northern UN Roadblock",
+            "coordinates": [
+                -555,
+                -65
+            ]
+        },
+        {
+            "name": "ZB-016",
+            "coordinates": [
+                -390,
+                10
+            ]
+        },
+        {
+            "name": "RUAF Gate",
+            "coordinates": [
+                -140,
+                445
+            ]
+        }
+    ]
+}

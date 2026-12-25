@@ -1,0 +1,122 @@
+{
+  "customs": {
+    "name": "customs",
+    "display_name": "Customs",
+    "description": "",
+    "xmin": -375,
+    "xmax": 700,
+    "zmin": -307,
+    "zmax": 237,
+    "coordinates_rotation": 180
+  },
+  "factory": {
+    "name": "factory",
+    "display_name": "Factory",
+    "description": "",
+    "xmin": -67,
+    "xmax": 79,
+    "zmin": -65,
+    "zmax": 67,
+    "coordinates_rotation": 90
+  },
+  "groundzero": {
+    "name": "groundzero",
+    "display_name": "Ground Zero",
+    "description": "",
+    "xmin": -100,
+    "xmax": 250,
+    "zmin": -120,
+    "zmax": 360,
+    "coordinates_rotation": 180
+  },
+  "interchange": {
+    "name": "interchange",
+    "display_name": "Interchange",
+    "description": "",
+    "xmin": -432,
+    "xmax": 600,
+    "zmin": -442,
+    "zmax": 423,
+    "coordinates_rotation": 180
+  },
+  "labs": {
+    "name": "labs",
+    "display_name": "Labs",
+    "description": "",
+    "xmin": -287,
+    "xmax": -80,
+    "zmin": -477,
+    "zmax": -193,
+    "coordinates_rotation": 270
+  },
+  "labyrinth": {
+    "name": "labyrinth",
+    "display_name": "Labyrinth",
+    "description": "",
+    "xmin": -52,
+    "xmax": 53,
+    "zmin": -37,
+    "zmax": 76,
+    "coordinates_rotation": 270
+  },
+  "lighthouse": {
+    "name": "lighthouse",
+    "display_name": "Lighthouse",
+    "description": "",
+    "xmin": -545,
+    "xmax": 515,
+    "zmin": -998,
+    "zmax": 725,
+    "coordinates_rotation": 180
+  },
+  "reserve": {
+    "name": "reserve",
+    "display_name": "Reserve",
+    "description": "",
+    "xmin": -303,
+    "xmax": 289,
+    "zmin": -275,
+    "zmax": 275,
+    "coordinates_rotation": 180
+  },
+  "shoreline": {
+    "name": "shoreline",
+    "display_name": "Shoreline",
+    "description": "",
+    "xmin": -1060,
+    "xmax": 508,
+    "zmin": -415,
+    "zmax": 618,
+    "coordinates_rotation": 180
+  },
+  "streets": {
+    "name": "streets",
+    "display_name": "Streets of Tarkov",
+    "description": "",
+    "xmin": -280,
+    "xmax": 323,
+    "zmin": -317,
+    "zmax": 554,
+    "coordinates_rotation": 180
+  },
+  "terminal": {
+    "name": "terminal",
+    "display_name": "Terminal",
+    "description": "",
+    "xmin": -433,
+    "xmax": 463,
+    "zmin": -580,
+    "zmax": 475,
+    "coordinates_rotation": 180
+  },
+  "woods": {
+    "name": "woods",
+    "display_name": "Woods",
+    "description": "",
+    "xmin": -762,
+    "xmax": 650,
+    "zmin": -918,
+    "zmax": 442,
+    "coordinates_rotation": 180
+  }
+}

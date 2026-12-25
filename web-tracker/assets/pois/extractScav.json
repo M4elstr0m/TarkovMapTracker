@@ -1,0 +1,349 @@
+{
+    "customs": [
+        {
+            "name": "Military Base CP",
+            "coordinates": [
+                645,
+                127
+            ]
+        },
+        {
+            "name": "Passage Between Rocks",
+            "coordinates": [
+                539,
+                200
+            ]
+        },
+        {
+            "name": "Railroad to Military Base",
+            "coordinates": [
+                489,
+                221
+            ]
+        },
+        {
+            "name": "Old Road Gate",
+            "coordinates": [
+                182,
+                214
+            ]
+        },
+        {
+            "name": "Sniper Roadblock",
+            "coordinates": [
+                15,
+                126
+            ]
+        },
+        {
+            "name": "Railroad to Port",
+            "coordinates": [
+                -149,
+                47
+            ]
+        },
+        {
+            "name": "Trailer Park Workers' Shack",
+            "coordinates": [
+                -249,
+                -233
+            ]
+        },
+        {
+            "name": "Railroad to Tarkov",
+            "coordinates": [
+                -163,
+                -217
+            ]
+        },
+        {
+            "name": "RUAF Roadblock",
+            "coordinates": [
+                -9,
+                -139
+            ]
+        },
+        {
+            "name": "Warehouse 17",
+            "coordinates": [
+                51,
+                -70
+            ]
+        },
+        {
+            "name": "Factory Shacks",
+            "coordinates": [
+                206,
+                3
+            ]
+        },
+        {
+            "name": "Warehouse 4",
+            "coordinates": [
+                342,
+                -26
+            ]
+        },
+        {
+            "name": "Old Gas Station Gate",
+            "coordinates": [
+                301,
+                -199
+            ]
+        },
+        {
+            "name": "Factory Far Corner",
+            "coordinates": [
+                652,
+                -160
+            ]
+        },
+        {
+            "name": "Administration Gate",
+            "coordinates": [
+                671,
+                -55
+            ]
+        },
+        {
+            "name": "Scav Checkpoint",
+            "coordinates": [
+                652,
+                -27
+            ]
+        }
+    ],
+    "factory": [
+        {
+            "name": "Gate 3",
+            "coordinates": [
+                59,
+                61
+            ]
+        },
+        {
+            "name": "Camera Bunker Door",
+            "coordinates": [
+                -16,
+                40
+            ]
+        },
+        {
+            "name": "Office Window",
+            "coordinates": [
+                18,
+                40
+            ]
+        }
+    ],
+    "groundzero": [],
+    "interchange": [],
+    "labs": [],
+    "lighthouse": [
+        {
+            "name": "Path to Shoreline",
+            "coordinates": [
+                -364,
+                -121
+            ]
+        },
+        {
+            "name": "Southern Road Landslide",
+            "coordinates": [
+                -281,
+                421
+            ]
+        },
+        {
+            "name": "Hideout Under the Landing Stage",
+            "coordinates": [
+                133,
+                287
+            ]
+        },
+        {
+            "name": "Scav Hideout at the Grotto",
+            "coordinates": [
+                181,
+                -486
+            ]
+        },
+        {
+            "name": "Industrial Zone Gates",
+            "coordinates": [
+                -153,
+                -794
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "Hole in the Wall by the Mountains",
+            "coordinates": [
+                -261,
+                48
+            ]
+        },
+        {
+            "name": "Heating Pipe",
+            "coordinates": [
+                -35,
+                -180
+            ]
+        },
+        {
+            "name": "Depot Hermetic Door",
+            "coordinates": [
+                121,
+                -120
+            ]
+        },
+        {
+            "name": "Checkpoint Fence",
+            "coordinates": [
+                62,
+                134
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "Road to Customs",
+            "coordinates": [
+                -859,
+                0
+            ]
+        },
+        {
+            "name": "Lighthouse",
+            "coordinates": [
+                -458,
+                567
+            ]
+        },
+        {
+            "name": "Ruined Road",
+            "coordinates": [
+                367,
+                333
+            ]
+        },
+        {
+            "name": "East Wing Gym Entrance",
+            "coordinates": [
+                -297,
+                -101
+            ]
+        },
+        {
+            "name": "Admin Basement",
+            "coordinates": [
+                -257,
+                -150
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "Entrance to Catacombs",
+            "coordinates": [
+                -249,
+                244
+            ]
+        },
+        {
+            "name": "Ventilation Shaft",
+            "coordinates": [
+                -124,
+                424
+            ]
+        },
+        {
+            "name": "Sewer Manhole",
+            "coordinates": [
+                276,
+                345
+            ]
+        },
+        {
+            "name": "Near Kamchatskaya Arch",
+            "coordinates": [
+                260,
+                49
+            ]
+        },
+        {
+            "name": "Cardinal Apartment Complex Parking",
+            "coordinates": [
+                105,
+                -161
+            ]
+        },
+        {
+            "name": "Klimov Shopping Mall Exfil",
+            "coordinates": [
+                -164,
+                -6
+            ]
+        }
+    ],
+    "terminal": [],
+    "woods": [
+        {
+            "name": "Dead Man's Place",
+            "coordinates": [
+                196,
+                259
+            ]
+        },
+        {
+            "name": "Boat",
+            "coordinates": [
+                177,
+                216
+            ]
+        },
+        {
+            "name": "Scav House",
+            "coordinates": [
+                414,
+                242
+            ]
+        },
+        {
+            "name": "Scav Bunker",
+            "coordinates": [
+                220,
+                -706
+            ]
+        },
+        {
+            "name": "Mountain Stash",
+            "coordinates": [
+                -210,
+                -213
+            ]
+        },
+        {
+            "name": "Eastern Rocks",
+            "coordinates": [
+                -509,
+                -35
+            ]
+        },
+        {
+            "name": "Old Railway Depot",
+            "coordinates": [
+                -518,
+                149
+            ]
+        },
+        {
+            "name": "RUAF Roadblock",
+            "coordinates": [
+                -136,
+                416
+            ]
+        }
+    ]
+}

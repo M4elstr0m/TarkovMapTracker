@@ -1,0 +1,205 @@
+{
+    "customs": [
+        {
+            "name": "Transit to Reserve",
+            "coordinates": [
+                652,
+                125
+            ]
+        },
+        {
+            "name": "Transit to Factory",
+            "coordinates": [
+                354,
+                -190
+            ]
+        },
+        {
+            "name": "Transit to Interchange",
+            "coordinates": [
+                -335,
+                -206
+            ]
+        },
+        {
+            "name": "Transit to Shoreline",
+            "coordinates": [
+                24,
+                140
+            ]
+        }
+    ],
+    "factory": [
+        {
+            "name": "Transit to Woods",
+            "coordinates": [
+                24,
+                62
+            ]
+        },
+        {
+            "name": "Transit to Customs",
+            "coordinates": [
+                19,
+                -48
+            ]
+        },
+        {
+            "name": "Transit to The Lab",
+            "coordinates": [
+                -27,
+                -42
+            ]
+        }
+    ],
+    "groundzero": [
+        {
+            "name": "Transit to Streets of Tarkov",
+            "coordinates": [
+                223,
+                66
+            ]
+        }
+    ],
+    "interchange": [
+        {
+            "name": "Transit to Customs",
+            "coordinates": [
+                274,
+                396
+            ]
+        },
+        {
+            "name": "Transit to Streets of Tarkov",
+            "coordinates": [
+                263,
+                -444
+            ]
+        }
+    ],
+    "labs": [
+        {
+            "name": "Transit to Streets of Tarkov",
+            "coordinates": [
+                -169,
+                -421
+            ]
+        }
+    ],
+    "lighthouse": [
+        {
+            "name": "Transit to Shoreline",
+            "coordinates": [
+                -339,
+                -169
+            ]
+        },
+        {
+            "name": "Transit to Reserve",
+            "coordinates": [
+                -295,
+                -780
+            ]
+        },
+        {
+            "name": "Transit to Woods",
+            "coordinates": [
+                106,
+                -958
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "Transit to Customs",
+            "coordinates": [
+                -197,
+                -118
+            ]
+        },
+        {
+            "name": "Transit to Woods",
+            "coordinates": [
+                217,
+                -201
+            ]
+        },
+        {
+            "name": "Transit to Lighthouse",
+            "coordinates": [
+                239,
+                -128
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "Transit to Lighthouse",
+            "coordinates": [
+                417,
+                -218
+            ]
+        },
+        {
+            "name": "Transit to Terminal",
+            "coordinates": [
+                -966,
+                364
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "Transit to Ground Zero",
+            "coordinates": [
+                -260,
+                104
+            ]
+        },
+        {
+            "name": "Transit to Interchange",
+            "coordinates": [
+                287,
+                506
+            ]
+        },
+        {
+            "name": "Transit to The Lab",
+            "coordinates": [
+                207,
+                82
+            ]
+        }
+    ],
+    "terminal": [],
+    "woods": [
+        {
+            "name": "Transit to Factory",
+            "coordinates": [
+                -362,
+                361
+            ]
+        },
+        {
+            "name": "Transit to Reserve",
+            "coordinates": [
+                246,
+                370
+            ]
+        },
+        {
+            "name": "Transit to Lighthouse",
+            "coordinates": [
+                494,
+                345
+            ]
+        },
+        {
+            "name": "Transit to Customs",
+            "coordinates": [
+                -153,
+                402
+            ]
+        }
+    ]
+}

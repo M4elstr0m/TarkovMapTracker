@@ -1,0 +1,203 @@
+{
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          304.526764,
+                                          -458.92804
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          295.078644,
+                                          -501.4743
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -178.164551,
+                                          244.063019
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -209.294144,
+                                          201.181412
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -194.1923,
+                                          255.444687
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -204.99884,
+                                          206.546982
+                                      ],
+                      "name":  "medicalsupplycrate"
+                  }
+              ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -124.508,
+                                                    335.035
+                                                ],
+                                "name":  "medicalsupplycrate"
+                            },
+                            {
+                                "coordinates":  [
+                                                    93.121,
+                                                    316.254
+                                                ],
+                                "name":  "medicalsupplycrate"
+                            }
+                        ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            114.397232,
+                                            -60.8924828
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            128.863358,
+                                            -65.9447556
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            191.604065,
+                                            -99.23601
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            197.1318,
+                                            -130.593216
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            205.662613,
+                                            -144.763351
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    }
+                ],
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              -680.0501,
+                                              -246.125092
+                                          ],
+                          "name":  "medicalsupplycrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -655.6966,
+                                              -217.7402
+                                          ],
+                          "name":  "medicalsupplycrate"
+                      }
+                  ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            84.7047653,
+                                            -82.13203
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -114.997292,
+                                            25.2671051
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            74.4697952,
+                                            -134.482208
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            49.0958748,
+                                            -77.25817
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            -110.60807,
+                                            43.2148056
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            41.1795845,
+                                            -131.92865
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            45.49089,
+                                            -125.640366
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            37.6539536,
+                                            -118.925545
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            48.73136,
+                                            -85.53548
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    },
+                    {
+                        "coordinates":  [
+                                            46.8775444,
+                                            -88.33411
+                                        ],
+                        "name":  "medicalsupplycrate"
+                    }
+                ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  63.14752,
+                                                  133.436874
+                                              ],
+                              "name":  "medicalsupplycrate"
+                          },
+                          {
+                              "coordinates":  [
+                                                  63.3037453,
+                                                  149.271484
+                                              ],
+                              "name":  "medicalsupplycrate"
+                          }
+                      ]
+}

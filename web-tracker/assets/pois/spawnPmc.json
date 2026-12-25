@@ -1,0 +1,7950 @@
+{
+    "customs": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                571.41,
+                -53.48
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                584.06,
+                146.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -220.212,
+                -141.936
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                288.068,
+                -201.166
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                531.88,
+                195.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                34.179,
+                -49.518
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                546.888,
+                45.564
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                574,
+                -114.85
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -195.952,
+                -234.646
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                587.85,
+                141.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -223.232,
+                -147.516
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                570.06,
+                -54.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -132.9,
+                39.9
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -151.782,
+                -129.816
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                363.248,
+                155.594
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -130.65,
+                38.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                100.598,
+                -110.826
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -131.27,
+                42.69
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                525.62,
+                199
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                317.338,
+                -78.756
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -309.95,
+                -94.51
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -147.872,
+                -135.636
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -216.552,
+                -2.106
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                13.098,
+                -125.626
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                518.3,
+                187.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                478,
+                -83.14
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                539.688,
+                48.004
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                569.75,
+                -52.54
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                582.31,
+                147.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                570.45,
+                -111.76
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -221.702,
+                -3.356
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                385.71,
+                -116.17
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -154.352,
+                -128.096
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -313.92,
+                -88.66
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -190.972,
+                -236.686
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -218.682,
+                -148.428
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                503.2,
+                -59.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                585.74,
+                145.81
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                548.068,
+                47.554
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -14.372,
+                126.364
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                315.797,
+                -82.132
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                645.31,
+                46.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                478.86,
+                -79.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                614.44,
+                -102.62
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                503.83,
+                -55.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                291.658,
+                -197.106
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -197.232,
+                -233.506
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                391.59,
+                -117.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -217.642,
+                -144.936
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                641.47,
+                43.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -1.932,
+                126.954
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                294.288,
+                -195.736
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                480.55,
+                -81.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                314.128,
+                -90.726
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                620.14,
+                -96.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                348.438,
+                152.824
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -323.862,
+                -225.596
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                569.89,
+                -50.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                15.958,
+                -126.866
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                480.24,
+                -84.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                377.708,
+                -93.356
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                647.48,
+                48.37
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -134.19,
+                38.11
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -206.282,
+                2.244
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                375.088,
+                -88.796
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                519.84,
+                204.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                98.088,
+                -107.216
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -148.302,
+                -143.646
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                544.698,
+                48.064
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                394.928,
+                -84.026
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                617.51,
+                -103.12
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                642.1,
+                45.54
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                568.08,
+                -111.66
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                569.03,
+                -117.38
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                355.818,
+                152.064
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -151.962,
+                -137.946
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                378.978,
+                -116.846
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                8.678,
+                -127.796
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                368.438,
+                -90.076
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -309.94,
+                -96.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -14.702,
+                121.604
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                571.17,
+                -51.71
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                90.129,
+                -102.023
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                388.42,
+                -114.33
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                545.018,
+                50.954
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                388.888,
+                -97.196
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                502.35,
+                -64.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -194.302,
+                -232.946
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                648.75,
+                50.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -189.072,
+                -235.216
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                96.618,
+                -106.206
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                394.92,
+                -120.68
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -217.362,
+                -136.956
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -320.612,
+                -223.796
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                481.06,
+                -79.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -132.87,
+                43.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -21.262,
+                115.304
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                18.778,
+                -127.086
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                571.59,
+                145.27
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                617.72,
+                -96.86
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                522.43,
+                179.68
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -323.872,
+                -222.056
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                296.558,
+                -200.606
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                576.38,
+                -115.35
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -321.022,
+                -220.866
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                502.7,
+                -62.12
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -209.142,
+                0.694
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                503.41,
+                -57.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                315.768,
+                -79.116
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -19.772,
+                113.284
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                288.998,
+                -196.146
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                615.61,
+                -96.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                365.458,
+                149.264
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -306.09,
+                -89.42
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                91.298,
+                -104.936
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                20.428,
+                -124.846
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -214.582,
+                -0.396
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                359.958,
+                154.314
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -303.39,
+                -89.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                314.868,
+                -93.116
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -320.572,
+                -227.806
+            ]
+        }
+    ],
+    "factory": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -45.397,
+                5.581
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                11.22,
+                -42.11
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                42.433,
+                -8.306
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                56.864,
+                52.568
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -43.813,
+                6.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                12.595,
+                -42.522
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                58.178,
+                51.283
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                15.7,
+                38.976
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -46.691,
+                8.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                70.758,
+                -72.802
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                31.624,
+                18.284
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                32.272,
+                -34.013
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                57.944,
+                49.646
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -16.91,
+                -39.428
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -42.437,
+                7.443
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                27.775,
+                20.567
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                71.73,
+                -71.412
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -16.984,
+                -41.325
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                14.636,
+                39.737
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.174,
+                23.772
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -3.289,
+                -17.514
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                12.63,
+                60.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -16.785,
+                -37.434
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                7.903,
+                -44.61
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -44.191,
+                48.425
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -17.691,
+                -43.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -42.617,
+                48.353
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -46.266,
+                7.047
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -5.918,
+                -14.183
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -0.093,
+                -12.227
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                21.405,
+                -14.616
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                69.985,
+                -71.354
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                59.516,
+                6.828
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                9.994,
+                -42.204
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                10.23,
+                58.76
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                20.198,
+                -16.381
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -2.814,
+                18.476
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                2.363,
+                49.415
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                41.089,
+                -9.549
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                32.232,
+                -31.639
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                32.668,
+                -35.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -4.302,
+                14.318
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                58.415,
+                52.69
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                3.991,
+                50.653
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -44.013,
+                50.136
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -19.107,
+                -43.166
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -1.061,
+                -7.05
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                8.5,
+                -43.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                35.354,
+                -34.507
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -6.689,
+                17.303
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                18.637,
+                -15.659
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                39.642,
+                -9.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                60.093,
+                52.592
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                30.26,
+                21.699
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -0.737,
+                50.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.174,
+                30.386
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                14.969,
+                35.155
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                14.856,
+                37.77
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                72.058,
+                -73.862
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -44.282,
+                46.326
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                34.375,
+                -33.252
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                41.166,
+                -7.624
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                69.198,
+                -73.442
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -42.916,
+                39.102
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                12.56,
+                52.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -0.171,
+                -14.33
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                28.743,
+                17.499
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -6.471,
+                15.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                38.839,
+                -7.702
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                14.018,
+                58.119
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                58.204,
+                6.159
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                20.349,
+                -13.374
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                18.631,
+                -14
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                15.502,
+                36.609
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                57.079,
+                7.115
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                3.709,
+                48.036
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.174,
+                29.192
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                13.76,
+                54.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -5.58,
+                14.757
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                55.517,
+                6.433
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                31.781,
+                19.447
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.174,
+                25.572
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -0.129,
+                48.722
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.174,
+                31.529
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                61.526,
+                6.418
+            ]
+        }
+    ],
+    "groundzero": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                72.81,
+                5.446
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                65.03,
+                161.741
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.158,
+                187.909
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                67.59,
+                104.54
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.37,
+                -70.18
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                121.832,
+                -1.133
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                111.243,
+                174.479
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                180.9,
+                114.89
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                184.961,
+                -8.589
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                117.106,
+                150.689
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                38.43,
+                149.07
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                143.1,
+                248.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                110.661,
+                171.344
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -8.02,
+                -4.96
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                1.43,
+                -60.42
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                112.67,
+                175.8
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                67.764,
+                163.128
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -0.66,
+                -60.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                73.07,
+                2.276
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                73.09,
+                -56.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                64.94,
+                103.31
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                139.255,
+                65.609
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                36.95,
+                146.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.454,
+                196.106
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -6.32,
+                -2.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.266,
+                186.033
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                44.67,
+                -102.55
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                113.966,
+                269.982
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                75.12,
+                6.036
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                102.15,
+                311.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                117.61,
+                146.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                40.19,
+                148.61
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                73.815,
+                -54.394
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                117.49,
+                148.6
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                72.331,
+                -51.719
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.174,
+                67.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                131.006,
+                268.826
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                180.8,
+                117.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                46.38,
+                -101.48
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                64.41,
+                164.414
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                151.47,
+                243.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                180.58,
+                123.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -4.45,
+                -58.9
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                113.346,
+                273.162
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.609,
+                63.101
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                73.57,
+                -48.848
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                74.271,
+                -51.551
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                135.18,
+                66.07
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                117.819,
+                152.665
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                143.83,
+                -71.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                133.66,
+                268.62
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                121.494,
+                -2.778
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                115.777,
+                274.272
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                132.107,
+                270.349
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                111.826,
+                269.082
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                143.33,
+                -69.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                111.536,
+                271.632
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                179.893,
+                -6.997
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                99.644,
+                314.177
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                134.04,
+                271.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                144.95,
+                253.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                109.208,
+                174.245
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                183.821,
+                -6.948
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                147.74,
+                253.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                119.189,
+                -2.685
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                142.85,
+                -67.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                135.85,
+                68.92
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                117.413,
+                154.495
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -8.37,
+                -0.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                67.72,
+                164.591
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -11.19,
+                -2.82
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                74.228,
+                8.866
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                67.816,
+                166.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                103.8,
+                316.122
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                42.021,
+                -104.487
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                38.7,
+                147.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.225,
+                192.607
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                101.579,
+                314.783
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                147.55,
+                250.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                176.79,
+                -6.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                177.581,
+                -4.079
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -11,
+                -5.77
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                101.809,
+                317.117
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                119.705,
+                -4.314
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                136.6,
+                -66.89
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                47.123,
+                -103.068
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                130.538,
+                271.616
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                60.9,
+                105.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                122.356,
+                -4.153
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                180.81,
+                119.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                110.82,
+                176.03
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                64.88,
+                105.85
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                180.85,
+                121.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                4.36,
+                -59.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -2.8,
+                -59.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                44.427,
+                -104.867
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                74.49,
+                10.55
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                66.95,
+                107.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.474,
+                194.108
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                39.85,
+                150.63
+            ]
+        }
+    ],
+    "interchange": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -317.721,
+                -104.651
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -337.843,
+                261.475
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -331.387,
+                -4.829
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                22.962,
+                -384.012
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -276.728,
+                -310.28
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                358.375,
+                -192.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                217.256,
+                -330.468
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                26.085,
+                -386.934
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                255.245,
+                -435.654
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -318.529,
+                -107.361
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                150.321,
+                -412.472
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                149.035,
+                -410.417
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -199.005,
+                272.274
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                25.403,
+                -385.134
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -90.913,
+                282.09
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                317.284,
+                333.315
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                384.809,
+                -389.545
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -316.418,
+                -106.766
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                279.86,
+                -7.77
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                337.402,
+                -108.537
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                416.296,
+                -287.823
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.054,
+                -17.37
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                254.515,
+                -433.564
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                152.389,
+                -412.508
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -338.211,
+                263.909
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -197.133,
+                273.321
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -277.661,
+                -307.686
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -278.157,
+                -309.553
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                147.687,
+                -412.236
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                154.037,
+                277.461
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -237.238,
+                17.422
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                26.378,
+                -384.071
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -316.489,
+                105.257
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                153.482,
+                279.849
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                24.143,
+                317.065
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -241.307,
+                15.463
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -289.351,
+                -188.292
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -335.623,
+                259.547
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                251.663,
+                -435.262
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -179.916,
+                -411.963
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                414.781,
+                -286.657
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                418.179,
+                -289.024
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -177.237,
+                -413.35
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                411.167,
+                -287.636
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                413.439,
+                -288.338
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                156.045,
+                276.687
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.049,
+                -10.829
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -56.188,
+                -393.533
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -94.078,
+                282.835
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -317.548,
+                109.146
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -291.297,
+                -193.077
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -90.121,
+                283.469
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                217.116,
+                -328.618
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                252.568,
+                -433.739
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                152.111,
+                276.413
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                316.773,
+                335.181
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -274.245,
+                -309.079
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                253.291,
+                -436.212
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                94.07,
+                -412.13
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -201.243,
+                273.388
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -316.924,
+                102.744
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                155.446,
+                375.523
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -288.568,
+                -192.2
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                371.312,
+                -397.625
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                155.962,
+                279.257
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -318.7,
+                110.608
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                215.549,
+                -329.781
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -290.098,
+                -191.476
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -331.74,
+                -7.203
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                339.391,
+                -108.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                314.278,
+                331.326
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -317.235,
+                107.309
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                315.687,
+                333.179
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                341.801,
+                -106.837
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                292.199,
+                112.903
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                94.47,
+                -415.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                216.041,
+                -331.459
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                93.02,
+                -414.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                338.03,
+                -110.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -58.212,
+                -390.421
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                367.679,
+                -401.687
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                291.403,
+                109.057
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                361.198,
+                -194.581
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -289.621,
+                -189.97
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                374.295,
+                -394.975
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -334.114,
+                -6.85
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -57.531,
+                -391.958
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                214.598,
+                -331.044
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -318.604,
+                -110.585
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                30.173,
+                319.605
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -330.021,
+                -10.593
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -239.454,
+                12.96
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -92.217,
+                280.94
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                157.67,
+                378.235
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                382.916,
+                -393.843
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                30.294,
+                322.043
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                157.348,
+                376.554
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                314.34,
+                329.163
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -199.001,
+                274.497
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                23.401,
+                -385.746
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -88.823,
+                282.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                362.839,
+                -195.442
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                26.222,
+                317.787
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -182.012,
+                -411.009
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -187.212,
+                -410.17
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                24.088,
+                319.409
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                360.229,
+                -192.536
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                293.118,
+                110.662
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -337.587,
+                265.839
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -335.945,
+                262.837
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                151.577,
+                -410.844
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                341.16,
+                -109.309
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -237.518,
+                19.667
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -315.342,
+                -109.049
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                290.997,
+                111.12
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.62,
+                -9.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -276.179,
+                -308.607
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.139,
+                -15.451
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -58.674,
+                -394.002
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -197.786,
+                270.421
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -239.73,
+                16.615
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                95.47,
+                -412.24
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -329.509,
+                -7.839
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                159.765,
+                377.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -55.359,
+                -391.089
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                289.535,
+                108.774
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                95.89,
+                -414.84
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -184.725,
+                -409.579
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                156.013,
+                377.501
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                359.11,
+                -190.883
+            ]
+        }
+    ],
+    "labs": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.336,
+                -403.071
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -264.171,
+                -321.665
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.37,
+                -321.759
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -116.55,
+                -253.94
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -276.03,
+                -358.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -120.64,
+                -256.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -254.79,
+                -298.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -275.92,
+                -355.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -250.87,
+                -281.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -276.29,
+                -362.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.109,
+                -401.386
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.74,
+                -344.55
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.504,
+                -319.677
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -216.856,
+                -386.666
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -206.699,
+                -291.862
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.503,
+                -399.522
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -126.86,
+                -266.17
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.224,
+                -326.516
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -110.12,
+                -413.71
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -279.44,
+                -348.87
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.86,
+                -340.1
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -168.21,
+                -417.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -264.74,
+                -390.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -219.157,
+                -385.369
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -122.74,
+                -333.35
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.58,
+                -416.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -167.87,
+                -419.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -278.54,
+                -352
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -125.38,
+                -264.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -257.348,
+                -319.486
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -253.22,
+                -282.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -260.981,
+                -321.761
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.122,
+                -328.625
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -219.433,
+                -383.072
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.164,
+                -327.156
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -263,
+                -388.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -253.24,
+                -279.92
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -122.48,
+                -338.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.67,
+                -256.94
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -266.107,
+                -321.662
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -256.67,
+                -295.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -269.34,
+                -387.7
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -122.3,
+                -336.07
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -256.56,
+                -282.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -216.98,
+                -385.218
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -113.01,
+                -416.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -125.79,
+                -263.38
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -134.75,
+                -263.9
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -168.02,
+                -337.48
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -120.62,
+                -253.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -112.04,
+                -413.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -125.39,
+                -338.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -269.88,
+                -390.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -205.847,
+                -289.085
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -252.58,
+                -293.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.55,
+                -252.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.49,
+                -419.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -205.86,
+                -293.588
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -257.18,
+                -280.05
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -258.094,
+                -321.203
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -217.284,
+                -383.273
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -269.9,
+                -392.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.8,
+                -342.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -171.01,
+                -337.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -251.1,
+                -296.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -127.46,
+                -333.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -250.03,
+                -293.72
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -207.754,
+                -295.225
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -206.7,
+                -290.493
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -166.67,
+                -416.11
+            ]
+        }
+    ],
+    "labyrinth": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                23.366,
+                51.883
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                5.975,
+                -33.471
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -50.276,
+                -15.899
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                42.853,
+                31.458
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -37.443,
+                73.795
+            ]
+        }
+    ],
+    "lighthouse": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                113.113,
+                104.741
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                138.956,
+                375.853
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                142.423,
+                -929.319
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -338.283,
+                -263.818
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                6.101,
+                -916.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -134.977,
+                482.101
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -59.777,
+                332.251
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -214.567,
+                -184.769
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -60.986,
+                328.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -126.367,
+                -897.199
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                168.923,
+                -763.599
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                138.41,
+                -930.286
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.877,
+                483.961
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                139.205,
+                -109.733
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -221.157,
+                -183.899
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -22.857,
+                -11.499
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                136.987,
+                375.071
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                85.753,
+                207.541
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -6.117,
+                -919.679
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -338.498,
+                -261.839
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -167.097,
+                -66.899
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                135.773,
+                373.161
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -124.447,
+                -896.349
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -126.807,
+                -895.699
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                86.733,
+                203.791
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -126.657,
+                -891.619
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -340.089,
+                -260.622
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -168.787,
+                -67.829
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -137.637,
+                480.881
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -61.992,
+                325.274
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -27.757,
+                0.501
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -167.717,
+                -69.779
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                111.743,
+                103.181
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                138.835,
+                -115.612
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                113.833,
+                101.841
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.363,
+                372.621
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                89.263,
+                203.731
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -161.797,
+                215.711
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -212.913,
+                -189.246
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                85.133,
+                204.681
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                115.913,
+                103.971
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.743,
+                -926.469
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -26.797,
+                5.691
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -13.767,
+                2.451
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                134.483,
+                -931.819
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                136.613,
+                -118.51
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.777,
+                480.581
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                137.925,
+                -112.102
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                165.253,
+                -758.209
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                2.493,
+                -918.719
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                171.903,
+                -756.669
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -341.034,
+                -263.337
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -210.947,
+                -184.879
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -162.437,
+                222.961
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                139.739,
+                373.081
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -14.967,
+                -3.299
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                158.643,
+                -760.199
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -339.487,
+                -265.208
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                5.823,
+                -921.399
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -125.097,
+                -891.559
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -137.627,
+                482.911
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -209.457,
+                -188.279
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -63.247,
+                327.357
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                113.093,
+                106.871
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -166.357,
+                -68.479
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -162.677,
+                210.151
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                140.563,
+                -927.209
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -163.697,
+                213.101
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -170.047,
+                -68.659
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -5.647,
+                -921.921
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                169.117,
+                -766.5
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                148.69,
+                38.07
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.93,
+                -22.954
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                62.28,
+                -174.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                86.823,
+                -33.847
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                60.72,
+                63.77
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                142.89,
+                40.54
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -168.593,
+                55.698
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                164.5,
+                -234.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                147.06,
+                34.65
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                148.81,
+                36.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                189.64,
+                -101.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                164.81,
+                -161.37
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -167.83,
+                59.125
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -108.281,
+                73.566
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                63.07,
+                -171.97
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -119.009,
+                -24.367
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -160.516,
+                65.641
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -79,
+                193.82
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                171.62,
+                -167.66
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                156.494,
+                -234.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -162.341,
+                62.194
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                57.9,
+                64.82
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                186.8,
+                -105
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -27.86,
+                184.18
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                23.63,
+                8.21
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -37.52,
+                -172.26
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                56.67,
+                66.65
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -27.94,
+                181.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                168.448,
+                -234.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                160.198,
+                -168.052
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.1,
+                -129.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -121.913,
+                -21.666
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                25.86,
+                7.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                141.38,
+                41.13
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                173.99,
+                -166.78
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                188.81,
+                -106.42
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -50.74,
+                15.7
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -137.97,
+                -129.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -36.37,
+                -166.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                22.67,
+                5.17
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                23.23,
+                6.62
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                189.45,
+                -96.26
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                55.93,
+                65.11
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.359,
+                -26.607
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                86.16,
+                -36.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                63.69,
+                -168.2
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -71.49,
+                193.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -49.29,
+                18.1
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                85.058,
+                -37.871
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -32.86,
+                -154.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -163.706,
+                61.126
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                25.67,
+                4.88
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                192.44,
+                -97.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -33.72,
+                -156.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                160.23,
+                -234.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -34.87,
+                -169.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -75.97,
+                194.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -78.66,
+                191.14
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                62.84,
+                63.11
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -114.938,
+                76.399
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -48.32,
+                15.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                170.35,
+                -234.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                61.52,
+                -177.18
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -115.723,
+                -19.952
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -112.147,
+                75.192
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                87.766,
+                -30.581
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -118.28,
+                77.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                89.415,
+                -24.719
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -74.26,
+                192
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                67.85,
+                -168.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -28.26,
+                182.93
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -47.25,
+                18.7
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.1,
+                -129.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.54,
+                -129.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -120.78,
+                78.14
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                173.8,
+                -169.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -136.01,
+                -129.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -26.85,
+                182.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -47.25,
+                14.27
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -898.135,
+                200.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -926.454,
+                99.463
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                452.73,
+                190.86
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                130.47,
+                -298.69
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                345.33,
+                333.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                334.528,
+                -269.235
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                331.316,
+                -268.383
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -876.929,
+                7.683
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -330.775,
+                374.102
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                351.77,
+                334.9
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -847.96,
+                372.85
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                132.606,
+                -295.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -873.223,
+                8.607
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -785.85,
+                465.1
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -783.534,
+                -10.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -38.22,
+                306.82
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -184.71,
+                322.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                426.37,
+                78.03
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                421.79,
+                76.03
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                442.97,
+                -9.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -271.34,
+                -353.8
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                227.045,
+                248.524
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -899.19,
+                204.08
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                346.95,
+                335.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -401.47,
+                -375.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                447.75,
+                145.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -929.152,
+                95.788
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -454.326,
+                392.931
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                456.21,
+                194.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -927.04,
+                94.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -407.61,
+                -376.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                218.76,
+                246.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                332.79,
+                -271.787
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -451.972,
+                393.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                90.409,
+                295.015
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                3.23,
+                -282.89
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -784.218,
+                -13.713
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -647.48,
+                473.76
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -783.93,
+                464.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -532.98,
+                470.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                92.421,
+                289.849
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                5.24,
+                -282.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -846.32,
+                372.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -333.642,
+                372.714
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                453.49,
+                188.68
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -783.038,
+                -6.672
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -328.33,
+                374.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                440.649,
+                -22.697
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -641.6,
+                474.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -335.145,
+                371.93
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -531.17,
+                472.21
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                394.22,
+                254.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -898.75,
+                202.35
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -655.15,
+                474.6
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                454.71,
+                191.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                392.04,
+                256.14
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                90.32,
+                290.486
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -655.7,
+                476.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -275.519,
+                -353.432
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                216.142,
+                -285.496
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                443.55,
+                -17.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                450.85,
+                139.42
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                444.589,
+                -14.474
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -875.27,
+                13.01
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -456.083,
+                393.009
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -1.37,
+                -286.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                418.87,
+                76.96
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -790.96,
+                465.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -851.18,
+                372.7
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                431.77,
+                62.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -182.904,
+                327.587
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                229.2,
+                247.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -874.27,
+                5.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                391.45,
+                261.1
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -405.02,
+                -373.87
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -849.51,
+                372.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -781.96,
+                464.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                335.605,
+                -266.81
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -532.83,
+                472.08
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                447.09,
+                143.48
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -897.522,
+                198.86
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -533.13,
+                469.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -846.32,
+                371.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                225.228,
+                249.354
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                347.34,
+                331.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -788.35,
+                465.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                448.06,
+                138.1
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -644.88,
+                473.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -271.93,
+                -350.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -414.61,
+                -375.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -531.38,
+                470.65
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                451.24,
+                188.78
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                133.99,
+                -297.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                427.258,
+                62.005
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                450.54,
+                143.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -183.636,
+                324.863
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                445.01,
+                -23.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -269.06,
+                -354.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -35,
+                306.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -187.192,
+                324.906
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -925.966,
+                97.786
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -896.13,
+                198.01
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                395.73,
+                248.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -186.46,
+                327.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -405.15,
+                -377.17
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -875.955,
+                5.145
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -927.482,
+                97.296
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                221.45,
+                -282.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -38.04,
+                302.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -450.13,
+                392.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                3.44,
+                -287.08
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                95.583,
+                289.339
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -38.017,
+                304.625
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                350.56,
+                333.09
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                215.51,
+                -278.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                92.707,
+                292.587
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -34.797,
+                304.255
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -784.091,
+                -12.044
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -273.239,
+                -354.382
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                130.1,
+                -293.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -332.81,
+                374.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                334.301,
+                -263.523
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                392.11,
+                264.15
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                5.45,
+                -286.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                129.086,
+                -296.31
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -457.953,
+                392.468
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -782.806,
+                -4.804
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                213.67,
+                -284.51
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                219.51,
+                -278.24
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                223.16,
+                249.3
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -178.507,
+                415.023
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                184.824,
+                186.987
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                100.71,
+                -162.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                53.182,
+                -138.587
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                53.22,
+                -130.649
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                232.64,
+                409.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -134.814,
+                399.605
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -163.933,
+                183.069
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -59.838,
+                -147.273
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                211.142,
+                341.592
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -231.978,
+                344.996
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                228.885,
+                176.279
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -59.862,
+                -148.574
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                208.555,
+                296.639
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                186.85,
+                460.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -44.833,
+                -114.215
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                209.973,
+                341.66
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -227.329,
+                277.332
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -58.206,
+                -146.784
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -16.305,
+                -133.662
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -136.856,
+                399.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                227.794,
+                174.694
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                232.682,
+                -103.148
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                221.598,
+                175.266
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -134.489,
+                399.622
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -176.75,
+                105.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                231.865,
+                -106.136
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -205.115,
+                182.111
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                187.061,
+                189.557
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -179.339,
+                416.352
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                261.511,
+                49.977
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -176.596,
+                466.984
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                271.36,
+                376.28
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -111.692,
+                -28.424
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -203.631,
+                180.776
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                234.745,
+                -103.385
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                102.07,
+                -158.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -192.295,
+                345.684
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -150.644,
+                -63.383
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -182.94,
+                413.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -152.333,
+                -66.574
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                175.964,
+                234.797
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -192.658,
+                386.326
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                52.732,
+                -135.649
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -50.879,
+                -67.271
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                185.6,
+                459.37
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -235.154,
+                345.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                99.35,
+                446.78
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                155.767,
+                428.614
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -65.996,
+                459.747
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                270.52,
+                88.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -242.312,
+                242.94
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                45.792,
+                417.082
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                157,
+                430.76
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                186.511,
+                188.445
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                186.79,
+                454.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -106.422,
+                -29.223
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -231.985,
+                342.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -243.129,
+                240.565
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -10.37,
+                -135.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -180.504,
+                419.05
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                233.368,
+                -107.123
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                227.6,
+                410.72
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -175.222,
+                468.656
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -152.769,
+                -26.856
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -61.464,
+                457.351
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -150.592,
+                -23.594
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                231.32,
+                410.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -47.652,
+                -65.516
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                44.472,
+                414.922
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                244.71,
+                -36.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -234.277,
+                342.105
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                175.713,
+                236.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -48.546,
+                -67.733
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                179.062,
+                233.031
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -226.569,
+                279.065
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -65.728,
+                457.559
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                211.905,
+                343.2
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                272.018,
+                375.369
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                257.34,
+                50.955
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                170.335,
+                -129.286
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -188.923,
+                340.446
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -176.32,
+                106.89
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                205.631,
+                296.404
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -135.79,
+                401.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                209.839,
+                297.28
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                258.622,
+                48.843
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                211.97,
+                345.289
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                274.053,
+                518.326
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                106.65,
+                -162.6
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -157.981,
+                -26.729
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -195.373,
+                384.652
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                177.294,
+                234.762
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -161.686,
+                180.655
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                211.022,
+                346.075
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -225.555,
+                282.178
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -243.08,
+                243.479
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -14.886,
+                -139.338
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -162.757,
+                177.965
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -178.03,
+                107.92
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                158.33,
+                428.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -155.781,
+                -26.933
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                244.86,
+                -40.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -52.407,
+                -66.38
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -206.343,
+                180.998
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -190.088,
+                338.111
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                166.96,
+                -132.76
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -65.706,
+                461.359
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -77.602,
+                336.713
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                245.03,
+                -38.56
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -227.27,
+                282.533
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -191.392,
+                344.702
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -165.629,
+                183.074
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -151.106,
+                -66.902
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -58.333,
+                -145.348
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -61.886,
+                461.654
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -136.26,
+                402.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                214.21,
+                172.474
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -81.37,
+                338.106
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                234.399,
+                -105.547
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -43.209,
+                -114.198
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -78.998,
+                336.759
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -226.153,
+                280.783
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                99.03,
+                -158.78
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -81.293,
+                336.31
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -106.95,
+                -30.759
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                167.91,
+                -128.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                229.38,
+                410.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -244.442,
+                237.972
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -230.641,
+                342.45
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                211.085,
+                297.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -108.95,
+                -28.307
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -111.445,
+                -30.917
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                168.3,
+                -130.72
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -195.641,
+                387.005
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                45.106,
+                413.596
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                93.93,
+                451.26
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                273.3,
+                377.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                104.25,
+                -162.48
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                185.35,
+                451.26
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -162.386,
+                182.139
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                46.174,
+                415.754
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -181.525,
+                415.068
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -50.789,
+                -65.073
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                177.514,
+                236.545
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                275.666,
+                88.001
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -152.382,
+                -62.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                206.924,
+                295.835
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -175.044,
+                466.141
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                259.911,
+                52.289
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                185.446,
+                456.849
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -176.05,
+                108.38
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                50.602,
+                -134.514
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                185.557,
+                188.963
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -204.056,
+                179.404
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                244.576,
+                -41.784
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                98.71,
+                450.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -153.903,
+                -64.471
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -59.728,
+                -149.696
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -176.548,
+                468.992
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -42.942,
+                -115.674
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -13.868,
+                -132.861
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                53.22,
+                -132.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -193.63,
+                346.516
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                216.25,
+                174.019
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -174.294,
+                107.643
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -195.947,
+                389.306
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                272,
+                374.65
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -149.896,
+                -27.344
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                226.23,
+                410.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                43.754,
+                416.533
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                268.66,
+                88.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                274.105,
+                376.208
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -193.902,
+                389.207
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                226.23,
+                410.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                273.202,
+                516.697
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -203.697,
+                182.271
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                274.738,
+                517.334
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                275.417,
+                516.126
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                277.164,
+                87.967
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                154.142,
+                428.129
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -173.311,
+                467.431
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                272.043,
+                516.173
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                272.319,
+                87.688
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -42.919,
+                -117.171
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                91.666,
+                450.023
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -10.48,
+                -137.96
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                186.308,
+                186.469
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                155.154,
+                430.339
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -76.262,
+                336.625
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                95.66,
+                448.81
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                244.69,
+                -35.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -46.121,
+                -114.006
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -242.591,
+                242.089
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                260.742,
+                48.666
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                170.078,
+                -132.837
+            ]
+        }
+    ],
+    "terminal": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                125.918,
+                -419.364
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.574,
+                -417.349
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                125.011,
+                -418.759
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                127.623,
+                -419.164
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                128.899,
+                -420.036
+            ]
+        }
+    ],
+    "woods": [
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                370.67,
+                -595.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                487.359,
+                331.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                365.905,
+                -698.066
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -275.98,
+                334.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                410.78,
+                13.39
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -63.1,
+                -587.32
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -420.16,
+                -509.62
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -277.37,
+                329.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                368.65,
+                -81.74
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -522.77,
+                218.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -615,
+                -328.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -519.45,
+                -156.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                518.41,
+                264.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -420.16,
+                -519.41
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -265.82,
+                -632.22
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                231.43,
+                -314.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -354.73,
+                239.63
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -54.11,
+                -579.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                370.96,
+                -73.28
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                443.008,
+                364.098
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -518.69,
+                145.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -331.468,
+                -138.726
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                366.9,
+                -598.2
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                226.43,
+                197.5
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                230.143,
+                -320.142
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                81.09,
+                -546.08
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                418.41,
+                14.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                465.96,
+                176.27
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.78,
+                319.279
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -525.07,
+                216
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -539.87,
+                294.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                466.76,
+                174.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -92.95,
+                385.31
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                388.49,
+                -407.26
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -492.41,
+                -50.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -523.6,
+                93.04
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                464.75,
+                174.27
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -330.93,
+                -142.31
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -512.942,
+                -149.892
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -408.96,
+                -513.01
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -361.25,
+                237.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -256.11,
+                -203.921
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -611.92,
+                -331.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -63.67,
+                -581.03
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -256.58,
+                -637.55
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                414.25,
+                12.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -254.19,
+                -207.9
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                279.77,
+                314.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                418.01,
+                11.94
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -334.61,
+                -140.883
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -260.32,
+                -631.89
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -525.09,
+                218.24
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                86.912,
+                -547.537
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -90.1,
+                377.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                370.773,
+                -700.119
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                369.83,
+                -597.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -359.34,
+                236.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -413.22,
+                -522.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                441.849,
+                366.639
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -491.46,
+                -45.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                443.87,
+                362.51
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                82.87,
+                -546.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                368.6,
+                -588.06
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                418.45,
+                9.01
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                367.12,
+                -703
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -540.68,
+                297.02
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -273.26,
+                333.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -615.8,
+                -333.95
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -252.11,
+                -205.01
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -334.02,
+                -136.2
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -93.54,
+                382.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -490.46,
+                -46.99
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                226.488,
+                198.979
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -418.82,
+                -515.23
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                368.87,
+                -67.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -519.41,
+                154.59
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -517.55,
+                153.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -509.56,
+                -147.49
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -538.64,
+                297.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                229.97,
+                200.65
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -252.25,
+                -207.4
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -616.79,
+                -324.47
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -529.6,
+                85.98
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                517.98,
+                260.66
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -492.6,
+                -48.02
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -357.55,
+                237.46
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -91.26,
+                379.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -272.01,
+                329.42
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -522.71,
+                216.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                367.74,
+                -73.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -494.04,
+                -47.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -522.07,
+                97.21
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -280.28,
+                332.87
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -260.74,
+                -639.79
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -537.1,
+                294.64
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                372.94,
+                -695.57
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                228.39,
+                199.36
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                487.412,
+                334.496
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -621,
+                -328.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                465.27,
+                177.84
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                464.24,
+                176.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -524.17,
+                220.33
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                487.359,
+                332.61
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                84.67,
+                -549.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                391.61,
+                -400.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                234.3,
+                -317.97
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                365.55,
+                -700.83
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -359.75,
+                239.67
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                389.73,
+                -403.93
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                367.37,
+                -594.91
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                373.61,
+                -76.16
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                487.359,
+                330.75
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -521.16,
+                154.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -60.97,
+                -579.6
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                391.52,
+                -406.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                280.47,
+                312.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                516.8,
+                264.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                231.076,
+                -317.413
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -507.33,
+                -145.3
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -254.053,
+                -204.691
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -59.64,
+                -577.11
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -92.29,
+                380.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                444.589,
+                363.106
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                84.62,
+                -545.77
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -253.67,
+                -638.93
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                515.21,
+                264.44
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                279.9,
+                317.73
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                388.36,
+                -410.25
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -526.74,
+                86.86
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                278.75,
+                315.84
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                231.64,
+                201.72
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -516.65,
+                146.29
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                234.96,
+                -314.58
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -329.148,
+                -141.793
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                515.24,
+                261.53
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                487.359,
+                328.52
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                444.96,
+                362.19
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -525.27,
+                88.43
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -515.51,
+                -153.09
+            ]
+        },
+        {
+            "name": "pmc_spawn",
+            "coordinates": [
+                -537.79,
+                295.99
+            ]
+        }
+    ]
+}

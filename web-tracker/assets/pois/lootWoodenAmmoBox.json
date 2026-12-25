@@ -1,0 +1,599 @@
+{
+    "woods":  [
+                  {
+                      "coordinates":  [
+                                          371.192169,
+                                          253.960037
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -271.292023,
+                                          -407.222
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -688.3965,
+                                          139.998672
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -649.493042,
+                                          116.5184
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -1.085907,
+                                          45.86139
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          115.712921,
+                                          8.40628052
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -26.6384277,
+                                          38.0354
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -22.8114929,
+                                          -10.0602722
+                                      ],
+                      "name":  "woodenammobox"
+                  }
+              ],
+    "streets":  [
+                            {
+                                "coordinates":  [
+                                                    -43.20629,
+                                                    -48.8951836
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -47.62011,
+                                                    -37.45419
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    4.587166,
+                                                    454.560852
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    8.438156,
+                                                    217.940887
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    8.241135,
+                                                    215.065628
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    8.35331,
+                                                    214.31163
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    -149.051758,
+                                                    229.902039
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    41.98924,
+                                                    31.9142761
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    48.60067,
+                                                    31.9802246
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    48.8258553,
+                                                    35.3570023
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    51.83797,
+                                                    32.6732559
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    39.309,
+                                                    94.81802
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    45.31349,
+                                                    87.12951
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    74.51837,
+                                                    266.830017
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    80.4744949,
+                                                    285.168457
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    80.75,
+                                                    295.889
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    64.975,
+                                                    348.158142
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    66.3306046,
+                                                    265.504272
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    75.72754,
+                                                    285.441284
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    77.32724,
+                                                    296.170227
+                                                ],
+                                "name":  "woodenammobox"
+                            },
+                            {
+                                "coordinates":  [
+                                                    59.9423141,
+                                                    347.753082
+                                                ],
+                                "name":  "woodenammobox"
+                            }
+                        ],
+    "interchange":  [
+                        {
+                            "coordinates":  [
+                                                -157.193542,
+                                                60.3424835
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -168.541351,
+                                                -60.7531166
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -98.03245,
+                                                190.552353
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                245.364227,
+                                                210.39006
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                300.4444,
+                                                -324.778625
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                261.815063,
+                                                -81.0427551
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -59.3768349,
+                                                -180.299
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -130.275681,
+                                                -235.188126
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                3.393458,
+                                                8.652915
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -119.264862,
+                                                -243.574127
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -90.49075,
+                                                -254.360733
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -19.5484447,
+                                                7.828612
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                -16.3187256,
+                                                37.2151871
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                27.5665035,
+                                                35.0398636
+                                            ],
+                            "name":  "woodenammobox"
+                        },
+                        {
+                            "coordinates":  [
+                                                65.8343353,
+                                                0.7263488
+                                            ],
+                            "name":  "woodenammobox"
+                        }
+                    ],
+    "customs":  [
+                    {
+                        "coordinates":  [
+                                            116.305,
+                                            27.9560013
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            222.191864,
+                                            140.0704
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            224.561691,
+                                            140.67366
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            526.928345,
+                                            43.6045341
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            581.2579,
+                                            6.47414875
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            579.972961,
+                                            5.80259562
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            465.590332,
+                                            -110.68898
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            469.166138,
+                                            -113.870056
+                                        ],
+                        "name":  "woodenammobox"
+                    }
+                ],
+    "lighthouse":  [
+                       {
+                           "coordinates":  [
+                                               404.583862,
+                                               529.9127
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               318.546448,
+                                               490.584351
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               355.7032,
+                                               557.459961
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -178.871872,
+                                               -649.7091
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -72.606,
+                                               -586.4603
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -132.144028,
+                                               -756.2937
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -72.65544,
+                                               -583.254
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -179.525681,
+                                               -648.7291
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -87.18736,
+                                               -91.2573242
+                                           ],
+                           "name":  "woodenammobox"
+                       },
+                       {
+                           "coordinates":  [
+                                               -132.473434,
+                                               -213.117737
+                                           ],
+                           "name":  "woodenammobox"
+                       }
+                   ],
+    "shoreline":  [
+                      {
+                          "coordinates":  [
+                                              112.18782,
+                                              -205.29306
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              150.23201,
+                                              -203.54306
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              145.578476,
+                                              -204.8563
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              148.102341,
+                                              -206.966156
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -357.8,
+                                              454.8517
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -347.867,
+                                              463.227753
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              330.1161,
+                                              -144.467346
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              328.621948,
+                                              -138.693756
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -652.1568,
+                                              -153.876068
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -658.2464,
+                                              -151.134308
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -638.502,
+                                              -195.812958
+                                          ],
+                          "name":  "woodenammobox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -632.952332,
+                                              -270.165375
+                                          ],
+                          "name":  "woodenammobox"
+                      }
+                  ],
+    "reserve":  [
+                    {
+                        "coordinates":  [
+                                            91.1846848,
+                                            -39.4645
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            88.09323,
+                                            -42.6968155
+                                        ],
+                        "name":  "woodenammobox"
+                    },
+                    {
+                        "coordinates":  [
+                                            87.0192261,
+                                            -42.4208145
+                                        ],
+                        "name":  "woodenammobox"
+                    }
+                ],
+    "groundzero":  [
+                          {
+                              "coordinates":  [
+                                                  106.757904,
+                                                  47.8507919
+                                              ],
+                              "name":  "woodenammobox"
+                          },
+                          {
+                              "coordinates":  [
+                                                  111.949142,
+                                                  54.3458138
+                                              ],
+                              "name":  "woodenammobox"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -15.3843079,
+                                                  302.992249
+                                              ],
+                              "name":  "woodenammobox"
+                          },
+                          {
+                              "coordinates":  [
+                                                  204.153854,
+                                                  35.9701157
+                                              ],
+                              "name":  "woodenammobox"
+                          },
+                          {
+                              "coordinates":  [
+                                                  -8.07077,
+                                                  297.176941
+                                              ],
+                              "name":  "woodenammobox"
+                          },
+                          {
+                              "coordinates":  [
+                                                  207.085922,
+                                                  34.0613365
+                                              ],
+                              "name":  "woodenammobox"
+                          }
+                      ]
+}
