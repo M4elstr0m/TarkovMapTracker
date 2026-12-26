@@ -85,7 +85,7 @@ export function FetchCurrentGlobalMapData() {
 }
 
 /**
- * @returns {$CancellablePromise<{ [_: string]: embedded$0.ReactPOI[] }>}
+ * @returns {$CancellablePromise<{ [_ in string]?: embedded$0.ReactPOI[] }>}
  */
 export function FetchCurrentMapPOIs() {
     return $Call.ByID(3628797536).then(/** @type {($result: any) => any} */(($result) => {

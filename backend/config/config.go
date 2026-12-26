@@ -6,6 +6,7 @@ import (
 	"os"
 	"path/filepath"
 	"slices"
+	"sync"
 	"time"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
@@ -17,6 +18,8 @@ var AppDataFolderIsFallback bool
 var LogFilePath string
 var MustClearLogsOnExit bool
 var MustClearAllDataOnExit bool
+
+var Mutex sync.Mutex
 
 var Current *Config = &Config{}
 var CurrentMapDisplayFilters map[string]*bool = Current.GenerateCurrentMapDisplayFiltersDict()
@@ -243,7 +246,7 @@ func Default(only ...ConfigOpt) Config {
 			log.Println(glu.Warning()+"failed to get current user:", err)
 		} else {
 			if doAll || slices.Contains(only, OptScreenshotsPath) {
-				cfg.ScreenshotsPath = filepath.Join(user.HomeDir, "Documents", "Escape from Tarkov", "Screenshots")
+				cfg.ScreenshotsPath = utils.GetDefaultScreenshotsPath(user.HomeDir)
 			}
 		}
 	}
@@ -299,6 +302,8 @@ func (cfg *Config) Load() error {
 	if err != nil {
 		log.Println(glu.Warning() + "failed to read config file data, defaulting...")
 
+		utils.BackupFile(userConfigFile)
+
 		os.MkdirAll(filepath.Dir(userConfigFile), 0755)
 
 		*cfg = Default() // reset cfg
@@ -309,6 +314,7 @@ func (cfg *Config) Load() error {
 	err = json.Unmarshal(data, &cfg)
 	if err != nil {
 		log.Println(glu.Warning() + "error during config data unmarshaling")
+		utils.BackupFile(userConfigFile)
 		*cfg = Default()
 	}
 

@@ -9,6 +9,7 @@ import (
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/embedded"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
 	glu "github.com/M4elstr0m/go-logging-utils"
 )
 
@@ -32,6 +33,8 @@ func Load() error {
 	if err != nil {
 		log.Println(glu.Warning() + "failed to read pings file data")
 
+		utils.BackupFile(userPingsFile)
+
 		os.MkdirAll(filepath.Dir(userPingsFile), 0755)
 
 		return Save()
@@ -40,7 +43,8 @@ func Load() error {
 	err = json.Unmarshal(data, &Storage)
 	if err != nil {
 		log.Println(glu.Warning() + "error during pings data unmarshaling")
-		// defaulting logic
+		utils.BackupFile(userPingsFile)
+		Storage = make(map[string][]embedded.TYPE_MapsData_POIs_POI)
 	}
 
 	return err

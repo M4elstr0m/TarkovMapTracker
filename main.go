@@ -6,6 +6,7 @@ import (
 	"log/slog"
 	"os"
 	"path/filepath"
+	"runtime"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/client"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
@@ -33,6 +34,11 @@ var (
 // and starts a goroutine that emits a time-based event every second. It subsequently runs the application and
 // logs any error that might occur.
 func main() {
+	if runtime.GOOS == "linux" {
+		utils.RestoreGPUFrameSharing()
+		utils.DisableWebKitCompositing()
+	}
+
 	user, err := utils.GetHost()
 	if err != nil {
 		log.Println(glu.Warning()+"failed to get current user:", err)
@@ -69,6 +75,11 @@ func main() {
 	embedded.FSMapsData = &mapsData
 
 	embedded.FetchStaticMapsData() // embedded.MapsData is now filled (see dynamicpois.Load() call)
+
+	if _, ok := embedded.MapsData[config.Current.CurrentMap]; !ok {
+		log.Println(glu.Warning()+"unknown map in config file, defaulting:", config.Current.CurrentMap)
+		config.Current.CurrentMap = config.DefaultOptCurrentMap
+	}
 
 	player.Self.Username = config.Current.Username
 
@@ -107,8 +118,6 @@ func main() {
 		if err != nil {
 			playerCoordinates.Valid = false
 			log.Printf(glu.Warning()+"failed to extract data from screenshot %s: %v", screenshotFilename, err)
-		} else {
-			playerCoordinates.Valid = true
 		}
 
 		player.Self.UseData(playerCoordinates)
@@ -117,6 +126,9 @@ func main() {
 
 	defer func() {
 		log.Println(glu.Info() + "initiating shutdown sequence")
+
+		config.Mutex.Lock()
+		defer config.Mutex.Unlock()
 
 		// save last player location and history
 		var wasLastLocationValid bool
@@ -162,6 +174,11 @@ func main() {
 		LogLevel: slog.LevelError, // log level
 	})
 
+	var backgroundType application.BackgroundType = application.BackgroundTypeSolid
+	if runtime.GOOS == "linux" { // wails only applies BackgroundColour on linux when the type is not solid
+		backgroundType = application.BackgroundTypeTranslucent
+	}
+
 	// Create a new window with the necessary options.
 	// 'Title' is the title of the window.
 	// 'Mac' options tailor the window when running on macOS.
@@ -174,6 +191,7 @@ func main() {
 			Backdrop:                application.MacBackdropTranslucent,
 			TitleBar:                application.MacTitleBarHiddenInset,
 		},
+		BackgroundType:   backgroundType,
 		BackgroundColour: appBgColor,
 		URL:              "/",
 
@@ -188,6 +206,9 @@ func main() {
 	mainWindow.RegisterHook(events.Common.WindowClosing, func(e *application.WindowEvent) {
 		w, h := mainWindow.Size()
 		x, y := mainWindow.Position()
+
+		config.Mutex.Lock()
+		defer config.Mutex.Unlock()
 
 		config.Current.SystemWindow = config.Config_SystemWindow{W: w, H: h, X: x, Y: y}
 	})

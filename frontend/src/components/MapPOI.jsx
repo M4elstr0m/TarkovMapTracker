@@ -8,8 +8,15 @@
 //     extractShared: IconExtractShared,
 // };
 
-import { useMemo } from "react";
+import { memo } from "react";
 import { useTranslation } from "react-i18next";
+import GlowIcon from "@components/common/GlowIcon";
+import { indexByFileName } from "@/utils/assets";
+import {
+  COUNTER_MAP_ROTATION,
+  POI_BASE_SIZE,
+  scaleVar,
+} from "@/utils/markerScale";
 
 // This creates an object where keys are file paths and values are the image URLs
 const icons = import.meta.glob("@assets/icons/POIs/*.png", {
@@ -17,25 +24,27 @@ const icons = import.meta.glob("@assets/icons/POIs/*.png", {
   import: "default",
 });
 
-const POI_ASSETS = Object.entries(icons).reduce((acc, [path, url]) => {
-  // Extract the filename without extension (e.g., 'extractPmc')
-  const name = path.split("/").pop().replace(".png", "");
-  acc[name] = url;
-  return acc;
-}, {});
+const POI_ASSETS = indexByFileName(icons);
 
 const SECONDARY_LABEL_TYPES = ["btrStop"];
 
-function MapPOI({
-  poi,
-  config,
-  zoomPercent,
-  mapRotation = 0,
-  keyValue,
-  setPOIOverlayVisibility,
-  setSelectedCustomPOIName,
-}) {
+const EXTRACT_COLORS = {
+  extractPmc: "#01E599", // Green
+  extractScav: "#E59400", // Yellow
+  extractShared: "#01E4E5", // Cyan
+  extractTransit: "#E53500", // Red
+  custom: "#FEFEFE",
+};
+
+const DEFAULT_EXTRACT_COLOR = "#01E599"; // Default Green
+
+function MapPOI({ poi, mapName, onSelectCustomPOI }) {
   const { t } = useTranslation();
+
+  if (!(poi.type in POI_ASSETS)) {
+    return null;
+  }
+
   const isExtract = poi.type.startsWith("extract");
   const isCustom = poi.type === "custom";
   const isSecondaryLabel = SECONDARY_LABEL_TYPES.includes(poi.type);
@@ -43,115 +52,80 @@ function MapPOI({
 
   const displayName =
     isExtract || isSecondaryLabel
-      ? t(`extracts.${poi.type}.${config.current_map}.${poi.name}`, {
+      ? t(`extracts.${poi.type}.${mapName}.${poi.name}`, {
           defaultValue: poi.name,
         })
       : poi.name;
 
-  const minSize = isExtract || isCustom || isSecondaryLabel ? 3 : 1;
-  const maxSize = isExtract || isCustom ? 10 : 8; // export settings to config.go ??
-  const minGap = isCustom ? 0.1 : 0.4;
-  const maxGap = isCustom ? 0.2 : 0.6;
-  const minDropShadow = 0.5;
-  const maxDropShadow = 3;
-
-  const { size, gap, dropShadow } = useMemo(() => {
-    return {
-      size: Math.round(maxSize - zoomPercent * (maxSize - minSize)),
-      gap: maxGap - zoomPercent * (maxGap - minGap),
-      dropShadow: Math.round(
-        maxDropShadow - zoomPercent * (maxDropShadow - minDropShadow),
-      ),
-    };
-  }, [zoomPercent]);
+  const variant =
+    (isCustom && "custom") ||
+    (isExtract && "extract") ||
+    (isSecondaryLabel && "label") ||
+    "loot";
+  const scale = scaleVar(variant, "scale");
+  const unscaled = (length) => `calc(${length} / ${scale})`;
+  const color = EXTRACT_COLORS[poi.type] ?? DEFAULT_EXTRACT_COLOR;
+  const iconLabel = poi.type + ": " + displayName + " (POI)";
 
   const containerStyle = {
     position: "absolute",
     left: `${poi.coordinates.x}px`,
     top: `${poi.coordinates.y}px`,
-    width: `${size}px`,
-    height: `${size}px`,
+    width: `${POI_BASE_SIZE}px`,
+    height: `${POI_BASE_SIZE}px`,
     // This centers the entire "player box" on the coordinates, and cancels
     // out the map's own rotation so the icon+caption stay screen-upright
-    transform: `translate(-50%, -50%) rotate(${-mapRotation}deg)`,
-    transition: "all 0.05s linear",
+    transform: `translate(-50%, -50%) ${COUNTER_MAP_ROTATION} scale(${scale})`,
     zIndex: isCustom ? 8 : isExtract ? 7 : 6,
-  };
-
-  const getExtractColor = (type) => {
-    switch (type) {
-      case "extractPmc":
-        return "#01E599"; // Green
-      case "extractScav":
-        return "#E59400"; // Yellow
-      case "extractShared":
-        return "#01E4E5"; // Cyan
-      case "extractTransit":
-        return "#E53500"; // Red
-      case "custom":
-        return "#FEFEFE";
-      default:
-        return "#01E599"; // Default Green
-    }
-  };
-
-  const iconStyle = {
-    width: "100%",
-    height: "100%",
-
-    filter:
-      isExtract || isCustom
-        ? `drop-shadow(0px 0px ${dropShadow}px ${getExtractColor(poi.type)})`
-        : "none",
   };
 
   const captionStyle = {
     position: "absolute",
-    bottom: `calc(100% + ${gap}px)`,
+    bottom: `calc(100% + ${scaleVar(variant, "gap")})`,
     // bottom: '80%', // Position it exactly above the top of the container
     left: "50%",
     transform: "translateX(-50%)", // Center text horizontally relative to icon
     // marginBottom: `${gap}px`, // Gap between name and icon
 
-    fontSize: `${size * (isSecondaryLabel ? 0.23 : 0.3)}px`,
+    fontSize: `${POI_BASE_SIZE * (isSecondaryLabel ? 0.23 : 0.3)}px`,
     fontWeight: "bold",
-    WebkitTextStroke: isSecondaryLabel ? "0.01px black" : "0.05px black",
-    color: isSecondaryLabel ? "#FFFFFF" : `${getExtractColor(poi.type)}`,
-    textShadow: isSecondaryLabel ? "1px 1px 1px black" : "1px 1px 2px black",
+    WebkitTextStroke: `${unscaled(isSecondaryLabel ? "0.01px" : "0.05px")} black`,
+    color: isSecondaryLabel ? "#FFFFFF" : color,
+    textShadow: `${unscaled("1px")} ${unscaled("1px")} ${unscaled(isSecondaryLabel ? "1px" : "2px")} black`,
     whiteSpace: "nowrap",
 
     pointerEvents: "none",
   };
 
-  if (!(poi.type in POI_ASSETS)) {
-    console.log("Skipping POI with unknown type: " + poi.type);
-    return null;
-  }
-
-  const poiAsset = POI_ASSETS[poi.type] || POI_ASSETS.custom;
-
   return (
-    <span key={keyValue} style={containerStyle}>
+    <span style={containerStyle}>
       <span style={captionStyle} className="uppercase">
         {hasCaption ? displayName : null}
       </span>
       <span
         onClick={() => {
-          if (isCustom) {
-            setSelectedCustomPOIName(poi.name);
-            setPOIOverlayVisibility(true);
-          }
+          if (isCustom) onSelectCustomPOI(poi.name);
         }}
-        className="block transition-transform duration-200 ease-out hover:scale-110"
+        className="map-marker relative block size-full"
       >
-        <img
-          src={poiAsset} // new icon
-          style={iconStyle}
-          alt={poi.type + ": " + displayName + " (POI)"}
-        />
+        {isExtract || isCustom ? (
+          <GlowIcon
+            src={POI_ASSETS[poi.type]}
+            alt={iconLabel}
+            color={color}
+            radius={scaleVar(variant, "dropShadow")}
+            supersampling={1}
+          />
+        ) : (
+          <img
+            src={POI_ASSETS[poi.type]} // new icon
+            className="size-full"
+            alt={iconLabel}
+          />
+        )}
       </span>
     </span>
   );
 }
 
-export default MapPOI;
+export default memo(MapPOI);

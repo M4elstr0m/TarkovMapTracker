@@ -1,6 +1,7 @@
 package screenshots
 
 import (
+	"fmt"
 	"log"
 	"strconv"
 	"strings"
@@ -17,11 +18,19 @@ func ExtractData(screenshotFilename string) (coordinates.Coordinates, error) {
 
 	var coords coordinates.Coordinates = coordinates.Coordinates{Rotation: true}
 
+	var expectedValues map[int]int = map[int]int{1: 3, 2: 4}
+
 	var segments []string = strings.Split(screenshotFilename, "_")
 
 	for i := 1; i < len(segments); i++ { // There is 4 "segments" in file's name, but only the 3 last are worth interest
 		var s []string = strings.Split(segments[i], ", ")
 		var err error
+
+		if len(s) < expectedValues[i] {
+			err = fmt.Errorf("expected %d values, got %d", expectedValues[i], len(s))
+			log.Println(glu.Warning()+"unexpected screenshot file name:", err)
+			return coords, err
+		}
 
 		switch i {
 		case 1: // Coordinates segment
@@ -81,6 +90,8 @@ func ExtractData(screenshotFilename string) (coordinates.Coordinates, error) {
 
 		}
 	}
+
+	coords.Valid = true
 
 	return coords, nil
 }

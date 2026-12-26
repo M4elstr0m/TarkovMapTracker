@@ -33,7 +33,7 @@ func (s *WatcherService) listen() {
 			if !ok {
 				return
 			}
-			if event.Has(fsnotify.Write) && event.Name != lastEventName {
+			if (event.Has(fsnotify.Write) || event.Has(fsnotify.Create)) && event.Name != lastEventName {
 				lastEventName = event.Name // path (so unique)
 
 				log.Println(glu.Info()+"new screenshot detected: ", event.Name)
@@ -44,9 +44,9 @@ func (s *WatcherService) listen() {
 				if err != nil {
 					playerCoordinates.Valid = false
 					log.Printf(glu.Warning()+"failed to extract data from screenshot %s: %v", screenshotFilename, err)
-				} else {
-					playerCoordinates.Valid = true
 				}
+
+				config.Mutex.Lock()
 
 				player.Self.UseData(playerCoordinates)
 
@@ -56,6 +56,8 @@ func (s *WatcherService) listen() {
 					Name: "tmt:map:player-change",
 					Data: player.ConvertAllPlayersLocations(),
 				})
+
+				config.Mutex.Unlock()
 			}
 		case err, ok := <-s.watcher.Errors:
 			if !ok {

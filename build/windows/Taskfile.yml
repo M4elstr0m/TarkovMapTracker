@@ -23,8 +23,6 @@ tasks:
         vars:
           ARCH: '{{.ARCH}}'
           DEV: '{{.DEV}}'
-      - cmd: '{{if and (ne .DEV "true") (ne .SKIP_PACKAGE "true")}}go run build/package-portable.go {{.APP_NAME}} {{.BIN_DIR}}{{else}}echo "Skipping portable package"{{end}}'
-        platforms: [windows]
     vars:
       # Default to CGO_ENABLED=0 if not explicitly set
       CGO_ENABLED: '{{.CGO_ENABLED | default "0"}}'
@@ -121,8 +119,6 @@ tasks:
     dir: build/windows/nsis
     deps:
       - task: build
-        vars:
-          SKIP_PACKAGE: "true"
     cmds:
       # Create the Microsoft WebView2 bootstrapper if it doesn't exist
       - wails3 generate webview2bootstrapper -dir "{{.ROOT_DIR}}/build/windows/nsis"
@@ -140,8 +136,6 @@ tasks:
     summary: Creates an MSIX package
     deps:
       - task: build
-        vars:
-          SKIP_PACKAGE: "true"
     cmds:
       - |-
         wails3 tool msix \
@@ -176,8 +170,6 @@ tasks:
       Password is retrieved from system keychain (run: wails3 setup signing)
     deps:
       - task: build
-        vars:
-          SKIP_PACKAGE: "true"
     cmds:
       - wails3 tool sign --input {{.BIN_DIR}}/{{.APP_NAME}}.exe {{if .SIGN_CERTIFICATE}}--certificate {{.SIGN_CERTIFICATE}}{{end}} {{if .SIGN_THUMBPRINT}}--thumbprint {{.SIGN_THUMBPRINT}}{{end}} {{if .TIMESTAMP_SERVER}}--timestamp {{.TIMESTAMP_SERVER}}{{end}}
     preconditions:

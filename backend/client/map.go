@@ -23,16 +23,25 @@ func (a *App) GetMapsObjects() []embedded.TYPE_MapsData_Global {
 }
 
 func (a *App) GetAllPlayersLocation() []player.ReactPlayer {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	return player.ConvertAllPlayersLocations()
 }
 
 func (a *App) SetInternalMapDimensions(width, height int) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	log.Println(glu.Info()+"map dimensions has changed", width, height)
 	coordinates.MapWidthOnDisplay = width
 	coordinates.MapHeightOnDisplay = height
 }
 
 func (a *App) FetchCurrentGlobalMapData() embedded.TYPE_MapsData_Global {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	mapData, ok := embedded.MapsData[config.Current.CurrentMap]
 	if !ok {
 		log.Fatalln(glu.Fatal()+"invalid map name hardcoded in source:", config.Current.CurrentMap)
@@ -41,6 +50,9 @@ func (a *App) FetchCurrentGlobalMapData() embedded.TYPE_MapsData_Global {
 }
 
 func (a *App) FetchCurrentMapPOIs() map[string][]embedded.ReactPOI {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	mapData, ok := embedded.MapsData[config.Current.CurrentMap]
 	if !ok {
 		log.Fatalln(glu.Fatal()+"invalid map name hardcoded in source:", config.Current.CurrentMap)
@@ -76,9 +88,13 @@ func (a *App) FetchCurrentMapPOIs() map[string][]embedded.ReactPOI {
 }
 
 func (a *App) ChangeMap(mapName string) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	_, ok := embedded.MapsData[mapName]
 	if !ok {
-		log.Fatalln(glu.Fatal()+"invalid map name hardcoded in source:", mapName)
+		log.Println(glu.Warning()+"invalid map name hardcoded in source:", mapName)
+		return
 	}
 
 	if config.Current.CurrentMap == mapName { // skip event
@@ -95,20 +111,29 @@ func (a *App) ChangeMap(mapName string) {
 }
 
 func (a *App) GetCustomPOIInformations(name string) embedded.TYPE_MapsData_POIs_POI {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
 
 	var res *embedded.TYPE_MapsData_POIs_POI = dynamicpois.Get(name)
 	if res == nil {
-		log.Fatalf(glu.Fatal()+"a name available in the UI is not available in the backend: %s", name)
+		log.Printf(glu.Warning()+"a name available in the UI is not available in the backend: %s", name)
+		return embedded.TYPE_MapsData_POIs_POI{}
 	}
 
 	return *res
 }
 
 func (a *App) AddCustomPOI(name, description string, coordinates [2]float64) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.Add(name, description, coordinates)
 }
 
 func (a *App) RemoveCustomPOI(name string) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.Remove(name)
 	dynamicpois.SyncEmbedded()
 
@@ -120,18 +145,30 @@ func (a *App) RemoveCustomPOI(name string) {
 
 // should always be called at last
 func (a *App) ChangeNameCustomPOI(name, newName string) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.ChangeName(name, newName)
 }
 
 func (a *App) ChangeDescriptionCustomPOI(name, newDescription string) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.ChangeDescription(name, newDescription)
 }
 
 func (a *App) ChangeCoordinatesCustomPOI(name string, newCoordinates [2]float64) {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.ChangeCoordinates(name, newCoordinates)
 }
 
 func (a *App) SaveCustomPOIs() {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
 	dynamicpois.SyncEmbedded()
 	dynamicpois.Save()
 

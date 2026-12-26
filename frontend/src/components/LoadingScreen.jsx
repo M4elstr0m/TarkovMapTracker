@@ -1,9 +1,11 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
+import BackgroundEffects from "@components/common/BackgroundEffects";
+import CornerAccents from "@components/common/CornerAccents";
 
 // Static variable to ensure the 5s timer doesn't reset if App re-renders during fetch
 let hasTimeoutFinished = false;
 
-const LoadingScreen = ({ onFinished }) => {
+function LoadingScreen({ onFinished }) {
   const [dots, setDots] = useState("\u00A0\u00A0\u00A0");
   const [isClosing, setIsClosing] = useState(false);
 
@@ -45,8 +47,7 @@ const LoadingScreen = ({ onFinished }) => {
       className={`${S.layout.wrapper} ${isClosing ? "opacity-0" : "opacity-100"}`}
     >
       {/* Background Visuals */}
-      <div className={S.effects.scanline} />
-      <div className={S.effects.grid} />
+      <BackgroundEffects />
 
       {/* Main Container */}
       <div
@@ -56,10 +57,7 @@ const LoadingScreen = ({ onFinished }) => {
             `}
       >
         {/* Corner Accents */}
-        <div className={S.decor.cornerTL} />
-        <div className={S.decor.cornerBR} />
-        <div className={S.decor.cornerTR} />
-        <div className={S.decor.cornerBL} />
+        <CornerAccents majorSize="w-12 h-12" minorSize="w-4 h-4" />
 
         {/* Header Info */}
         <div
@@ -139,11 +137,9 @@ const LoadingScreen = ({ onFinished }) => {
           </div>
         </div>
       </div>
-
-      <style jsx>{keyframes}</style>
     </div>
   );
-};
+}
 
 export default LoadingScreen;
 
@@ -160,20 +156,7 @@ const S = {
     footer:
       "grid grid-cols-3 text-[9px] uppercase tracking-tighter transition-opacity duration-300",
   },
-  effects: {
-    scanline:
-      "pointer-events-none absolute inset-0 z-50 bg-[linear-gradient(rgba(18,16,16,0)_50%,rgba(0,0,0,0.1)_50%),linear-gradient(90deg,rgba(255,0,0,0.03),rgba(0,255,0,0.01),rgba(0,0,255,0.03))] bg-size-[100%_3px,3px_100%]",
-    grid: "absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#064e3b_1px,transparent_1px),linear-gradient(to_bottom,#064e3b_1px,transparent_1px)] bg-size-[40px_40px]",
-  },
   decor: {
-    cornerTL:
-      "absolute -top-0.5 -left-0.5 w-12 h-12 border-t-2 border-l-2 border-emerald-500",
-    cornerBR:
-      "absolute -bottom-0.5 -right-0.5 w-12 h-12 border-b-2 border-r-2 border-emerald-500",
-    cornerTR:
-      "absolute -top-0.5 -right-0.5 w-4 h-4 border-t-2 border-r-2 border-emerald-900/50",
-    cornerBL:
-      "absolute -bottom-0.5 -left-0.5 w-4 h-4 border-b-2 border-l-2 border-emerald-900/50",
     barContainer:
       "w-full h-2 bg-emerald-900/20 border border-emerald-900/50 overflow-hidden relative",
     barFill: "h-full bg-emerald-500 shadow-[0_0_15px_#10b981]",
@@ -195,11 +178,3 @@ const S = {
     containerClosing: "scale-x-0 scale-y-[0.05] opacity-0 blur-sm",
   },
 };
-
-const keyframes = `
-    @keyframes loading {
-        0% { width: 0%; transform: translateX(-100%); }
-        50% { width: 70%; transform: translateX(20%); }
-        100% { width: 100%; transform: translateX(100%); }
-    }
-`;

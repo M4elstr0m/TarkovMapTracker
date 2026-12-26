@@ -16,3 +16,11 @@ testing
 bin/*.exe
 bin/TarkovMapTracker-*/
 bin/TarkovMapTracker-*.zip
+bin/TarkovMapTracker
+bin/linux/
+bin/macos/
+dist/
+build/linux/*.desktop
+.claude/
+*.syso
+.DS_Store

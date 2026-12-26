@@ -5,13 +5,13 @@ version: '3'
 
 # This information is used to generate the build assets.
 info:
-  companyName: "My Company" # The name of the company
-  productName: "My Product" # The name of the application
-  productIdentifier: "com.mycompany.myproduct" # The unique product identifier
-  description: "A program that does X" # The application description
-  copyright: "(c) 2025, My Company" # Copyright text
-  comments: "Some Product Comments" # Comments
-  version: "0.0.1" # The application version
+  companyName: "M4elstr0m" # The name of the company
+  productName: "Tarkov Map Tracker" # The name of the application
+  productIdentifier: "com.m4elstr0m.tarkovmaptracker" # The unique product identifier
+  description: "Watch your live in-game position in Tarkov" # The application description
+  copyright: "© 2026, M4elstr0m" # Copyright text
+  comments: "" # Comments
+  version: "3.1.0" # The application version
 
 # iOS build configuration (uncomment to customise iOS project generation)
 # Note: Keys under `ios` OVERRIDE values under `info` when set.

@@ -4,17 +4,17 @@
         <key>CFBundlePackageType</key>
             <string>APPL</string>
         <key>CFBundleName</key>
-            <string>My Product</string>
+            <string>Tarkov Map Tracker</string>
         <key>CFBundleExecutable</key>
-            <string>devtarkovmaptracker.exe</string>
+            <string>TarkovMapTracker</string>
         <key>CFBundleIdentifier</key>
-            <string>com.example.devtarkovmaptracker</string>
+            <string>com.m4elstr0m.tarkovmaptracker</string>
         <key>CFBundleVersion</key>
-            <string>0.1.0</string>
+            <string>3.1.0</string>
         <key>CFBundleGetInfoString</key>
-            <string>This is a comment</string>
+            <string>Watch your live in-game position in Tarkov</string>
         <key>CFBundleShortVersionString</key>
-            <string>0.1.0</string>
+            <string>3.1.0</string>
         <key>CFBundleIconFile</key>
             <string>icons</string>
         <key>LSMinimumSystemVersion</key>
@@ -22,6 +22,6 @@
         <key>NSHighResolutionCapable</key>
             <string>true</string>
         <key>NSHumanReadableCopyright</key>
-            <string>© 2025, My Company</string>
+            <string>© 2026, M4elstr0m</string>
     </dict>
 </plist>

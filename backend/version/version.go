@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
+	"time"
 )
 
 const CurrentTag string = "v3.0.3"
@@ -21,7 +22,9 @@ type githubRelease struct {
 func GetLatestRelease() (*githubRelease, error) {
 	url := fmt.Sprintf("https://api.github.com/repos/%s/%s/releases/latest", RepoOwner, RepoName)
 
-	resp, err := http.Get(url)
+	var client http.Client = http.Client{Timeout: 5 * time.Second}
+
+	resp, err := client.Get(url)
 	if err != nil {
 		return nil, err
 	}

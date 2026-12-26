@@ -44,7 +44,11 @@ func (a *App) OpenURL(url string) {
 }
 
 func (a *App) OpenScreenshotsFolder() {
-	utils.OpenExplorer(config.Current.ScreenshotsPath)
+	config.Mutex.Lock()
+	var path string = config.Current.ScreenshotsPath
+	config.Mutex.Unlock()
+
+	utils.OpenExplorer(path)
 }
 
 func (a *App) OpenLogsFolder() {

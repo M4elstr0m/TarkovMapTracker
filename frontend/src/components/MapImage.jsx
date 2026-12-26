@@ -1,3 +1,5 @@
+import { indexByFileName } from "@/utils/assets";
+
 // import Customs from '@assets/maps/customs.svg';
 // import Factory from '@assets/maps/factory.svg';
 // import GroundZero from '@assets/maps/groundzero.svg';
@@ -31,27 +33,22 @@ const mapModules = import.meta.glob("@assets/maps/*.svg", {
 });
 
 // 2. Format the object keys to be lowercase
-export const MAP_ASSETS = Object.entries(mapModules).reduce(
-  (acc, [path, url]) => {
-    const fileName = path.split("/").pop().replace(".svg", "").toLowerCase();
-    acc[fileName] = url;
-    return acc;
-  },
-  {},
+const MAP_ASSETS = Object.fromEntries(
+  Object.entries(indexByFileName(mapModules)).map(([name, url]) => [
+    name.toLowerCase(),
+    url,
+  ]),
 );
 
-function MapImage({ mapName }) {
-  const mapAsset = MAP_ASSETS[mapName] || MAP_ASSETS.customs;
+const DEFAULT_MAP = "customs";
 
-  if (!(mapName in MAP_ASSETS)) {
-    mapName = "customs";
-    console.log("Loaded default map: " + mapName);
-  }
+function MapImage({ mapName }) {
+  const resolvedMapName = mapName in MAP_ASSETS ? mapName : DEFAULT_MAP;
 
   return (
     <img
-      src={mapAsset}
-      alt={"Map of " + mapName}
+      src={MAP_ASSETS[resolvedMapName]}
+      alt={`Map of ${resolvedMapName}`}
       className="map-image w-full h-full object-contain"
     />
   );
