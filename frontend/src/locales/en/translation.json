@@ -29,6 +29,8 @@
     "autoFindPlayer": "AUTO FIND PLAYER ON SCREENSHOT",
     "logsFolder": "LOGS FOLDER",
     "screenshotsFolder": "SCREENSHOTS FOLDER",
+    "clearHistory": "CLEAR LOCATION HISTORY",
+    "historyCleared": "HISTORY CLEARED",
     "clearLogsArmed": "CLEAR LOGS (ARMED)",
     "clearLogsOnExit": "CLEAR LOGS ON EXIT",
     "clearAllArmed": "CLEAR ALL (ARMED)",

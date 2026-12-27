@@ -29,6 +29,8 @@
     "autoFindPlayer": "截图时自动定位玩家",
     "logsFolder": "日志文件夹",
     "screenshotsFolder": "截图文件夹",
+    "clearHistory": "清除位置历史",
+    "historyCleared": "历史已清除",
     "clearLogsArmed": "清除日志（已启用）",
     "clearLogsOnExit": "退出时清除日志",
     "clearAllArmed": "全部清除（已启用）",

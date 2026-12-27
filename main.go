@@ -35,7 +35,6 @@ var (
 // logs any error that might occur.
 func main() {
 	if runtime.GOOS == "linux" {
-		utils.RestoreGPUFrameSharing()
 		utils.DisableWebKitCompositing()
 	}
 

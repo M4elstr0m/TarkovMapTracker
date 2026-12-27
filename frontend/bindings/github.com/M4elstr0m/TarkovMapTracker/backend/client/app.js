@@ -67,6 +67,13 @@ export function ChangeNameCustomPOI(name, newName) {
 }
 
 /**
+ * @returns {$CancellablePromise<void>}
+ */
+export function ClearLocationHistory() {
+    return $Call.ByID(425479914);
+}
+
+/**
  * @returns {$CancellablePromise<config$0.Config | null>}
  */
 export function FetchConfig() {

@@ -42,6 +42,10 @@ func (p *Player) PlaceInHistory(coordinates coordinates.Coordinates) {
 	p.HistoryLocation[0] = coordinates // this completes it
 }
 
+func (p *Player) ClearHistory() {
+	p.HistoryLocation = [9]coordinates.Coordinates{}
+}
+
 func (p *Player) UseData(coordinates coordinates.Coordinates) {
 	if coordinates.Valid {
 		p.PlaceInHistory(p.CurrentLocation)
@@ -57,7 +61,7 @@ func ConvertAllPlayersLocations() (convertedLocations []ReactPlayer) {
 
 		log.Printf(glu.Info()+"converting coordinates of player '%v'", p.Username)
 
-		var history []embedded.TYPE_ReactPOI_Coordinates
+		var history []embedded.TYPE_ReactPOI_Coordinates = make([]embedded.TYPE_ReactPOI_Coordinates, 0, len(p.HistoryLocation))
 
 		var x, y, r float64 = p.CurrentLocation.Convert()
 		if isSelf { // send time to frontend

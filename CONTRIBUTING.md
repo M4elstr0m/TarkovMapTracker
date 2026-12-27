@@ -7,7 +7,7 @@
 
 - [Go](https://go.dev/), [Node.js](https://nodejs.org/) and the [Wails v3 CLI](https://v3.wails.io/) (`wails3`)
 - [just](https://github.com/casey/just) and `zip`
-- Linux: `gtk3` and `webkit2gtk-4.1`
+- Linux: `gtk4` and `webkitgtk-6.0`
 - Docker with the `wails-cross` image (`wails3 task setup:docker`), only to build for macOS from another OS
 
 ## Commands

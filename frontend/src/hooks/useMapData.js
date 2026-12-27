@@ -56,6 +56,7 @@ export function useMapData({ onPlayerChange, onMapChange }) {
   });
 
   useWailsEvent("tmt:map:fetch-pois", () => loadPOIs());
+  useWailsEvent("tmt:map:fetch-players", () => loadPlayers());
 
   return {
     mapData,

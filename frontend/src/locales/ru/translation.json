@@ -29,6 +29,8 @@
     "autoFindPlayer": "ЦЕНТРИРОВАТЬ НА ИГРОКЕ ПРИ СКРИНШОТЕ",
     "logsFolder": "ПАПКА ЖУРНАЛОВ",
     "screenshotsFolder": "ПАПКА СО СКРИНШОТАМИ",
+    "clearHistory": "ОЧИСТИТЬ ИСТОРИЮ",
+    "historyCleared": "ИСТОРИЯ ОЧИЩЕНА",
     "clearLogsArmed": "ОЧИСТКА ЖУРНАЛОВ (АКТИВНА)",
     "clearLogsOnExit": "ОЧИЩАТЬ ЖУРНАЛЫ ПРИ ВЫХОДЕ",
     "clearAllArmed": "ПОЛНАЯ ОЧИСТКА (АКТИВНА)",

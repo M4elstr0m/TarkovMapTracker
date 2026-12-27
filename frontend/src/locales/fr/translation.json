@@ -29,6 +29,8 @@
     "autoFindPlayer": "CENTRER SUR LE JOUEUR À CHAQUE CAPTURE",
     "logsFolder": "DOSSIER DES JOURNAUX",
     "screenshotsFolder": "DOSSIER DES CAPTURES",
+    "clearHistory": "EFFACER L'HISTORIQUE",
+    "historyCleared": "HISTORIQUE EFFACÉ",
     "clearLogsArmed": "EFFACEMENT DES JOURNAUX (ARMÉ)",
     "clearLogsOnExit": "EFFACER LES JOURNAUX EN QUITTANT",
     "clearAllArmed": "EFFACEMENT TOTAL (ARMÉ)",

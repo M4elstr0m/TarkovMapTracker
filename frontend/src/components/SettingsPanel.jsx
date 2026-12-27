@@ -12,6 +12,8 @@ import {
   ShieldCheck,
   TriangleAlert,
   Crosshair,
+  Check,
+  Eraser,
 } from "lucide-react";
 import {
   OpenScreenshotsFolder,
@@ -22,6 +24,7 @@ import {
   SaveConfig,
   SetClearLogsOnExit,
   SetClearAllDataOnExit,
+  ClearLocationHistory,
 } from "@bindings/client/app";
 import i18n, { SUPPORTED_LOCALES } from "../i18n";
 import { cn } from "@/utils/cn";
@@ -78,6 +81,8 @@ function SettingsPanel({ config, setConfig, onClose }) {
   const [clearLogs, setClearLogs] = useSessionState("clearLogs", false);
   const [clearAll, setClearAll] = useSessionState("clearAll", false);
 
+  const [isHistoryCleared, setIsHistoryCleared] = useState(false);
+
   const { isVisible, close } = useModalTransition(onClose);
 
   const editDraft = (key, value) => {
@@ -93,6 +98,11 @@ function SettingsPanel({ config, setConfig, onClose }) {
   const handleChangeUsername = (e) => {
     // const cleanedValue = rawValue.replace(/[\s\\]/g, "").slice(0, maxLength);
     editDraft("username", e.target.value.slice(0, USERNAME_MAX_LENGTH));
+  };
+
+  const handleClearHistory = async () => {
+    await ClearLocationHistory();
+    setIsHistoryCleared(true);
   };
 
   const handleSave = () => {
@@ -131,22 +141,44 @@ function SettingsPanel({ config, setConfig, onClose }) {
         title={t("settings.title")}
       />
 
-      <div className={modalStyles.contentBody}>
-        {/* Username Section */}
-        <FieldSection icon={User} label={t("settings.username")}>
-          <div className="flex gap-2">
-            <input
-              type="text"
-              value={draft.username}
-              onChange={handleChangeUsername}
-              className={modalStyles.input}
-            />
-            <UndoButton
-              onClick={() => revertDraft("username")}
-              disabled={isUnchanged("username")}
-            />
-          </div>
-        </FieldSection>
+      <div className={cn(modalStyles.contentBody, "gap-4")}>
+        {/* Username & Language Section */}
+        <div className="grid grid-cols-2 gap-3">
+          <FieldSection icon={User} label={t("settings.username")}>
+            <div className="flex gap-2">
+              <input
+                type="text"
+                value={draft.username}
+                onChange={handleChangeUsername}
+                className={cn(modalStyles.input, "min-w-0")}
+              />
+              <UndoButton
+                onClick={() => revertDraft("username")}
+                disabled={isUnchanged("username")}
+              />
+            </div>
+          </FieldSection>
+
+          <FieldSection icon={Globe} label={t("settings.language")}>
+            <div className="flex gap-2">
+              <select
+                value={draft.locale}
+                onChange={(e) => editDraft("locale", e.target.value)}
+                className={cn(modalStyles.input, "min-w-0")}
+              >
+                {SUPPORTED_LOCALES.map((locale) => (
+                  <option key={locale} value={locale}>
+                    {t(`languages.${locale}`)}
+                  </option>
+                ))}
+              </select>
+              <UndoButton
+                onClick={() => revertDraft("locale")}
+                disabled={isUnchanged("locale")}
+              />
+            </div>
+          </FieldSection>
+        </div>
 
         {/* Path Section */}
         <FieldSection icon={Folder} label={t("settings.screenshotsDirectory")}>
@@ -164,48 +196,43 @@ function SettingsPanel({ config, setConfig, onClose }) {
           </div>
         </FieldSection>
 
-        <FieldSection icon={Globe} label={t("settings.language")}>
-          <div className="flex gap-2">
-            <select
-              value={draft.locale}
-              onChange={(e) => editDraft("locale", e.target.value)}
-              className={modalStyles.input}
-            >
-              {SUPPORTED_LOCALES.map((locale) => (
-                <option key={locale} value={locale}>
-                  {t(`languages.${locale}`)}
-                </option>
-              ))}
-            </select>
-            <UndoButton
-              onClick={() => revertDraft("locale")}
-              disabled={isUnchanged("locale")}
-            />
-          </div>
-        </FieldSection>
-
         {/* Map Behavior Section */}
         <FieldSection icon={Crosshair} label={t("settings.mapBehavior")}>
-          <button
-            onClick={() =>
-              editDraft("auto_find_player", !draft.auto_find_player)
-            }
-            className={cn(
-              modalStyles.buttonSecondary,
-              "w-full",
-              draft.auto_find_player &&
-                "border-emerald-500/60 bg-emerald-900/30 text-emerald-400",
-            )}
-          >
-            <Crosshair
-              size={12}
+          <div className="grid grid-cols-2 gap-3">
+            <button
+              onClick={() =>
+                editDraft("auto_find_player", !draft.auto_find_player)
+              }
               className={cn(
-                "mr-2 transition-opacity",
-                draft.auto_find_player ? "opacity-100" : "opacity-50",
+                modalStyles.buttonSecondary,
+                draft.auto_find_player &&
+                  "border-emerald-500/60 bg-emerald-900/30 text-emerald-400",
               )}
-            />
-            {t("settings.autoFindPlayer")}
-          </button>
+            >
+              <Crosshair
+                size={12}
+                className={cn(
+                  "mr-2 shrink-0 transition-opacity",
+                  draft.auto_find_player ? "opacity-100" : "opacity-50",
+                )}
+              />
+              {t("settings.autoFindPlayer")}
+            </button>
+            <button
+              onClick={handleClearHistory}
+              className={modalStyles.buttonSecondary}
+              disabled={isHistoryCleared}
+            >
+              {isHistoryCleared ? (
+                <Check size={12} className="mr-2 shrink-0" />
+              ) : (
+                <Eraser size={12} className="mr-2 shrink-0 opacity-50" />
+              )}
+              {isHistoryCleared
+                ? t("settings.historyCleared")
+                : t("settings.clearHistory")}
+            </button>
+          </div>
         </FieldSection>
 
         {/* Quick Access Folders */}

@@ -15,12 +15,12 @@ export default defineConfig({
   ],
   resolve: {
     alias: {
-      "@": path.resolve(__dirname, "./src"),
-      "@bindings": path.resolve(__dirname, "./bindings/github.com/M4elstr0m/TarkovMapTracker/backend"),
-      "@assets": path.resolve(__dirname, "./assets"),
-      "@components": path.resolve(__dirname, "./src/components"),
-      "@pages": path.resolve(__dirname, "./src/pages"),
-      "@locales": path.resolve(__dirname, "./src/locales"),
+      "@": path.resolve(import.meta.dirname, "./src"),
+      "@bindings": path.resolve(import.meta.dirname, "./bindings/github.com/M4elstr0m/TarkovMapTracker/backend"),
+      "@assets": path.resolve(import.meta.dirname, "./assets"),
+      "@components": path.resolve(import.meta.dirname, "./src/components"),
+      "@pages": path.resolve(import.meta.dirname, "./src/pages"),
+      "@locales": path.resolve(import.meta.dirname, "./src/locales"),
     },
   },
 });

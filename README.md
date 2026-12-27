@@ -88,7 +88,7 @@ Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTra
 
 **Windows:** just extract the archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
 
-**Linux:** download the `linux-amd64` archive, extract it and launch ***TarkovMapTracker*** (`gtk3` and `webkit2gtk-4.1` have to be installed)
+**Linux:** download the `linux-amd64` archive, extract it and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
 
 <br>
 
@@ -127,6 +127,7 @@ _Entries marked by a "*", are brand-new features from v3.1.x_
 - _*_ Find the screenshots folder automatically under Proton and Wine
 - _*_ Smoother map and sharper icons when zoomed in
 - _*_ Keep a backup of unreadable settings and pings
+- _*_ Clear the location history
 
 ## 🛠️ Settings
 
@@ -214,6 +215,7 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.0.3 - Settings to find the player automatically on every new screenshot
 - [x] v3.0.3 - Map view rotation
 - [x] v3.1.0 - The open source update: Linux support, performance and stability fixes
+- [x] v3.1.1 - Clear the location history, GTK4 on Linux, fixes and security updates
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
 - [ ] More localization (Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38)) & localized README.md files
 - [ ] POI data update & additions: sniper spawns [#40](https://github.com/M4elstr0m/TarkovMapTracker/issues/40), loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32), location names [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
@@ -224,7 +226,6 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [ ] Coop Team feature (without servers)
 - [ ] Icon size setting, for readable icons on every map [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39)
 - [ ] Better position accuracy on some maps, such as Streets [#40](https://github.com/M4elstr0m/TarkovMapTracker/issues/40)
-- [ ] Button to clear the location history [#36](https://github.com/M4elstr0m/TarkovMapTracker/issues/36)
 - [ ] Option to auto delete screenshots [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37)
 - [ ] Zoom keyboard shortcuts, even when the app is not focused [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Persistent POI markers on the edges of the map [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)

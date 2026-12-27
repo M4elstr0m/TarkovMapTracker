@@ -8,7 +8,6 @@ import (
 	"os/user"
 	"path/filepath"
 	"runtime"
-	"strings"
 
 	glu "github.com/M4elstr0m/go-logging-utils"
 	"github.com/pkg/browser"
@@ -116,34 +115,6 @@ func GetDefaultScreenshotsPath(homeDir string) string {
 	}
 
 	return defaultPath
-}
-
-// wails disables DMA-BUF whenever the nvidia module is loaded, which makes hybrid laptops render very slowly
-func RestoreGPUFrameSharing() {
-	const variable string = "WEBKIT_DISABLE_DMABUF_RENDERER"
-
-	environ, err := os.ReadFile("/proc/self/environ")
-	if err != nil || strings.Contains("\x00"+string(environ), "\x00"+variable+"=") { // set by the user
-		return
-	}
-
-	bootFiles, err := filepath.Glob("/sys/class/drm/card*/device/boot_vga")
-	if err != nil {
-		return
-	}
-
-	for _, bootFile := range bootFiles {
-		isBoot, err := os.ReadFile(bootFile)
-		if err != nil || strings.TrimSpace(string(isBoot)) != "1" {
-			continue
-		}
-
-		vendor, err := os.ReadFile(filepath.Join(filepath.Dir(bootFile), "vendor"))
-		if err == nil && strings.TrimSpace(string(vendor)) != "0x10de" { // 0x10de is nvidia
-			log.Println(glu.Info() + "nvidia is not the display GPU, keeping DMA-BUF rendering")
-			os.Unsetenv(variable)
-		}
-	}
 }
 
 // WebKitGTK's accelerated compositing draws stale frames while the map is zoomed

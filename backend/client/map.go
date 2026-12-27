@@ -123,6 +123,20 @@ func (a *App) GetCustomPOIInformations(name string) embedded.TYPE_MapsData_POIs_
 	return *res
 }
 
+func (a *App) ClearLocationHistory() {
+	config.Mutex.Lock()
+	defer config.Mutex.Unlock()
+
+	for _, p := range player.List {
+		p.ClearHistory()
+	}
+
+	app := application.Get()
+	app.Event.EmitEvent(&application.CustomEvent{
+		Name: "tmt:map:fetch-players",
+	})
+}
+
 func (a *App) AddCustomPOI(name, description string, coordinates [2]float64) {
 	config.Mutex.Lock()
 	defer config.Mutex.Unlock()
