@@ -7,9 +7,9 @@ import (
 	"github.com/M4elstr0m/TarkovMapTracker/backend/coordinates"
 	dynamicpois "github.com/M4elstr0m/TarkovMapTracker/backend/dynamic-pois"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/embedded"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/eventbus"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
 	glu "github.com/M4elstr0m/go-logging-utils"
-	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
 func (a *App) GetMapsObjects() []embedded.TYPE_MapsData_Global {
@@ -103,11 +103,7 @@ func (a *App) ChangeMap(mapName string) {
 
 	config.Current.CurrentMap = mapName
 
-	app := application.Get()
-	app.Event.EmitEvent(&application.CustomEvent{
-		Name: "tmt:map:map-change",
-		Data: config.Current.CurrentMap,
-	})
+	eventbus.Emit("tmt:map:map-change", config.Current.CurrentMap)
 }
 
 func (a *App) GetCustomPOIInformations(name string) embedded.TYPE_MapsData_POIs_POI {
@@ -131,10 +127,7 @@ func (a *App) ClearLocationHistory() {
 		p.ClearHistory()
 	}
 
-	app := application.Get()
-	app.Event.EmitEvent(&application.CustomEvent{
-		Name: "tmt:map:fetch-players",
-	})
+	eventbus.Emit("tmt:map:fetch-players", nil)
 }
 
 func (a *App) AddCustomPOI(name, description string, coordinates [2]float64) {
@@ -151,10 +144,7 @@ func (a *App) RemoveCustomPOI(name string) {
 	dynamicpois.Remove(name)
 	dynamicpois.SyncEmbedded()
 
-	app := application.Get()
-	app.Event.EmitEvent(&application.CustomEvent{
-		Name: "tmt:map:fetch-pois",
-	})
+	eventbus.Emit("tmt:map:fetch-pois", nil)
 }
 
 // should always be called at last
@@ -186,8 +176,5 @@ func (a *App) SaveCustomPOIs() {
 	dynamicpois.SyncEmbedded()
 	dynamicpois.Save()
 
-	app := application.Get()
-	app.Event.EmitEvent(&application.CustomEvent{
-		Name: "tmt:map:fetch-pois",
-	})
+	eventbus.Emit("tmt:map:fetch-pois", nil)
 }

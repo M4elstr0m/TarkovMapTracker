@@ -122,9 +122,10 @@ _Entries marked by a "*", are brand-new features from v3.1.x_
 - Enable/disable POIs on the map using a Filters panel
 - Create custom POIs (ping system)
 - i18n Localization
-- _*_ **The open source update**: the source code is now public, this is the main feature of v3.1.0
-- _*_ Linux support
-- _*_ Find the screenshots folder automatically under Proton and Wine
+ - _*_ **The open source update**: the source code is now public, this is the main feature of v3.1.0
+ - _*_ Linux support
+ - _*_ Optional **Browser Access**: serve the live map to a browser on your private LAN from the same app
+ - _*_ Find the screenshots folder automatically under Proton and Wine
 - _*_ Smoother map and sharper icons when zoomed in
 - _*_ Keep a backup of unreadable settings and pings
 - _*_ Clear the location history
@@ -164,10 +165,20 @@ This settings allows you to change your current language.
 Opens the folder containing logs for this app
 </details>
 
-<details>
-<summary><h3>Screenshots Folder button</h3></summary>
+ <details>
+ <summary><h3>Screenshots Folder button</h3></summary>
 
 Opens the folder containing Tarkov's screenshots used by this app
+</details>
+
+<details>
+<summary><h3>Browser Access</h3></summary>
+
+Enable **Browser Access** in Settings so another computer on the same private network (for example a Linux Moonlight client) can display the live map in a browser. The desktop app remains active and serves the same embedded frontend from the main executable.
+
+Use the **Open in Browser** button on the host, or browse to `http://<host-ip>:17321/` from another device on the same LAN. While enabled, the app also detects the raid map from Tarkov's `application.log` and switches the active map automatically. Set `TMT_BROWSER_ADDR=127.0.0.1:17321` before launching to restrict the server to this computer only.
+
+The server only accepts loopback and private LAN clients (`127.0.0.1`, `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`, IPv6 ULA/link-local). It rejects public addresses, public `Host`/`Origin` headers, and does not use UPnP, NAT-PMP, or router port forwarding. Do not expose port 17321 to the public internet.
 </details>
 
 <details>

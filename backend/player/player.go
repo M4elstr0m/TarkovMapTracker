@@ -7,8 +7,8 @@ import (
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/coordinates"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/embedded"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/eventbus"
 	glu "github.com/M4elstr0m/go-logging-utils"
-	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
 var Self *Player = &Player{
@@ -76,11 +76,7 @@ func ConvertAllPlayersLocations() (convertedLocations []ReactPlayer) {
 				timeString = fmt.Sprintf("%02d:%02d", hours, minutes)
 			}
 
-			app := application.Get()
-			app.Event.EmitEvent(&application.CustomEvent{
-				Name: "tmt:map:time-change",
-				Data: timeString,
-			})
+			eventbus.Emit("tmt:map:time-change", timeString)
 		}
 
 		for _, location := range p.HistoryLocation {

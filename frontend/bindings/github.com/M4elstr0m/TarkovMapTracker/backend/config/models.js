@@ -68,6 +68,13 @@ export class Config {
              */
             this["auto_find_player"] = false;
         }
+        if (!("browser_enabled" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["browser_enabled"] = false;
+        }
         if (!("zoom_level_min" in $$source)) {
             /**
              * @member

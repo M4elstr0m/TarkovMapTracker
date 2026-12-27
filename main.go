@@ -13,6 +13,7 @@ import (
 	"github.com/M4elstr0m/TarkovMapTracker/backend/coordinates"
 	dynamicpois "github.com/M4elstr0m/TarkovMapTracker/backend/dynamic-pois"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/embedded"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/eventbus"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/screenshots"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
@@ -157,11 +158,12 @@ func main() {
 	// 'Assets' configures the asset server with the 'FS' variable pointing to the frontend files.
 	// 'Bind' is a list of Go struct instances. The frontend has access to the methods of these instances.
 	// 'Mac' options tailor the application when running an macOS.
+	clientApp := &client.App{}
 	app := application.New(application.Options{
 		Name:        appName,
 		Description: appDesc,
 		Services: []application.Service{
-			application.NewService(&client.App{}),
+			application.NewService(clientApp),
 			application.NewService(watcher.Service),
 		},
 		Assets: application.AssetOptions{
@@ -172,6 +174,16 @@ func main() {
 		},
 		LogLevel: slog.LevelError, // log level
 	})
+
+	eventbus.SetNativeEmitter(func(name string, data any) {
+		app.Event.EmitEvent(&application.CustomEvent{Name: name, Data: data})
+	})
+	if config.Current.BrowserEnabled {
+		if err := client.StartBrowserServer(clientApp); err != nil {
+			log.Println(glu.Warning()+"browser server:", err)
+		}
+	}
+	defer client.StopBrowserServer()
 
 	var backgroundType application.BackgroundType = application.BackgroundTypeSolid
 	if runtime.GOOS == "linux" { // wails only applies BackgroundColour on linux when the type is not solid

@@ -7,6 +7,7 @@ import (
 	"slices"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/eventbus"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/screenshots"
 
@@ -26,7 +27,6 @@ func (s *WatcherService) listen() {
 
 	var lastEventName string
 
-	app := application.Get()
 	for {
 		select {
 		case event, ok := <-s.watcher.Events:
@@ -52,10 +52,7 @@ func (s *WatcherService) listen() {
 
 				// playerCoordinates.Time.Hours() HEREEEEE send data with event to time display
 
-				app.Event.EmitEvent(&application.CustomEvent{
-					Name: "tmt:map:player-change",
-					Data: player.ConvertAllPlayersLocations(),
-				})
+				eventbus.Emit("tmt:map:player-change", player.ConvertAllPlayersLocations())
 
 				config.Mutex.Unlock()
 			}

@@ -140,6 +140,13 @@ export function GetVersionInfo() {
 /**
  * @returns {$CancellablePromise<void>}
  */
+export function OpenBrowserApp() {
+    return $Call.ByID(370937511);
+}
+
+/**
+ * @returns {$CancellablePromise<void>}
+ */
 export function OpenGitHubInBrowser() {
     return $Call.ByID(2213376408);
 }
@@ -194,6 +201,14 @@ export function SaveConfig() {
  */
 export function SaveCustomPOIs() {
     return $Call.ByID(1416563743);
+}
+
+/**
+ * @param {boolean} value
+ * @returns {$CancellablePromise<void>}
+ */
+export function SaveOptBrowserEnabled(value) {
+    return $Call.ByID(2104206983, value);
 }
 
 /**

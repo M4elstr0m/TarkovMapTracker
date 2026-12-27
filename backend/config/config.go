@@ -44,6 +44,7 @@ var (
 	DefaultOptLocale string = "en"
 
 	DefaultOptAutoFindPlayer bool = false
+	DefaultOptBrowserEnabled bool = false
 
 	DefaultOptZoomLevelMin uint = 1
 	DefaultOptZoomLevelMax uint = 10
@@ -66,6 +67,7 @@ const (
 	OptLocale ConfigOpt = "Locale"
 
 	OptAutoFindPlayer ConfigOpt = "AutoFindPlayer"
+	OptBrowserEnabled ConfigOpt = "BrowserEnabled"
 
 	OptZoomLevelMin ConfigOpt = "ZoomLevelMin"
 	OptZoomLevelMax ConfigOpt = "ZoomLevelMax"
@@ -120,6 +122,7 @@ type Config struct {
 	Locale string `json:"locale"`
 
 	AutoFindPlayer bool `json:"auto_find_player"`
+	BrowserEnabled bool `json:"browser_enabled"`
 
 	ZoomLevelMin uint `json:"zoom_level_min"`
 	ZoomLevelMax uint `json:"zoom_level_max"`
@@ -261,6 +264,10 @@ func Default(only ...ConfigOpt) Config {
 
 	if doAll || slices.Contains(only, OptAutoFindPlayer) {
 		cfg.AutoFindPlayer = DefaultOptAutoFindPlayer
+	}
+
+	if doAll || slices.Contains(only, OptBrowserEnabled) {
+		cfg.BrowserEnabled = DefaultOptBrowserEnabled
 	}
 
 	if doAll || slices.Contains(only, OptZoomLevelMin) || slices.Contains(only, OptZoomLevelMax) {

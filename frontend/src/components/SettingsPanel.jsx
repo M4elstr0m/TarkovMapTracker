@@ -14,6 +14,7 @@ import {
   Crosshair,
   Check,
   Eraser,
+  ExternalLink,
 } from "lucide-react";
 import {
   OpenScreenshotsFolder,
@@ -25,6 +26,8 @@ import {
   SetClearLogsOnExit,
   SetClearAllDataOnExit,
   ClearLocationHistory,
+  OpenBrowserApp,
+  SaveOptBrowserEnabled,
 } from "@bindings/client/app";
 import i18n, { SUPPORTED_LOCALES } from "../i18n";
 import { cn } from "@/utils/cn";
@@ -43,6 +46,7 @@ const EDITABLE_KEYS = [
   "screenshots_path",
   "locale",
   "auto_find_player",
+  "browser_enabled",
 ];
 
 const pickEditable = (config) =>
@@ -82,6 +86,7 @@ function SettingsPanel({ config, setConfig, onClose }) {
   const [clearAll, setClearAll] = useSessionState("clearAll", false);
 
   const [isHistoryCleared, setIsHistoryCleared] = useState(false);
+  const [browserError, setBrowserError] = useState(false);
 
   const { isVisible, close } = useModalTransition(onClose);
 
@@ -105,11 +110,22 @@ function SettingsPanel({ config, setConfig, onClose }) {
     setIsHistoryCleared(true);
   };
 
-  const handleSave = () => {
-    setIsSaved(true);
-
+  const handleSave = async () => {
     const changedKeys = EDITABLE_KEYS.filter((key) => !isUnchanged(key));
     const hasChanged = (key) => changedKeys.includes(key);
+
+    if (hasChanged("browser_enabled")) {
+      try {
+        await SaveOptBrowserEnabled(draft.browser_enabled);
+        setBrowserError(false);
+      } catch (err) {
+        console.error("Failed to update browser access:", err);
+        setBrowserError(true);
+        return;
+      }
+    }
+
+    setIsSaved(true);
 
     if (hasChanged("locale") || hasChanged("auto_find_player")) {
       PushConfig({ ...config, ...draft });
@@ -134,14 +150,14 @@ function SettingsPanel({ config, setConfig, onClose }) {
   };
 
   return (
-    <ModalFrame isVisible={isVisible}>
+    <ModalFrame isVisible={isVisible} className="p-6 gap-4">
       <ModalHeader
         icon={Settings2}
         stamp={t("settings.statusStamp")}
         title={t("settings.title")}
       />
 
-      <div className={cn(modalStyles.contentBody, "gap-4")}>
+      <div className={cn(modalStyles.contentBody, "gap-3")}>
         {/* Username & Language Section */}
         <div className="grid grid-cols-2 gap-3">
           <FieldSection icon={User} label={t("settings.username")}>
@@ -235,8 +251,54 @@ function SettingsPanel({ config, setConfig, onClose }) {
           </div>
         </FieldSection>
 
+        {/* Browser Access Section */}
+        <FieldSection icon={Globe} label={t("settings.browserAccess")}>
+          <div className="grid grid-cols-2 gap-3">
+            <button
+              onClick={() =>
+                editDraft("browser_enabled", !draft.browser_enabled)
+              }
+              className={cn(
+                modalStyles.buttonSecondary,
+                draft.browser_enabled &&
+                  "border-emerald-500/60 bg-emerald-900/30 text-emerald-400",
+              )}
+              title={t("settings.browserHint")}
+            >
+              <Globe
+                size={12}
+                className={cn(
+                  "mr-2 shrink-0 transition-opacity",
+                  draft.browser_enabled ? "opacity-100" : "opacity-50",
+                )}
+              />
+              {draft.browser_enabled
+                ? t("settings.browserEnabled")
+                : t("settings.browserDisabled")}
+            </button>
+            <button
+              onClick={() =>
+                OpenBrowserApp().catch((err) =>
+                  console.error("Failed to open browser:", err),
+                )
+              }
+              className={modalStyles.buttonSecondary}
+              disabled={!config.browser_enabled}
+              title={t("settings.browserHint")}
+            >
+              <ExternalLink size={12} className="mr-2 shrink-0 opacity-50" />
+              {t("settings.openInBrowser")}
+            </button>
+          </div>
+          {browserError && (
+            <p className="mt-1.5 text-[10px] leading-relaxed text-red-400">
+              {t("settings.browserError")}
+            </p>
+          )}
+        </FieldSection>
+
         {/* Quick Access Folders */}
-        <div className="grid grid-cols-2 gap-3 mt-2">
+        <div className="grid grid-cols-2 gap-3 border-t border-emerald-900/20 pt-3">
           <button
             onClick={() => OpenLogsFolder()}
             className={modalStyles.buttonSecondary}
@@ -276,7 +338,7 @@ function SettingsPanel({ config, setConfig, onClose }) {
         </div>
       </div>
 
-      <div className={cn(modalStyles.controlsGroup, "pt-4")}>
+      <div className={cn(modalStyles.controlsGroup, "pt-2")}>
         <button
           onClick={handleSave}
           className={modalStyles.buttonPrimary}

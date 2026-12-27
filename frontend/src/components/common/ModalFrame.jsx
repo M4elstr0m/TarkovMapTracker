@@ -2,7 +2,7 @@ import { cn } from "@/utils/cn";
 import BackgroundEffects from "@components/common/BackgroundEffects";
 import CornerAccents from "@components/common/CornerAccents";
 
-function ModalFrame({ isVisible, widthClass = "max-w-md", children }) {
+function ModalFrame({ isVisible, widthClass = "max-w-md", className = "", children }) {
   return (
     <div className={cn(S.wrapper, isVisible ? "opacity-100" : "opacity-0")}>
       {/* Background Visuals - Exact Base Copy */}
@@ -12,6 +12,7 @@ function ModalFrame({ isVisible, widthClass = "max-w-md", children }) {
         className={cn(
           S.container,
           widthClass,
+          className,
           isVisible ? S.containerOpen : S.containerHidden,
         )}
       >
