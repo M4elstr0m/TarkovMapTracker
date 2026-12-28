@@ -44,7 +44,20 @@ function FilterRow({ label, labelClass, checked, onChange, className }) {
   );
 }
 
-function FilterPanel({ mapPOIs, config, setConfig }) {
+const floorLabel = (t, level) => {
+  if (level === null) return t("map.floorGround");
+  if (level === "-1") return t("map.floorUnderground");
+  return t("map.floorLevel", { number: level });
+};
+
+function FilterPanel({
+  mapPOIs,
+  config,
+  setConfig,
+  floors,
+  floor,
+  onFloorChange,
+}) {
   const { t } = useTranslation();
   // the trigger moves down with the widgets above it, the list must still fit
   const [spaceBelow, setSpaceBelow] = useState();
@@ -99,6 +112,26 @@ function FilterPanel({ mapPOIs, config, setConfig }) {
           </div>
 
           <p className={S.hint}>{t("map.trackHint")}</p>
+
+          {/* FLOORS, one at a time */}
+          {floors.length > 0 && (
+            <>
+              <span className={cn(S.masterLabel, "uppercase")}>
+                {t("map.floors")}
+              </span>
+              {floors.map((level) => (
+                <div key={level ?? "ground"} className="pl-3">
+                  <FilterRow
+                    label={floorLabel(t, level).toUpperCase()}
+                    labelClass={S.filterLabel}
+                    checked={floor === level}
+                    onChange={() => onFloorChange(level)}
+                  />
+                </div>
+              ))}
+              <div className={S.divider} />
+            </>
+          )}
 
           {/* PLAYER TRACKING */}
           {PLAYER_FILTERS.map(({ id, key }) => (

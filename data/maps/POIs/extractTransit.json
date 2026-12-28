@@ -5,14 +5,16 @@
             "coordinates": [
                 652,
                 125
-            ]
+            ],
+            "height": 1.59
         },
         {
             "name": "Transit to Factory",
             "coordinates": [
                 354,
                 -190
-            ]
+            ],
+            "height": 2.31
         },
         {
             "name": "Transit to Interchange",
@@ -26,7 +28,8 @@
             "coordinates": [
                 24,
                 140
-            ]
+            ],
+            "height": -0.33
         }
     ],
     "factory": [
@@ -35,21 +38,24 @@
             "coordinates": [
                 24,
                 62
-            ]
+            ],
+            "height": 2.24
         },
         {
             "name": "Transit to Customs",
             "coordinates": [
                 19,
                 -48
-            ]
+            ],
+            "height": 0.58
         },
         {
             "name": "Transit to The Lab",
             "coordinates": [
                 -27,
                 -42
-            ]
+            ],
+            "height": -3.09
         }
     ],
     "groundzero": [
@@ -58,7 +64,8 @@
             "coordinates": [
                 223,
                 66
-            ]
+            ],
+            "height": 15.99
         }
     ],
     "interchange": [
@@ -83,7 +90,8 @@
             "coordinates": [
                 -169,
                 -421
-            ]
+            ],
+            "height": 1.18
         }
     ],
     "lighthouse": [
@@ -92,28 +100,32 @@
             "coordinates": [
                 -339,
                 -169
-            ]
+            ],
+            "height": 17.54
         },
         {
             "name": "Transit to Reserve",
             "coordinates": [
                 -295,
                 -780
-            ]
+            ],
+            "height": 15.3
         },
         {
             "name": "Transit to Woods",
             "coordinates": [
                 106,
                 -958
-            ]
+            ],
+            "height": 4.64
         },
         {
             "name": "Transit to Icebreaker",
             "coordinates": [
                 147,
                 -183
-            ]
+            ],
+            "height": 0.3
         }
     ],
     "reserve": [
@@ -122,21 +134,24 @@
             "coordinates": [
                 -197,
                 -118
-            ]
+            ],
+            "height": -4.54
         },
         {
             "name": "Transit to Woods",
             "coordinates": [
                 217,
                 -201
-            ]
+            ],
+            "height": -6.34
         },
         {
             "name": "Transit to Lighthouse",
             "coordinates": [
                 239,
                 -128
-            ]
+            ],
+            "height": -6.25
         }
     ],
     "shoreline": [
@@ -145,21 +160,24 @@
             "coordinates": [
                 417,
                 -218
-            ]
+            ],
+            "height": -56.06
         },
         {
             "name": "Transit to Terminal",
             "coordinates": [
                 -966,
                 364
-            ]
+            ],
+            "height": -56.47
         },
         {
             "name": "Transit to Icebreaker",
             "coordinates": [
                 -316,
                 526
-            ]
+            ],
+            "height": -63.66
         }
     ],
     "streets": [
@@ -168,21 +186,24 @@
             "coordinates": [
                 -260,
                 104
-            ]
+            ],
+            "height": 3.19
         },
         {
             "name": "Transit to Interchange",
             "coordinates": [
                 287,
                 506
-            ]
+            ],
+            "height": 4.39
         },
         {
             "name": "Transit to The Lab",
             "coordinates": [
                 207,
                 82
-            ]
+            ],
+            "height": -7.38
         }
     ],
     "terminal": [],
@@ -192,7 +213,8 @@
             "coordinates": [
                 -362,
                 361
-            ]
+            ],
+            "height": 1.28
         },
         {
             "name": "Transit to Reserve",
@@ -206,14 +228,16 @@
             "coordinates": [
                 494,
                 345
-            ]
+            ],
+            "height": -16.73
         },
         {
             "name": "Transit to Customs",
             "coordinates": [
                 -153,
                 402
-            ]
+            ],
+            "height": 1.11
         }
     ]
 }

@@ -53,7 +53,9 @@
     "markerNames": "Noms des marqueurs",
     "edgeNames": "Noms des marqueurs hors écran",
     "allNames": "Nommer tous les marqueurs",
-    "distances": "Distances aux marqueurs"
+    "distances": "Distances aux marqueurs",
+    "autoFloor": "Changer d'étage selon votre hauteur",
+    "autoRotate": "Orienter la carte selon votre regard"
   },
   "pingPanel": {
     "statusStamp": "PANNEAU DE POINTS PERSONNALISÉS",
@@ -86,7 +88,11 @@
     "routePath": "Tracé du trajet",
     "nextStopPath": "Chemin vers l'étape",
     "placeHint": "Cliquez la carte, Échap pour annuler",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Étages",
+    "floorGround": "Rez-de-chaussée",
+    "floorUnderground": "Sous-sol",
+    "floorLevel": "Étage {{number}}"
   },
   "mapNames": {
     "customs": "Douanes",
@@ -411,7 +417,11 @@
     "statusStamp": "MISE À JOUR DISPONIBLE",
     "description": "Une nouvelle version de l'application est disponible.",
     "update": "METTRE À JOUR",
-    "maybeLater": "PLUS TARD"
+    "maybeLater": "PLUS TARD",
+    "visit": "VISITER",
+    "updating": "MISE À JOUR…",
+    "close": "FERMER",
+    "updateFailed": "La mise à jour a échoué. Vous pouvez télécharger la nouvelle version sur la page du projet."
   },
   "route": {
     "create": "Créer un trajet",

@@ -25,6 +25,8 @@ type (
 		Name        string     `json:"name"`
 		Description string     `json:"description"`
 		Coordinates [2]float64 `json:"coordinates"`
+		Height      *float64   `json:"height,omitempty"` // unknown for custom pins
+		Floor       string     `json:"floor,omitempty"`  // set where the height points at the wrong floor
 	}
 
 	TYPE_MapsData_Global struct {
@@ -55,6 +57,8 @@ type (
 		Name        string                    `json:"name"`
 		Description string                    `json:"description"`
 		Coordinates TYPE_ReactPOI_Coordinates `json:"coordinates"`
+		Height      *float64                  `json:"height"`
+		Floor       string                    `json:"floor"`
 	}
 )
 

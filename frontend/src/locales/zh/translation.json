@@ -53,7 +53,9 @@
     "markerNames": "标记名称",
     "edgeNames": "屏幕外标记显示名称",
     "allNames": "显示所有标记名称",
-    "distances": "显示标记距离"
+    "distances": "显示标记距离",
+    "autoFloor": "根据所在高度切换楼层",
+    "autoRotate": "地图随视角旋转"
   },
   "pingPanel": {
     "statusStamp": "自定义标记面板",
@@ -86,7 +88,11 @@
     "routePath": "路线轨迹",
     "nextStopPath": "到下一目标的路径",
     "placeHint": "点击地图，按 Esc 取消",
-    "distance": "{{meters}} 米"
+    "distance": "{{meters}} 米",
+    "floors": "楼层",
+    "floorGround": "地面",
+    "floorUnderground": "地下",
+    "floorLevel": "{{number}} 层"
   },
   "mapNames": {
     "customs": "海关",
@@ -411,7 +417,11 @@
     "statusStamp": "检测到系统更新",
     "description": "有可用的应用程序新版本。",
     "update": "更新",
-    "maybeLater": "稍后再说"
+    "maybeLater": "稍后再说",
+    "visit": "访问",
+    "updating": "正在更新…",
+    "close": "关闭",
+    "updateFailed": "更新失败。您可以从项目页面下载新版本。"
   },
   "route": {
     "create": "创建路线",

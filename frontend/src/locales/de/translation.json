@@ -53,7 +53,9 @@
     "markerNames": "Markierungsnamen",
     "edgeNames": "Namen am Bildschirmrand",
     "allNames": "Alle Markierungen benennen",
-    "distances": "Entfernungen zu Markierungen"
+    "distances": "Entfernungen zu Markierungen",
+    "autoFloor": "Stockwerk nach Ihrer Höhe wechseln",
+    "autoRotate": "Karte mit der Blickrichtung drehen"
   },
   "pingPanel": {
     "statusStamp": "EIGENE MARKIERUNGEN",
@@ -86,7 +88,11 @@
     "routePath": "Routenverlauf",
     "nextStopPath": "Weg zum nächsten Stopp",
     "placeHint": "Auf die Karte klicken, Esc bricht ab",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Stockwerke",
+    "floorGround": "Erdgeschoss",
+    "floorUnderground": "Untergeschoss",
+    "floorLevel": "Stockwerk {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "SYSTEMAKTUALISIERUNG GEFUNDEN",
     "description": "Eine neuere Version der Anwendung ist verfügbar.",
     "update": "AKTUALISIEREN",
-    "maybeLater": "VIELLEICHT SPÄTER"
+    "maybeLater": "VIELLEICHT SPÄTER",
+    "visit": "BESUCHEN",
+    "updating": "AKTUALISIERE…",
+    "close": "SCHLIESSEN",
+    "updateFailed": "Die Aktualisierung ist fehlgeschlagen. Die neue Version kann auf der Projektseite heruntergeladen werden."
   },
   "route": {
     "create": "Route erstellen",

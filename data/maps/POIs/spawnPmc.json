@@ -5,210 +5,240 @@
             "coordinates": [
                 34.179,
                 -49.518
-            ]
+            ],
+            "height": 1.11
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 574,
                 -114.85
-            ]
+            ],
+            "height": 1.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -132.9,
                 39.9
-            ]
+            ],
+            "height": -1.67
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 525.62,
                 199
-            ]
+            ],
+            "height": 8.88
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -147.872,
                 -135.636
-            ]
+            ],
+            "height": 1.68
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 569.75,
                 -52.54
-            ]
+            ],
+            "height": 1.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 385.71,
                 -116.17
-            ]
+            ],
+            "height": 1.12
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -286.34198,
                 -101.056
-            ]
+            ],
+            "height": 0.94
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 503.2,
                 -59.83
-            ]
+            ],
+            "height": 1.18
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 585.74,
                 145.81
-            ]
+            ],
+            "height": 9.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 315.797,
                 -82.132
-            ]
+            ],
+            "height": 1.13
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 645.31,
                 46.22
-            ]
+            ],
+            "height": 1.5
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 291.658,
                 -197.106
-            ]
+            ],
+            "height": 1.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -217.642,
                 -144.936
-            ]
+            ],
+            "height": 1.07
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -1.932,
                 126.954
-            ]
+            ],
+            "height": -5.04
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 480.55,
                 -81.46
-            ]
+            ],
+            "height": 2.7
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 15.958,
                 -126.866
-            ]
+            ],
+            "height": 1.31
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 375.088,
                 -88.796
-            ]
+            ],
+            "height": 1.42
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 544.698,
                 48.064
-            ]
+            ],
+            "height": 2.9
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 394.928,
                 -84.026
-            ]
+            ],
+            "height": 1.42
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -14.702,
                 121.604
-            ]
+            ],
+            "height": -7.74
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 388.888,
                 -97.196
-            ]
+            ],
+            "height": 1.42
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -194.302,
                 -232.946
-            ]
+            ],
+            "height": 1.56
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 96.618,
                 -106.206
-            ]
+            ],
+            "height": 1.27
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 571.59,
                 145.27
-            ]
+            ],
+            "height": 11.37
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 617.72,
                 -96.86
-            ]
+            ],
+            "height": -0.35
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 522.43,
                 179.68
-            ]
+            ],
+            "height": 10.14
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -297.333984,
                 -210.567
-            ]
+            ],
+            "height": 0.7
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -214.582,
                 -0.396
-            ]
+            ],
+            "height": -1.23
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 359.958,
                 154.314
-            ]
+            ],
+            "height": 11.48
         }
     ],
     "factory": [
@@ -217,112 +247,128 @@
             "coordinates": [
                 -43.813,
                 6.74
-            ]
+            ],
+            "height": 0.29
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 58.178,
                 51.283
-            ]
+            ],
+            "height": 0.26
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 70.758,
                 -72.802
-            ]
+            ],
+            "height": 0.31
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -16.984,
                 -41.325
-            ]
+            ],
+            "height": 0.27
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -0.093,
                 -12.227
-            ]
+            ],
+            "height": -3.86
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 9.994,
                 -42.204
-            ]
+            ],
+            "height": 0.04
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 3.991,
                 50.653
-            ]
+            ],
+            "height": -2.64
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 14.856,
                 37.77
-            ]
+            ],
+            "height": 4.57
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -44.282,
                 46.326
-            ]
+            ],
+            "height": 1.34
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 34.375,
                 -33.252
-            ]
+            ],
+            "height": 0.06
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 41.166,
                 -7.624
-            ]
+            ],
+            "height": -2.64
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -6.471,
                 15.79
-            ]
+            ],
+            "height": -2.6
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 58.204,
                 6.159
-            ]
+            ],
+            "height": -2.64
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 18.631,
                 -14
-            ]
+            ],
+            "height": -2.67
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -22.174,
                 29.192
-            ]
+            ],
+            "height": 2.73
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 31.781,
                 19.447
-            ]
+            ],
+            "height": 0.12
         }
     ],
     "groundzero": [
@@ -331,140 +377,160 @@
             "coordinates": [
                 111.243,
                 174.479
-            ]
+            ],
+            "height": 23.19
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 117.106,
                 150.689
-            ]
+            ],
+            "height": 28.96
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 38.43,
                 149.07
-            ]
+            ],
+            "height": 23.44
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -8.02,
                 -4.96
-            ]
+            ],
+            "height": 23.86
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -0.66,
                 -60.43
-            ]
+            ],
+            "height": 23.89
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 44.67,
                 -102.55
-            ]
+            ],
+            "height": 23.28
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 75.12,
                 6.036
-            ]
+            ],
+            "height": 14.18
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 137.174,
                 67.36
-            ]
+            ],
+            "height": 14.09
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 113.346,
                 273.162
-            ]
+            ],
+            "height": 23.45
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 74.271,
                 -51.551
-            ]
+            ],
+            "height": 14.15
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 121.494,
                 -2.778
-            ]
+            ],
+            "height": 22.83
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 132.107,
                 270.349
-            ]
+            ],
+            "height": 23.45
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 179.893,
                 -6.997
-            ]
+            ],
+            "height": 17.01
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 142.85,
                 -67.64
-            ]
+            ],
+            "height": 22.74
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 67.72,
                 164.591
-            ]
+            ],
+            "height": 13.98
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 127.225,
                 192.607
-            ]
+            ],
+            "height": 23.23
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 101.579,
                 314.783
-            ]
+            ],
+            "height": 28.14
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 147.55,
                 250.06
-            ]
+            ],
+            "height": 23.3
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 180.81,
                 119.29
-            ]
+            ],
+            "height": 16.24
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 64.88,
                 105.85
-            ]
+            ],
+            "height": 14.22
         }
     ],
     "interchange": [
@@ -473,189 +539,216 @@
             "coordinates": [
                 -318.529,
                 -107.361
-            ]
+            ],
+            "height": 23.32
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 150.321,
                 -412.472
-            ]
+            ],
+            "height": 19.98
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -199.005,
                 272.274
-            ]
+            ],
+            "height": 24.82
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 25.403,
                 -385.134
-            ]
+            ],
+            "height": 24.94
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -90.913,
                 282.09
-            ]
+            ],
+            "height": 22.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 280.583374,
                 -80.49243
-            ]
+            ],
+            "height": 21.41
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 154.037,
                 277.461
-            ]
+            ],
+            "height": 21.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 414.781,
                 -286.657
-            ]
+            ],
+            "height": 18.17
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 253.291,
                 -436.212
-            ]
+            ],
+            "height": 21.43
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 215.549,
                 -329.781
-            ]
+            ],
+            "height": 18.71
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -290.098,
                 -191.476
-            ]
+            ],
+            "height": 23.55
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -331.74,
                 -7.203
-            ]
+            ],
+            "height": 20.59
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 339.391,
                 -108.56
-            ]
+            ],
+            "height": 19.15
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -317.235,
                 107.309
-            ]
+            ],
+            "height": 22.61
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 315.687,
                 333.179
-            ]
+            ],
+            "height": 23.2
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 374.295,
                 -394.975
-            ]
+            ],
+            "height": 19.24
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -57.531,
                 -391.958
-            ]
+            ],
+            "height": 22.09
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 157.348,
                 376.554
-            ]
+            ],
+            "height": 21.95
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 26.222,
                 317.787
-            ]
+            ],
+            "height": 21.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -182.012,
                 -411.009
-            ]
+            ],
+            "height": 21.7
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 360.229,
                 -192.536
-            ]
+            ],
+            "height": 17.96
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -351.998474,
                 181.963989
-            ]
+            ],
+            "height": 24.39
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 290.997,
                 111.12
-            ]
+            ],
+            "height": 21.77
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -276.179,
                 -308.607
-            ]
+            ],
+            "height": 19.93
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 281.2943,
                 -99.47424
-            ]
+            ],
+            "height": 21.73
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -239.73,
                 16.615
-            ]
+            ],
+            "height": 19.96
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 95.89,
                 -414.84
-            ]
+            ],
+            "height": 21.67
         }
     ],
     "labs": [
@@ -664,91 +757,104 @@
             "coordinates": [
                 -120.64,
                 -256.73
-            ]
+            ],
+            "height": 0.01
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -275.92,
                 -355.32
-            ]
+            ],
+            "height": -4
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -118.109,
                 -401.386
-            ]
+            ],
+            "height": -4.03
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -206.699,
                 -291.862
-            ]
+            ],
+            "height": 4.16
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -170.86,
                 -340.1
-            ]
+            ],
+            "height": -3.99
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -168.21,
                 -417.04
-            ]
+            ],
+            "height": 0.06
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -264.74,
                 -390.32
-            ]
+            ],
+            "height": -3.99
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -122.74,
                 -333.35
-            ]
+            ],
+            "height": 8.16
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -253.22,
                 -282.73
-            ]
+            ],
+            "height": 4.14
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -260.981,
                 -321.761
-            ]
+            ],
+            "height": 4.77
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -216.98,
                 -385.218
-            ]
+            ],
+            "height": -4.0
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -112.04,
                 -413.63
-            ]
+            ],
+            "height": 4.2
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -252.58,
                 -293.91
-            ]
+            ],
+            "height": -4.02
         }
     ],
     "labyrinth": [
@@ -757,35 +863,40 @@
             "coordinates": [
                 23.366,
                 51.883
-            ]
+            ],
+            "height": 0.07
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 5.975,
                 -33.471
-            ]
+            ],
+            "height": 0.57
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -50.276,
                 -15.899
-            ]
+            ],
+            "height": 0.59
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 42.853,
                 31.458
-            ]
+            ],
+            "height": -0.13
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -37.443,
                 73.795
-            ]
+            ],
+            "height": 0.54
         }
     ],
     "lighthouse": [
@@ -794,91 +905,104 @@
             "coordinates": [
                 -312.3974,
                 -652.7523
-            ]
+            ],
+            "height": 27.65
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -126.857407,
                 -807.589355
-            ]
+            ],
+            "height": 10.64
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 50.3605957,
                 -236.004333
-            ]
+            ],
+            "height": 1.04
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -194.259186,
                 -452.665253
-            ]
+            ],
+            "height": 4.83
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -134.2709,
                 467.9895
-            ]
+            ],
+            "height": 6.1
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -229.0644,
                 -182.89032
-            ]
+            ],
+            "height": 12.24
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 171.9126,
                 -726.6793
-            ]
+            ],
+            "height": 1.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -446.6874,
                 -340.22934
-            ]
+            ],
+            "height": 28.28
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 54.9405823,
                 -896.9584
-            ]
+            ],
+            "height": 10.75
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 82.95259,
                 257.410645
-            ]
+            ],
+            "height": 4.93
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -145.581375,
                 311.339
-            ]
+            ],
+            "height": 22.8
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 113.595581,
                 6.183655
-            ]
+            ],
+            "height": 2.05
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 132.789581,
                 -513.7213
-            ]
+            ],
+            "height": 0.21
         }
     ],
     "reserve": [
@@ -887,119 +1011,136 @@
             "coordinates": [
                 148.69,
                 38.07
-            ]
+            ],
+            "height": -10.82
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -115.93,
                 -22.954
-            ]
+            ],
+            "height": -5.47
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 86.823,
                 -33.847
-            ]
+            ],
+            "height": -6.77
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 164.5,
                 -234.906
-            ]
+            ],
+            "height": -6.82
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 189.64,
                 -101.46
-            ]
+            ],
+            "height": -6.78
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 63.07,
                 -171.97
-            ]
+            ],
+            "height": -6.88
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 171.62,
                 -167.66
-            ]
+            ],
+            "height": -5.17
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 57.9,
                 64.82
-            ]
+            ],
+            "height": -6.71
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 23.23,
                 6.62
-            ]
+            ],
+            "height": -6.9
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -163.706,
                 61.126
-            ]
+            ],
+            "height": -6.31
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -33.72,
                 -156.91
-            ]
+            ],
+            "height": -6.98
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -34.87,
                 -169.22
-            ]
+            ],
+            "height": -6.98
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -75.97,
                 194.04
-            ]
+            ],
+            "height": 21.36
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -114.938,
                 76.399
-            ]
+            ],
+            "height": -10.44
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -48.32,
                 15.06
-            ]
+            ],
+            "height": -6.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -28.26,
                 182.93
-            ]
+            ],
+            "height": 12.61
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -136.01,
                 -129.99
-            ]
+            ],
+            "height": -6.67
         }
     ],
     "shoreline": [
@@ -1008,189 +1149,216 @@
             "coordinates": [
                 -898.135,
                 200.56
-            ]
+            ],
+            "height": -54.81
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 452.73,
                 190.86
-            ]
+            ],
+            "height": -54.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 334.528,
                 -269.235
-            ]
+            ],
+            "height": -41.93
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -876.929,
                 7.683
-            ]
+            ],
+            "height": -45.33
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -330.775,
                 374.102
-            ]
+            ],
+            "height": -51.08
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -847.96,
                 372.85
-            ]
+            ],
+            "height": -55.86
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 132.606,
                 -295.29
-            ]
+            ],
+            "height": -32.92
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -785.85,
                 465.1
-            ]
+            ],
+            "height": -59.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 421.79,
                 76.03
-            ]
+            ],
+            "height": -54.17
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -271.34,
                 -353.8
-            ]
+            ],
+            "height": 0.42
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -454.326,
                 392.931
-            ]
+            ],
+            "height": -48.13
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -407.61,
                 -376.79
-            ]
+            ],
+            "height": -10.81
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -754.777649,
                 -59.4461823
-            ]
+            ],
+            "height": -36.63
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -647.48,
                 473.76
-            ]
+            ],
+            "height": -59.57
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -532.98,
                 470.75
-            ]
+            ],
+            "height": -59.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 392.04,
                 256.14
-            ]
+            ],
+            "height": -60.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 443.55,
                 -17.98
-            ]
+            ],
+            "height": -53.51
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 431.77,
                 62.39
-            ]
+            ],
+            "height": -54.18
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 225.228,
                 249.354
-            ]
+            ],
+            "height": -53.07
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 450.54,
                 143.45
-            ]
+            ],
+            "height": -54.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -183.636,
                 324.863
-            ]
+            ],
+            "height": -46.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -927.482,
                 97.296
-            ]
+            ],
+            "height": -55.59
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 3.44,
                 -287.08
-            ]
+            ],
+            "height": -25.23
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -38.017,
                 304.625
-            ]
+            ],
+            "height": -47.81
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 350.56,
                 333.09
-            ]
+            ],
+            "height": -63.79
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 215.51,
                 -278.63
-            ]
+            ],
+            "height": -39.84
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 92.707,
                 292.587
-            ]
+            ],
+            "height": -49.05
         }
     ],
     "streets": [
@@ -1199,273 +1367,312 @@
             "coordinates": [
                 -59.838,
                 -147.273
-            ]
+            ],
+            "height": 3.2
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 208.555,
                 296.639
-            ]
+            ],
+            "height": 3.94
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 221.598,
                 175.266
-            ]
+            ],
+            "height": 3.95
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -203.631,
                 180.776
-            ]
+            ],
+            "height": 3.37
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -152.333,
                 -66.574
-            ]
+            ],
+            "height": 0.74
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 52.732,
                 -135.649
-            ]
+            ],
+            "height": 4.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -50.879,
                 -67.271
-            ]
+            ],
+            "height": 0.67
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 155.767,
                 428.614
-            ]
+            ],
+            "height": 3.62
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -65.996,
                 459.747
-            ]
+            ],
+            "height": 2.7
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 186.511,
                 188.445
-            ]
+            ],
+            "height": 1.57
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -231.985,
                 342.49
-            ]
+            ],
+            "height": 2.2
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -243.129,
                 240.565
-            ]
+            ],
+            "height": 3.43
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -10.37,
                 -135.41
-            ]
+            ],
+            "height": 2.76
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -175.222,
                 468.656
-            ]
+            ],
+            "height": 2.46
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -152.769,
                 -26.856
-            ]
+            ],
+            "height": 9.67
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 44.472,
                 414.922
-            ]
+            ],
+            "height": 2.72
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 200.76001,
                 46.86
-            ]
+            ],
+            "height": -4.48
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 211.905,
                 343.2
-            ]
+            ],
+            "height": -0.33
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 272.018,
                 375.369
-            ]
+            ],
+            "height": -1.16
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -176.32,
                 106.89
-            ]
+            ],
+            "height": 1.22
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -135.79,
                 401.49
-            ]
+            ],
+            "height": 2.34
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 258.622,
                 48.843
-            ]
+            ],
+            "height": -5.94
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 177.294,
                 234.762
-            ]
+            ],
+            "height": 3.09
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -191.392,
                 344.702
-            ]
+            ],
+            "height": 3.14
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 244.45,
                 -62.875
-            ]
+            ],
+            "height": -2.55
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -43.209,
                 -114.198
-            ]
+            ],
+            "height": 6.7
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -78.998,
                 336.759
-            ]
+            ],
+            "height": 3.31
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -226.153,
                 280.783
-            ]
+            ],
+            "height": 5.23
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 229.38,
                 410.74
-            ]
+            ],
+            "height": 3.37
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -108.95,
                 -28.307
-            ]
+            ],
+            "height": 0.66
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 168.3,
                 -130.72
-            ]
+            ],
+            "height": -1.45
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -195.641,
                 387.005
-            ]
+            ],
+            "height": 4.99
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 104.25,
                 -162.48
-            ]
+            ],
+            "height": -1.85
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -162.386,
                 182.139
-            ]
+            ],
+            "height": 3.16
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -181.525,
                 415.068
-            ]
+            ],
+            "height": 2.45
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 185.446,
                 456.849
-            ]
+            ],
+            "height": 3.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 273.202,
                 516.697
-            ]
+            ],
+            "height": 4.78
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 272.319,
                 87.688
-            ]
+            ],
+            "height": -4.49
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 95.66,
                 448.81
-            ]
+            ],
+            "height": 2.65
         }
     ],
     "terminal": [
@@ -1474,7 +1681,8 @@
             "coordinates": [
                 127.623,
                 -419.164
-            ]
+            ],
+            "height": -60.07
         }
     ],
     "woods": [
@@ -1483,196 +1691,224 @@
             "coordinates": [
                 487.359,
                 331.25
-            ]
+            ],
+            "height": -18.74
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -275.98,
                 334.3
-            ]
+            ],
+            "height": -1.09
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -615,
                 -328.99
-            ]
+            ],
+            "height": 14.66
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 370.96,
                 -73.28
-            ]
+            ],
+            "height": -1.82
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 443.008,
                 364.098
-            ]
+            ],
+            "height": -20.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -331.468,
                 -138.726
-            ]
+            ],
+            "height": 18.53
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 465.96,
                 176.27
-            ]
+            ],
+            "height": -15.04
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -512.942,
                 -149.892
-            ]
+            ],
+            "height": 12.08
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -408.96,
                 -513.01
-            ]
+            ],
+            "height": 12.58
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -256.58,
                 -637.55
-            ]
+            ],
+            "height": 10.61
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 414.25,
                 12.95
-            ]
+            ],
+            "height": -5.71
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -525.09,
                 218.24
-            ]
+            ],
+            "height": -2.59
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 370.773,
                 -700.119
-            ]
+            ],
+            "height": 13.9
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 82.87,
                 -546.47
-            ]
+            ],
+            "height": 9.91
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -418.82,
                 -515.23
-            ]
+            ],
+            "height": 11.87
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -517.55,
                 153.67
-            ]
+            ],
+            "height": 7.28
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -492.6,
                 -48.02
-            ]
+            ],
+            "height": 20.6
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -357.55,
                 237.46
-            ]
+            ],
+            "height": 0.86
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 228.39,
                 199.36
-            ]
+            ],
+            "height": -8.17
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 367.37,
                 -594.91
-            ]
+            ],
+            "height": 17.74
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -60.97,
                 -579.6
-            ]
+            ],
+            "height": 9.24
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 391.52,
                 -406.43
-            ]
+            ],
+            "height": 12.88
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 516.8,
                 264.43
-            ]
+            ],
+            "height": -20.9
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 231.076,
                 -317.413
-            ]
+            ],
+            "height": 26.48
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -254.053,
                 -204.691
-            ]
+            ],
+            "height": 27.41
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -92.29,
                 380.44
-            ]
+            ],
+            "height": -0.68
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 278.75,
                 315.84
-            ]
+            ],
+            "height": -11.94
         },
         {
             "name": "pmc_spawn",
             "coordinates": [
                 -525.27,
                 88.43
-            ]
+            ],
+            "height": 10.74
         },
         {
             "name": "pmc_spawn",

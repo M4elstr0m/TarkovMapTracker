@@ -90,4 +90,4 @@ else
   echo "warning: $repo does not have this commit, the tag will be created on its default branch"
 fi
 [ "$mode" = "--draft" ] && flags+=(--draft)
-gh release create "$version" "${flags[@]}" "$dist"/*.zip
+gh release create "$version" "${flags[@]}" "$dist"/*.zip "$dist"/*-installer.* "$dist"/*-update.tar.gz "$dist"/SHA256SUMS

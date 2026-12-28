@@ -18,10 +18,14 @@ import { useDimensionsSync } from "@/hooks/useDimensionsSync";
 import { useMapData } from "@/hooks/useMapData";
 import { useRoute } from "@/hooks/useRoute";
 import { screenToGame } from "@/utils/coordinates";
+import { floorAt, getFloors } from "@/utils/floors";
 import { cn } from "@/utils/cn";
 import { getMarkerScaleVariables } from "@/utils/markerScale";
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
+
+// markers shrink as the map zooms in up to here, then keep their screen size
+const MARKER_ZOOM_MAX = 10;
 
 function Map({ config, setConfig }) {
   const { t } = useTranslation();
@@ -57,6 +61,24 @@ function Map({ config, setConfig }) {
   const findPlayer = () =>
     transformWrapperRef.current?.zoomToElement("player-self");
 
+  // moves the view without touching the zoom
+  const centerPlayer = () => {
+    const wrapper = transformWrapperRef.current;
+    const marker = document.getElementById("player-self");
+    if (!wrapper || !marker) return;
+
+    const { wrapperComponent, transformState } = wrapper.instance;
+    const view = wrapperComponent.getBoundingClientRect();
+    const target = marker.getBoundingClientRect();
+    const { positionX, positionY, scale } = transformState;
+
+    wrapper.setTransform(
+      positionX + view.x + view.width / 2 - (target.x + target.width / 2),
+      positionY + view.y + view.height / 2 - (target.y + target.height / 2),
+      scale,
+    );
+  };
+
   const selectCustomPOI = useCallback((name) => {
     setSelectedCustomPOIName(name);
     setShowPOICreationOverlay(true);
@@ -65,7 +87,7 @@ function Map({ config, setConfig }) {
   const { mapData, mapPOIs, playersData, inGameTime, loadPlayers, loadPOIs } =
     useMapData({
       onPlayerChange: (players) => {
-        if (!config.auto_find_player) return;
+        if (!config.auto_find_player || config.auto_rotate) return;
 
         const self = players.find((player) => player.is_self);
         if (self?.valid) {
@@ -154,6 +176,43 @@ function Map({ config, setConfig }) {
     ? playersData?.find((player) => player.is_self && player.valid)
     : undefined;
 
+  // the floor on display belongs to one map, others start on their ground
+  const [floorChoice, setFloorChoice] = useState({ map: null, level: null });
+  const floor =
+    floorChoice.map === config.current_map ? floorChoice.level : null;
+  const selectFloor = useCallback(
+    (level) => setFloorChoice({ map: config.current_map, level }),
+    [config.current_map],
+  );
+
+  const self = playersData?.find((player) => player.is_self && player.valid);
+  const { game_x: selfX, game_y: selfY, game_z: selfZ } = self ?? {};
+
+  useEffect(() => {
+    if (!config.auto_floor || selfY === undefined) return;
+
+    selectFloor(
+      floorAt(config.current_map, {
+        game_x: selfX,
+        game_y: selfY,
+        game_z: selfZ,
+      }),
+    );
+  }, [selfX, selfY, selfZ, config.auto_floor, config.current_map, selectFloor]);
+
+  // turns the map so that the player heads up, then centers on them
+  useEffect(() => {
+    const player = playersData?.find((other) => other.is_self && other.valid);
+    if (!config.auto_rotate || !player) return;
+
+    // the player icon points left when unrotated
+    setMapRotation(Math.round((((90 - player.r) % 360) + 360) % 360));
+
+    // once the new position and rotation are on screen
+    const timer = setTimeout(centerPlayer, 150);
+    return () => clearTimeout(timer);
+  }, [playersData, config.auto_rotate]);
+
   const trackedPOIs = useMemo(
     () =>
       Object.values(mapPOIs ?? {})
@@ -234,7 +293,7 @@ function Map({ config, setConfig }) {
 
   const zoomPercent = clamp(
     (zoomLevel - config.zoom_level_min) /
-      (config.zoom_level_max - config.zoom_level_min),
+      (MARKER_ZOOM_MAX - config.zoom_level_min),
     0,
     1,
   );
@@ -288,6 +347,9 @@ function Map({ config, setConfig }) {
               mapPOIs={mapPOIs}
               config={config}
               setConfig={setConfig}
+              floors={getFloors(config.current_map)}
+              floor={floor}
+              onFloorChange={selectFloor}
             />
           )}
         </MapControls>
@@ -359,7 +421,8 @@ function Map({ config, setConfig }) {
                 style={{
                   ...getMarkerScaleVariables(
                     zoomPercent,
-                    config.icon_scale / 100,
+                    (config.icon_scale / 100) *
+                      Math.min(1, MARKER_ZOOM_MAX / zoomLevel),
                   ),
                   "--map-rotation": `${mapRotation}deg`,
                   "--wails-draggable": "no-drag",
@@ -369,7 +432,7 @@ function Map({ config, setConfig }) {
               >
                 {mapData && (
                   <span>
-                    <MapImage mapName={mapData.name} />
+                    <MapImage mapName={mapData.name} floor={floor} />
 
                     {playersData && (
                       <PlayerLayer players={playersData} config={config} />
@@ -377,6 +440,7 @@ function Map({ config, setConfig }) {
                     <RouteLayer {...routeLegs} />
                     {mapPOIs && (
                       <PoiLayer
+                        floor={floor}
                         mapPOIs={mapPOIs}
                         config={config}
                         onSelectCustomPOI={selectCustomPOI}

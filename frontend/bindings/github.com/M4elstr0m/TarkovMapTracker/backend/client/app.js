@@ -147,6 +147,13 @@ export function GetVersionInfo() {
 /**
  * @returns {$CancellablePromise<void>}
  */
+export function InstallUpdate() {
+    return $Call.ByID(2292782022);
+}
+
+/**
+ * @returns {$CancellablePromise<void>}
+ */
 export function OpenGitHubInBrowser() {
     return $Call.ByID(2213376408);
 }

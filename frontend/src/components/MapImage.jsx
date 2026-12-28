@@ -1,4 +1,6 @@
 import { indexByFileName } from "@/utils/assets";
+import { FLOOR_ASSETS } from "@/utils/floors";
+import { DIMMED_OPACITY } from "@/utils/poiAppearance";
 
 // import Customs from '@assets/maps/customs.svg';
 // import Factory from '@assets/maps/factory.svg';
@@ -42,15 +44,27 @@ const MAP_ASSETS = Object.fromEntries(
 
 const DEFAULT_MAP = "customs";
 
-function MapImage({ mapName }) {
+function MapImage({ mapName, floor }) {
   const resolvedMapName = mapName in MAP_ASSETS ? mapName : DEFAULT_MAP;
+  const floorAsset = floor && FLOOR_ASSETS[`${resolvedMapName}_${floor}`];
 
   return (
-    <img
-      src={MAP_ASSETS[resolvedMapName]}
-      alt={`Map of ${resolvedMapName}`}
-      className="map-image w-full h-full object-contain"
-    />
+    <>
+      {/* dimmed with opacity, a filter would blur the map once zoomed in */}
+      <img
+        src={MAP_ASSETS[resolvedMapName]}
+        alt={`Map of ${resolvedMapName}`}
+        className="map-image w-full h-full object-contain transition-opacity duration-200"
+        style={{ opacity: floorAsset ? DIMMED_OPACITY : 1 }}
+      />
+      {floorAsset && (
+        <img
+          src={floorAsset}
+          alt=""
+          className="pointer-events-none absolute inset-0 z-[1] w-full h-full object-contain"
+        />
+      )}
+    </>
   );
 }
 

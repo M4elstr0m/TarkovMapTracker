@@ -11,6 +11,7 @@ import (
 	"github.com/M4elstr0m/TarkovMapTracker/backend/client"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/coordinates"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/datadir"
 	dynamicpois "github.com/M4elstr0m/TarkovMapTracker/backend/dynamic-pois"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/embedded"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
@@ -22,9 +23,11 @@ import (
 
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/events"
+	"github.com/wailsapp/wails/v3/pkg/updater"
 )
 
 var (
+	linuxAppID string           = "com.m4elstr0m.tarkovmaptracker"
 	appName    string           = "Tarkov Map Tracker - " + version.CurrentTag + "  |  By M4elstr0m"
 	appDesc    string           = "Track your live in-game location in Tarkov"
 	appBgColor application.RGBA = application.NewRGB(24, 26, 27)
@@ -34,6 +37,9 @@ var (
 // and starts a goroutine that emits a time-based event every second. It subsequently runs the application and
 // logs any error that might occur.
 func main() {
+	// the updater restarts this binary to swap the new one in, nothing else must run then
+	updater.HandleHelperMode()
+
 	if runtime.GOOS == "linux" {
 		utils.DisableWebKitCompositing()
 	}
@@ -45,6 +51,18 @@ func main() {
 		config.AppDataFolderIsFallback = true
 	} else {
 		config.AppDataFolder = filepath.Join(user.HomeDir, "Documents", "TarkovMapTracker", "data")
+	}
+
+	var standaloneFolder string
+	restoreEnvironment := func() {}
+	if err == nil {
+		if dir, ok := datadir.Standalone(user.HomeDir); ok {
+			if err := datadir.Import(config.AppDataFolder, dir); err != nil {
+				log.Println(glu.Warning()+"failed to import the previous settings:", err)
+			}
+			config.AppDataFolder, standaloneFolder = dir, dir
+			restoreEnvironment = datadir.RedirectWebKit(dir)
+		}
 	}
 
 	_ = config.Current.Load()
@@ -167,10 +185,20 @@ func main() {
 		Assets: application.AssetOptions{
 			Handler: application.AssetFileServerFS(assets),
 		},
+		Linux: application.LinuxOptions{
+			ApplicationID: linuxAppID,
+		},
 		Mac: application.MacOptions{
 			ApplicationShouldTerminateAfterLastWindowClosed: true,
 		},
 		LogLevel: slog.LevelError, // log level
+		Windows: application.WindowsOptions{
+			WebviewUserDataPath: webviewPath(standaloneFolder),
+		},
+	})
+
+	app.Event.OnApplicationEvent(events.Common.ApplicationStarted, func(*application.ApplicationEvent) {
+		restoreEnvironment()
 	})
 
 	var backgroundType application.BackgroundType = application.BackgroundTypeSolid
@@ -219,4 +247,13 @@ func main() {
 	if err != nil {
 		log.Fatal(glu.Fatal(), err)
 	}
+}
+
+// empty keeps the default location of WebView2
+func webviewPath(standaloneFolder string) string {
+	if standaloneFolder == "" {
+		return ""
+	}
+
+	return filepath.Join(standaloneFolder, "webview")
 }

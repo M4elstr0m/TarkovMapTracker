@@ -53,7 +53,9 @@
     "markerNames": "Markørnavn",
     "edgeNames": "Navn utenfor skjermen",
     "allNames": "Navngi alle markører",
-    "distances": "Avstander til markører"
+    "distances": "Avstander til markører",
+    "autoFloor": "Bytt etasje etter høyden din",
+    "autoRotate": "Roter kartet med blikket ditt"
   },
   "pingPanel": {
     "statusStamp": "PANEL FOR EGNE MARKØRER",
@@ -86,7 +88,11 @@
     "routePath": "Rutelinje",
     "nextStopPath": "Vei til neste stopp",
     "placeHint": "Klikk på kartet, Esc avbryter",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Etasjer",
+    "floorGround": "Bakkeplan",
+    "floorUnderground": "Under bakken",
+    "floorLevel": "Etasje {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "SYSTEMOPPDATERING OPPDAGET",
     "description": "En nyere versjon av programmet er tilgjengelig.",
     "update": "OPPDATER",
-    "maybeLater": "KANSKJE SENERE"
+    "maybeLater": "KANSKJE SENERE",
+    "visit": "BESØK",
+    "updating": "OPPDATERER…",
+    "close": "LUKK",
+    "updateFailed": "Oppdateringen mislyktes. Du kan laste ned den nye versjonen fra prosjektsiden."
   },
   "route": {
     "create": "Lag rute",

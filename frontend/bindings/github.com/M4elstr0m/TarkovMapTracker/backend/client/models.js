@@ -40,6 +40,13 @@ export class VersionInfo {
              */
             this["body"] = "";
         }
+        if (!("can_update" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["can_update"] = false;
+        }
 
         Object.assign(this, $$source);
     }

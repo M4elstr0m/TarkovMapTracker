@@ -53,7 +53,9 @@
     "markerNames": "Nombres de marcadores",
     "edgeNames": "Nombres fuera de pantalla",
     "allNames": "Nombrar todos los marcadores",
-    "distances": "Distancias a los marcadores"
+    "distances": "Distancias a los marcadores",
+    "autoFloor": "Cambiar de planta según tu altura",
+    "autoRotate": "Girar el mapa según tu mirada"
   },
   "pingPanel": {
     "statusStamp": "PANEL DE MARCADORES PERSONALIZADOS",
@@ -86,7 +88,11 @@
     "routePath": "Trazado de la ruta",
     "nextStopPath": "Camino a la parada",
     "placeHint": "Haz clic en el mapa, Esc cancela",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Plantas",
+    "floorGround": "Planta baja",
+    "floorUnderground": "Subterráneo",
+    "floorLevel": "Planta {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "ACTUALIZACIÓN DEL SISTEMA DETECTADA",
     "description": "Hay disponible una versión más reciente de la aplicación.",
     "update": "ACTUALIZAR",
-    "maybeLater": "MÁS TARDE"
+    "maybeLater": "MÁS TARDE",
+    "visit": "VISITAR",
+    "updating": "ACTUALIZANDO…",
+    "close": "CERRAR",
+    "updateFailed": "La actualización ha fallado. Puedes descargar la nueva versión en la página del proyecto."
   },
   "route": {
     "create": "Crear ruta",

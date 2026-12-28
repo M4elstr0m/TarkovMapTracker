@@ -110,6 +110,20 @@ export class Config {
              */
             this["show_distances"] = false;
         }
+        if (!("auto_floor" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["auto_floor"] = false;
+        }
+        if (!("auto_rotate" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["auto_rotate"] = false;
+        }
         if (!("tracked_pois" in $$source)) {
             /**
              * @member
@@ -439,25 +453,25 @@ export class Config {
      */
     static createFrom($$source = {}) {
         const $$createField1_0 = $$createType0;
-        const $$createField13_0 = $$createType2;
-        const $$createField14_0 = $$createType4;
-        const $$createField15_0 = $$createType5;
-        const $$createField16_0 = $$createType6;
+        const $$createField15_0 = $$createType2;
+        const $$createField16_0 = $$createType4;
+        const $$createField17_0 = $$createType5;
+        const $$createField18_0 = $$createType6;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("system_window" in $$parsedSource) {
             $$parsedSource["system_window"] = $$createField1_0($$parsedSource["system_window"]);
         }
         if ("tracked_pois" in $$parsedSource) {
-            $$parsedSource["tracked_pois"] = $$createField13_0($$parsedSource["tracked_pois"]);
+            $$parsedSource["tracked_pois"] = $$createField15_0($$parsedSource["tracked_pois"]);
         }
         if ("routes" in $$parsedSource) {
-            $$parsedSource["routes"] = $$createField14_0($$parsedSource["routes"]);
+            $$parsedSource["routes"] = $$createField16_0($$parsedSource["routes"]);
         }
         if ("user_last_location" in $$parsedSource) {
-            $$parsedSource["user_last_location"] = $$createField15_0($$parsedSource["user_last_location"]);
+            $$parsedSource["user_last_location"] = $$createField17_0($$parsedSource["user_last_location"]);
         }
         if ("user_last_history" in $$parsedSource) {
-            $$parsedSource["user_last_history"] = $$createField16_0($$parsedSource["user_last_history"]);
+            $$parsedSource["user_last_history"] = $$createField18_0($$parsedSource["user_last_history"]);
         }
         return new Config(/** @type {Partial<Config>} */($$parsedSource));
     }

@@ -95,9 +95,11 @@ Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTra
 
 ## 📚 Usage
 
-**Windows:** just extract the archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
+Pick the **installer**, or the **standalone** archive which keeps all of its files in its own folder.
 
-**Linux:** download the `linux-amd64` archive, extract it and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
+**Windows:** run the `windows-amd64-installer.exe`, or extract the `windows-amd64-standalone` archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
+
+**Linux:** run the installer with `bash TarkovMapTracker-vX.Y.Z-linux-amd64-installer.sh`, or extract the `linux-amd64-standalone` archive and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
 
 <br>
 
@@ -236,6 +238,7 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.2.0 - Location names, sniper spawns, updated POIs, accurate positions on Streets, faster zooming
 - [x] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, German, Portuguese, Dutch, Polish, Swedish, Finnish, Norwegian & in-game names
 - [x] v3.4.0 - Persistent markers and routes [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32), icon size setting [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39), screenshot deletion [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37), click to place pins
+- [x] v3.5.0 - Floor layers [#50](https://github.com/M4elstr0m/TarkovMapTracker/issues/50), auto-rotate [#49](https://github.com/M4elstr0m/TarkovMapTracker/issues/49), in-app updates [#52](https://github.com/M4elstr0m/TarkovMapTracker/issues/52), installers and standalone versions [#53](https://github.com/M4elstr0m/TarkovMapTracker/issues/53)
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
 - [ ] More POIs: loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Tips and Tricks pop-up
@@ -246,7 +249,6 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [ ] Zoom keyboard shortcuts, even when the app is not focused [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Change map automatically from the game logs [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
 - [ ] View the map in a browser over the local network [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
-- [ ] Floor switching [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] In-game map overlay, still to be investigated [#30](https://github.com/M4elstr0m/TarkovMapTracker/issues/30)
 
 ## ⚖️ License

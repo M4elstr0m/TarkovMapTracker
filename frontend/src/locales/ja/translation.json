@@ -53,7 +53,9 @@
     "markerNames": "マーカー名",
     "edgeNames": "画面外マーカーの名前",
     "allNames": "すべてのマーカー名を表示",
-    "distances": "マーカーまでの距離"
+    "distances": "マーカーまでの距離",
+    "autoFloor": "高さに応じてフロアを切り替える",
+    "autoRotate": "視点に合わせてマップを回転"
   },
   "pingPanel": {
     "statusStamp": "カスタムピンパネル",
@@ -86,7 +88,11 @@
     "routePath": "ルートの線",
     "nextStopPath": "次の目標への線",
     "placeHint": "マップをクリック、Escで中止",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "フロア",
+    "floorGround": "地上",
+    "floorUnderground": "地下",
+    "floorLevel": "{{number}}階"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "システムの更新を検出",
     "description": "新しいバージョンのアプリケーションが利用可能です。",
     "update": "更新",
-    "maybeLater": "後で"
+    "maybeLater": "後で",
+    "visit": "サイトを開く",
+    "updating": "更新中…",
+    "close": "閉じる",
+    "updateFailed": "更新に失敗しました。新しいバージョンはプロジェクトページからダウンロードできます。"
   },
   "route": {
     "create": "ルートを作成",

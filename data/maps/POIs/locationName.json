@@ -378,14 +378,16 @@
             "coordinates": [
                 115,
                 104
-            ]
+            ],
+            "height": 26.0
         },
         {
             "name": "ASAP Winery",
             "coordinates": [
                 115,
                 30
-            ]
+            ],
+            "height": 24.5
         },
         {
             "name": "Tarbank",
@@ -585,112 +587,128 @@
             "coordinates": [
                 21,
                 39
-            ]
+            ],
+            "height": 4999.5
         },
         {
             "name": "North Stairs",
             "coordinates": [
                 35,
                 39
-            ]
+            ],
+            "height": 4999.5
         },
         {
             "name": "South Stairs",
             "coordinates": [
                 9,
                 39
-            ]
+            ],
+            "height": 4999.5
         },
         {
             "name": "Connector",
             "coordinates": [
                 29.5,
                 17
-            ]
+            ],
+            "height": 4999.5
         },
         {
             "name": "Platform",
             "coordinates": [
                 -3,
                 37
-            ]
+            ],
+            "height": 2.0
         },
         {
             "name": "Med Tent",
             "coordinates": [
                 -18,
                 -29
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Silos",
             "coordinates": [
                 4.5,
                 10.5
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Heli Crash",
             "coordinates": [
                 30,
                 -8.5
-            ]
+            ],
+            "height": 4999.5
         },
         {
             "name": "Scav Bunker",
             "coordinates": [
                 -20.5,
                 23
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Blue Containers",
             "coordinates": [
                 -18,
                 50
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Wood Room",
             "coordinates": [
                 -45.5,
                 61
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Glass Hall",
             "coordinates": [
                 68.25,
                 -20
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Boilers",
             "coordinates": [
                 56,
                 5
-            ]
+            ],
+            "height": 2.0
         },
         {
             "name": "Pumping Station",
             "coordinates": [
                 41,
                 -11
-            ]
+            ],
+            "height": 2.0
         },
         {
             "name": "East Halls",
             "coordinates": [
                 44,
                 -36
-            ]
+            ],
+            "height": 0.5
         },
         {
             "name": "Forklifts",
             "coordinates": [
                 66,
                 -42
-            ]
+            ],
+            "height": 0.5
         }
     ],
     "interchange": [
@@ -699,98 +717,112 @@
             "coordinates": [
                 -186.4,
                 -318.7
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Go Kart",
             "coordinates": [
                 155,
                 -253
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Four Camp",
             "coordinates": [
                 158,
                 -78.5
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Cargo Containers",
             "coordinates": [
                 68.2,
                 312.9
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Wall Break",
             "coordinates": [
                 -260.2,
                 123.8
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Ramps",
             "coordinates": [
                 -175.5,
                 145.1
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Oli Tower",
             "coordinates": [
                 202.3,
                 219.4
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Idea Tower",
             "coordinates": [
                 46.5,
                 -358.5
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Scav Camp",
             "coordinates": [
                 263.2,
                 -11.1
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Highway Construction",
             "coordinates": [
                 373.5,
                 -391.2
-            ]
+            ],
+            "height": 4.5
         },
         {
             "name": "Garage A",
             "coordinates": [
                 33,
                 -222
-            ]
+            ],
+            "height": -488.0
         },
         {
             "name": "Garage B",
             "coordinates": [
                 47,
                 -112
-            ]
+            ],
+            "height": -488.0
         },
         {
             "name": "Garage C",
             "coordinates": [
                 0,
                 47
-            ]
+            ],
+            "height": -488.0
         },
         {
             "name": "Garage D",
             "coordinates": [
                 20,
                 138
-            ]
+            ],
+            "height": -488.0
         }
     ],
     "labs": [
@@ -799,133 +831,152 @@
             "coordinates": [
                 -230,
                 -400
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Vestibules #1",
             "coordinates": [
                 -246,
                 -379
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Vestibules #2",
             "coordinates": [
                 -216,
                 -379
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Main Working Area",
             "coordinates": [
                 -172,
                 -342
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Negotiation Room",
             "coordinates": [
                 -148,
                 -398
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Infirmary Lvl 1",
             "coordinates": [
                 -130,
                 -398
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Test Room",
             "coordinates": [
                 -130,
                 -356
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Server Room",
             "coordinates": [
                 -125,
                 -308
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Warehouse Tunnels",
             "coordinates": [
                 -116,
                 -266
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Warehouse",
             "coordinates": [
                 -163,
                 -269
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Warehouse Gate",
             "coordinates": [
                 -170,
                 -248
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Lecture Hall",
             "coordinates": [
                 -207,
                 -305
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Recreation Area",
             "coordinates": [
                 -221,
                 -343
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Gym",
             "coordinates": [
                 -236,
                 -302
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Men's Locker Room",
             "coordinates": [
                 -241,
                 -280
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Women's Locker Room",
             "coordinates": [
                 -232,
                 -280
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Boiler Room",
             "coordinates": [
                 -259,
                 -366
-            ]
+            ],
+            "height": -499.0
         },
         {
             "name": "Security Barracks",
             "coordinates": [
                 -260,
                 -319
-            ]
+            ],
+            "height": 0.6
         },
         {
             "name": "Reception",
             "coordinates": [
                 -260,
                 -342
-            ]
+            ],
+            "height": 0.6
         }
     ],
     "lighthouse": [
@@ -1281,140 +1332,160 @@
             "coordinates": [
                 -258.2,
                 -71.2
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Power Station",
             "coordinates": [
                 -215.8,
                 178.4
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Gas Station",
             "coordinates": [
                 -189.3,
                 420
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Weather Station",
             "coordinates": [
                 -496,
                 257
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Radio Tower",
             "coordinates": [
                 -708.9,
                 93.91
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Swamp",
             "coordinates": [
                 326,
                 -118.5
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Village",
             "coordinates": [
                 418.4,
                 118
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Cabins",
             "coordinates": [
                 288,
                 144
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Cottages",
             "coordinates": [
                 128,
                 93
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Tank Bridge",
             "coordinates": [
                 -355,
                 188
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Pier",
             "coordinates": [
                 -338.6,
                 525
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Scav Island",
             "coordinates": [
                 216,
                 424
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Bus Stop",
             "coordinates": [
                 -96,
                 -6
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Construction",
             "coordinates": [
                 52,
                 134
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Bunker",
             "coordinates": [
                 -153,
                 -290
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Crane",
             "coordinates": [
                 -625,
                 484
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "Scav Farm",
             "coordinates": [
                 -622,
                 -202
-            ]
+            ],
+            "height": -3.0
         },
         {
             "name": "West Wing",
             "coordinates": [
                 -171,
                 -83
-            ]
+            ],
+            "height": 0.0
         },
         {
             "name": "East Wing",
             "coordinates": [
                 -329,
                 -83
-            ]
+            ],
+            "height": 0.0
         },
         {
             "name": "Admin",
             "coordinates": [
                 -252,
                 -146
-            ]
+            ],
+            "height": 0.0
         }
     ],
     "woods": [

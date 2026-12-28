@@ -53,7 +53,9 @@
     "markerNames": "Названия меток",
     "edgeNames": "Названия за краем экрана",
     "allNames": "Подписывать все метки",
-    "distances": "Расстояния до меток"
+    "distances": "Расстояния до меток",
+    "autoFloor": "Переключать этаж по вашей высоте",
+    "autoRotate": "Поворачивать карту по направлению взгляда"
   },
   "pingPanel": {
     "statusStamp": "ПАНЕЛЬ ПОЛЬЗОВАТЕЛЬСКИХ МЕТОК",
@@ -86,7 +88,11 @@
     "routePath": "Линия маршрута",
     "nextStopPath": "Путь к цели",
     "placeHint": "Щёлкните карту, Esc отменяет",
-    "distance": "{{meters}} м"
+    "distance": "{{meters}} м",
+    "floors": "Этажи",
+    "floorGround": "Первый этаж",
+    "floorUnderground": "Подземный уровень",
+    "floorLevel": "Этаж {{number}}"
   },
   "mapNames": {
     "customs": "Таможня",
@@ -411,7 +417,11 @@
     "statusStamp": "ОБНАРУЖЕНО ОБНОВЛЕНИЕ СИСТЕМЫ",
     "description": "Доступна новая версия приложения.",
     "update": "ОБНОВИТЬ",
-    "maybeLater": "ПОЗЖЕ"
+    "maybeLater": "ПОЗЖЕ",
+    "visit": "ПЕРЕЙТИ",
+    "updating": "ОБНОВЛЕНИЕ…",
+    "close": "ЗАКРЫТЬ",
+    "updateFailed": "Не удалось обновить. Новую версию можно скачать на странице проекта."
   },
   "route": {
     "create": "Создать маршрут",

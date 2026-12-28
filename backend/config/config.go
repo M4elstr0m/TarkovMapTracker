@@ -46,13 +46,17 @@ var (
 	DefaultOptAutoFindPlayer bool = false
 
 	DefaultOptZoomLevelMin uint = 1
-	DefaultOptZoomLevelMax uint = 10
+	DefaultOptZoomLevelMax uint = 30
+	// no setting exposes it, so this stored value can only be the former default
+	formerZoomLevelMax uint = 10
 
 	DefaultOptIconScale uint = 100
 
 	DefaultOptShowEdgeNames bool = true
 	DefaultOptShowAllNames  bool = false
 	DefaultOptShowDistances bool = true
+	DefaultOptAutoFloor     bool = true
+	DefaultOptAutoRotate    bool = false
 
 	// Map Display Filters
 	DefaultOptMapDisplayFilter bool = true
@@ -81,6 +85,8 @@ const (
 	OptShowEdgeNames ConfigOpt = "ShowEdgeNames"
 	OptShowAllNames  ConfigOpt = "ShowAllNames"
 	OptShowDistances ConfigOpt = "ShowDistances"
+	OptAutoFloor     ConfigOpt = "AutoFloor"
+	OptAutoRotate    ConfigOpt = "AutoRotate"
 
 	OptTrackedPOIs ConfigOpt = "TrackedPOIs"
 
@@ -145,6 +151,8 @@ type Config struct {
 	ShowEdgeNames bool `json:"show_edge_names"`
 	ShowAllNames  bool `json:"show_all_names"`
 	ShowDistances bool `json:"show_distances"`
+	AutoFloor     bool `json:"auto_floor"`
+	AutoRotate    bool `json:"auto_rotate"`
 
 	TrackedPOIs map[string][]string `json:"tracked_pois"`
 
@@ -323,6 +331,14 @@ func Default(only ...ConfigOpt) Config {
 		cfg.ShowDistances = DefaultOptShowDistances
 	}
 
+	if doAll || slices.Contains(only, OptAutoFloor) {
+		cfg.AutoFloor = DefaultOptAutoFloor
+	}
+
+	if doAll || slices.Contains(only, OptAutoRotate) {
+		cfg.AutoRotate = DefaultOptAutoRotate
+	}
+
 	if doAll || slices.Contains(only, OptTrackedPOIs) {
 		cfg.TrackedPOIs = map[string][]string{}
 	}
@@ -382,12 +398,17 @@ func (cfg *Config) Load() error {
 	cfg.IconScale = DefaultOptIconScale
 	cfg.ShowEdgeNames = DefaultOptShowEdgeNames
 	cfg.ShowDistances = DefaultOptShowDistances
+	cfg.AutoFloor = DefaultOptAutoFloor
 
 	err = json.Unmarshal(data, &cfg)
 	if err != nil {
 		log.Println(glu.Warning() + "error during config data unmarshaling")
 		utils.BackupFile(userConfigFile)
 		*cfg = Default()
+	}
+
+	if cfg.ZoomLevelMax == formerZoomLevelMax {
+		cfg.ZoomLevelMax = DefaultOptZoomLevelMax
 	}
 
 	return err

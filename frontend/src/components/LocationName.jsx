@@ -5,7 +5,7 @@ import {
   POI_BASE_SIZE,
   scaleVar,
 } from "@/utils/markerScale";
-import { getPoiLayer } from "@/utils/poiAppearance";
+import { DIMMED_OPACITY, getPoiLayer } from "@/utils/poiAppearance";
 
 const locationNameStyle = {
   position: "absolute",
@@ -22,7 +22,7 @@ const locationNameStyle = {
   pointerEvents: "none",
 };
 
-function LocationName({ poi }) {
+function LocationName({ poi, isDimmed }) {
   const containerRef = useViewportCulling();
   const style = {
     position: "absolute",
@@ -31,7 +31,8 @@ function LocationName({ poi }) {
     width: `${POI_BASE_SIZE}px`,
     height: `${POI_BASE_SIZE}px`,
     transform: `translate(-50%, -50%) ${COUNTER_MAP_ROTATION} scale(${scaleVar("location", "scale")})`,
-    zIndex: getPoiLayer("locationName"),
+    zIndex: isDimmed ? 0 : getPoiLayer("locationName"),
+    opacity: isDimmed ? DIMMED_OPACITY : 1,
     pointerEvents: "none",
   };
 

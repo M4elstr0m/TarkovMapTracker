@@ -52,6 +52,8 @@ const EDITABLE_KEYS = [
   "show_edge_names",
   "show_all_names",
   "show_distances",
+  "auto_floor",
+  "auto_rotate",
 ];
 
 const pickEditable = (config) =>
@@ -62,6 +64,20 @@ const NAME_OPTIONS = [
   { key: "show_all_names", label: "settings.allNames" },
   { key: "show_distances", label: "settings.distances" },
 ];
+
+function CheckOption({ label, checked, onChange }) {
+  return (
+    <label className="flex items-center justify-between gap-2 py-1 text-[10px] font-bold tracking-[0.1em] uppercase text-emerald-600 cursor-pointer select-none">
+      <span>{label}</span>
+      <input
+        type="checkbox"
+        checked={checked}
+        onChange={onChange}
+        className="appearance-none shrink-0 w-3.5 h-3.5 border border-emerald-500/40 checked:bg-emerald-500 checked:border-emerald-400 hover:border-emerald-500 cursor-pointer transition-all"
+      />
+    </label>
+  );
+}
 
 function ArmedToggle({
   armed,
@@ -155,6 +171,8 @@ function SettingsPanel({ config, setConfig, onClose }) {
       "show_edge_names",
       "show_all_names",
       "show_distances",
+      "auto_floor",
+      "auto_rotate",
     ];
     if (pushedKeys.some(hasChanged)) {
       await PushConfig({ ...config, ...draft });
@@ -295,6 +313,16 @@ function SettingsPanel({ config, setConfig, onClose }) {
                 : t("settings.clearHistory")}
             </button>
           </div>
+          <CheckOption
+            label={t("settings.autoRotate")}
+            checked={!!draft.auto_rotate}
+            onChange={() => editDraft("auto_rotate", !draft.auto_rotate)}
+          />
+          <CheckOption
+            label={t("settings.autoFloor")}
+            checked={!!draft.auto_floor}
+            onChange={() => editDraft("auto_floor", !draft.auto_floor)}
+          />
         </FieldSection>
 
         <FieldSection
@@ -315,18 +343,12 @@ function SettingsPanel({ config, setConfig, onClose }) {
 
         <FieldSection icon={Tag} label={t("settings.markerNames")}>
           {NAME_OPTIONS.map(({ key, label }) => (
-            <label
+            <CheckOption
               key={key}
-              className="flex items-center justify-between gap-2 py-1 text-[10px] font-bold tracking-[0.1em] uppercase text-emerald-600 cursor-pointer select-none"
-            >
-              <span>{t(label)}</span>
-              <input
-                type="checkbox"
-                checked={!!draft[key]}
-                onChange={() => editDraft(key, !draft[key])}
-                className="appearance-none shrink-0 w-3.5 h-3.5 border border-emerald-500/40 checked:bg-emerald-500 checked:border-emerald-400 hover:border-emerald-500 cursor-pointer transition-all"
-              />
-            </label>
+              label={t(label)}
+              checked={!!draft[key]}
+              onChange={() => editDraft(key, !draft[key])}
+            />
           ))}
         </FieldSection>
 

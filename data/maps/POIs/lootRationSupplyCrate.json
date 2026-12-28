@@ -5,6 +5,7 @@
                                           139.0972,
                                           -729.2941
                                       ],
+                      "height":  25.34,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -12,6 +13,7 @@
                                           -542.6853,
                                           -201.209839
                                       ],
+                      "height":  19.04,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -19,6 +21,7 @@
                                           289.470367,
                                           -510.597961
                                       ],
+                      "height":  23.82,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -26,6 +29,7 @@
                                           309.532867,
                                           -457.436584
                                       ],
+                      "height":  23.8,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -33,6 +37,7 @@
                                           -202.029327,
                                           203.53
                                       ],
+                      "height":  -0.92,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -40,6 +45,7 @@
                                           -177.977188,
                                           253.780441
                                       ],
+                      "height":  -0.92,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -47,6 +53,7 @@
                                           -179.214844,
                                           232.413361
                                       ],
+                      "height":  -0.92,
                       "name":  "rationsupplycrate"
                   },
                   {
@@ -54,6 +61,7 @@
                                           -192.634537,
                                           221.914886
                                       ],
+                      "height":  -0.92,
                       "name":  "rationsupplycrate"
                   }
               ],
@@ -63,6 +71,7 @@
                                                     -30.4993744,
                                                     317.430481
                                                 ],
+                                "height":  3.15,
                                 "name":  "rationsupplycrate"
                             },
                             {
@@ -70,6 +79,7 @@
                                                     -81.05666,
                                                     346.148773
                                                 ],
+                                "height":  3.15,
                                 "name":  "rationsupplycrate"
                             },
                             {
@@ -77,6 +87,7 @@
                                                     -223.355347,
                                                     245.8598
                                                 ],
+                                "height":  3.07,
                                 "name":  "rationsupplycrate"
                             }
                         ],
@@ -86,6 +97,7 @@
                                             197.741119,
                                             -101.102554
                                         ],
+                        "height":  8.69,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -93,6 +105,7 @@
                                             198.780029,
                                             -102.970215
                                         ],
+                        "height":  8.69,
                         "name":  "rationsupplycrate"
                     }
                 ],
@@ -102,6 +115,7 @@
                                                383.00708,
                                                556.8701
                                            ],
+                           "height":  16.12,
                            "name":  "rationsupplycrate"
                        },
                        {
@@ -109,6 +123,7 @@
                                                -123.364059,
                                                -861.9347
                                            ],
+                           "height":  13.0,
                            "name":  "rationsupplycrate"
                        },
                        {
@@ -116,6 +131,7 @@
                                                -109.336166,
                                                -883.733154
                                            ],
+                           "height":  11.67,
                            "name":  "rationsupplycrate"
                        }
                    ],
@@ -125,6 +141,7 @@
                                               -595.323547,
                                               -179.493683
                                           ],
+                          "height":  -28.8,
                           "name":  "rationsupplycrate"
                       },
                       {
@@ -132,6 +149,7 @@
                                               -613.2644,
                                               -176.072662
                                           ],
+                          "height":  -28.79,
                           "name":  "rationsupplycrate"
                       }
                   ],
@@ -141,6 +159,7 @@
                                             228.311356,
                                             -52.5020027
                                         ],
+                        "height":  -4.35,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -148,6 +167,7 @@
                                             78.7841949,
                                             -130.6369
                                         ],
+                        "height":  -11.12,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -155,6 +175,7 @@
                                             -114.163582,
                                             28.4254227
                                         ],
+                        "height":  -4.45,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -162,6 +183,7 @@
                                             70.06889,
                                             -136.668228
                                         ],
+                        "height":  -11.16,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -169,6 +191,7 @@
                                             -149.558243,
                                             -27.6789017
                                         ],
+                        "height":  -8.26,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -176,6 +199,7 @@
                                             -114.165627,
                                             -15.3390455
                                         ],
+                        "height":  -8.52,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -183,6 +207,7 @@
                                             48.8924179,
                                             -189.224762
                                         ],
+                        "height":  -6.0,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -190,6 +215,7 @@
                                             54.0995636,
                                             -190.58519
                                         ],
+                        "height":  -6.0,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -197,6 +223,7 @@
                                             82.4677,
                                             -131.612686
                                         ],
+                        "height":  -10.2,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -204,6 +231,7 @@
                                             80.42121,
                                             -135.0366
                                         ],
+                        "height":  -11.29,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -211,6 +239,7 @@
                                             88.37404,
                                             -77.794136
                                         ],
+                        "height":  -11.16,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -218,6 +247,7 @@
                                             85.79839,
                                             -82.45365
                                         ],
+                        "height":  -11.12,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -225,6 +255,7 @@
                                             73.07207,
                                             -139.852356
                                         ],
+                        "height":  -11.26,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -232,6 +263,7 @@
                                             68.02147,
                                             -143.792267
                                         ],
+                        "height":  -11.15,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -239,6 +271,7 @@
                                             60.0092468,
                                             -147.356979
                                         ],
+                        "height":  -4.45,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -246,6 +279,7 @@
                                             61.6376152,
                                             -144.874481
                                         ],
+                        "height":  -4.15,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -253,6 +287,7 @@
                                             69.9785156,
                                             -139.617584
                                         ],
+                        "height":  -4.15,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -260,6 +295,7 @@
                                             -112.042923,
                                             27.2850418
                                         ],
+                        "height":  -4.45,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -267,6 +303,7 @@
                                             -111.641808,
                                             22.70399
                                         ],
+                        "height":  -5.97,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -274,6 +311,7 @@
                                             50.45835,
                                             -71.88048
                                         ],
+                        "height":  -11.15,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -281,6 +319,7 @@
                                             60.0254822,
                                             -75.21385
                                         ],
+                        "height":  -11.29,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -288,6 +327,7 @@
                                             -118.435867,
                                             46.57653
                                         ],
+                        "height":  -13.58,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -295,6 +335,7 @@
                                             -112.561363,
                                             43.8522263
                                         ],
+                        "height":  -13.58,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -302,6 +343,7 @@
                                             -133.118546,
                                             -31.8272285
                                         ],
+                        "height":  -8.21,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -309,6 +351,7 @@
                                             -135.414185,
                                             -29.9110088
                                         ],
+                        "height":  -8.08,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -316,6 +359,7 @@
                                             86.7926559,
                                             -93.140274
                                         ],
+                        "height":  -11.12,
                         "name":  "rationsupplycrate"
                     },
                     {
@@ -323,6 +367,7 @@
                                             93.7537842,
                                             -85.70262
                                         ],
+                        "height":  -11.29,
                         "name":  "rationsupplycrate"
                     }
                 ],
@@ -332,6 +377,7 @@
                                                   122.281052,
                                                   144.039856
                                               ],
+                              "height":  25.36,
                               "name":  "rationsupplycrate"
                           },
                           {
@@ -339,6 +385,7 @@
                                                   121.028595,
                                                   137.8912
                                               ],
+                              "height":  25.36,
                               "name":  "rationsupplycrate"
                           }
                       ]

@@ -53,7 +53,9 @@
     "markerNames": "Markeringsnamen",
     "edgeNames": "Namen buiten beeld",
     "allNames": "Alle markeringen benoemen",
-    "distances": "Afstanden tot markeringen"
+    "distances": "Afstanden tot markeringen",
+    "autoFloor": "Verdieping volgt je hoogte",
+    "autoRotate": "Kaart draait met je kijkrichting"
   },
   "pingPanel": {
     "statusStamp": "PANEEL VOOR EIGEN MARKERINGEN",
@@ -86,7 +88,11 @@
     "routePath": "Routelijn",
     "nextStopPath": "Weg naar volgende stop",
     "placeHint": "Klik op de kaart, Esc annuleert",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Verdiepingen",
+    "floorGround": "Begane grond",
+    "floorUnderground": "Ondergronds",
+    "floorLevel": "Verdieping {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "SYSTEEMUPDATE GEVONDEN",
     "description": "Er is een nieuwere versie van de toepassing beschikbaar.",
     "update": "BIJWERKEN",
-    "maybeLater": "LATER"
+    "maybeLater": "LATER",
+    "visit": "BEZOEKEN",
+    "updating": "BIJWERKEN…",
+    "close": "SLUITEN",
+    "updateFailed": "Het bijwerken is mislukt. Je kunt de nieuwe versie downloaden via de projectpagina."
   },
   "route": {
     "create": "Route maken",

@@ -22,6 +22,7 @@ import {
   getPoiColor,
   getPoiDisplayName,
   getPoiLayer,
+  DIMMED_OPACITY,
   hasPoiCaption,
   POI_ASSETS,
   SECONDARY_LABEL_TYPES,
@@ -36,6 +37,7 @@ function MapPOI({
   onPickStop,
   stopNumber,
   showAllNames,
+  isDimmed,
 }) {
   const { t } = useTranslation();
   const containerRef = useViewportCulling();
@@ -88,7 +90,9 @@ function MapPOI({
     // This centers the entire "player box" on the coordinates, and cancels
     // out the map's own rotation so the icon+caption stay screen-upright
     transform: `translate(-50%, -50%) ${COUNTER_MAP_ROTATION} scale(${scale})`,
-    zIndex: getPoiLayer(poi.type),
+    // under the floor drawing and as faded as the ground it covers
+    zIndex: isDimmed ? 0 : getPoiLayer(poi.type),
+    opacity: isDimmed ? DIMMED_OPACITY : 1,
   };
 
   const captionStyle = {

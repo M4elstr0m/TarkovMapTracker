@@ -47,6 +47,20 @@ export class ReactPOI {
              */
             this["coordinates"] = (new TYPE_ReactPOI_Coordinates());
         }
+        if (!("height" in $$source)) {
+            /**
+             * @member
+             * @type {number | null}
+             */
+            this["height"] = null;
+        }
+        if (!("floor" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["floor"] = "";
+        }
 
         Object.assign(this, $$source);
     }
@@ -169,6 +183,22 @@ export class TYPE_MapsData_POIs_POI {
              * @type {number[]}
              */
             this["coordinates"] = Array.from({ length: 2 }, () => 0);
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * unknown for custom pins
+             * @member
+             * @type {number | null | undefined}
+             */
+            this["height"] = undefined;
+        }
+        if (/** @type {any} */(false)) {
+            /**
+             * set where the height points at the wrong floor
+             * @member
+             * @type {string | undefined}
+             */
+            this["floor"] = undefined;
         }
 
         Object.assign(this, $$source);

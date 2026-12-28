@@ -5,42 +5,48 @@
             "coordinates": [
                 620,
                 -130
-            ]
+            ],
+            "height": 1.8
         },
         {
             "name": "ZB-1012",
             "coordinates": [
                 465,
                 -110
-            ]
+            ],
+            "height": -1.43
         },
         {
             "name": "ZB-013",
             "coordinates": [
                 200,
                 -155
-            ]
+            ],
+            "height": -1.15
         },
         {
             "name": "Dorms V-Ex",
             "coordinates": [
                 180,
                 210
-            ]
+            ],
+            "height": -0.71
         },
         {
             "name": "Smugglers' Boat",
             "coordinates": [
                 -42,
                 120
-            ]
+            ],
+            "height": -12.63
         },
         {
             "name": "Trailer Park",
             "coordinates": [
                 -315,
                 -235
-            ]
+            ],
+            "height": -1.72
         },
         {
             "name": "Railroad Passage (Flare)",
@@ -56,35 +62,40 @@
             "coordinates": [
                 74,
                 -29
-            ]
+            ],
+            "height": -3.29
         },
         {
             "name": "Smugglers' Passage",
             "coordinates": [
                 48,
                 -29
-            ]
+            ],
+            "height": -1.61
         },
         {
             "name": "Courtyard Gate",
             "coordinates": [
                 23,
                 69
-            ]
+            ],
+            "height": 1.36
         },
         {
             "name": "Med Tent",
             "coordinates": [
                 -18,
                 -61
-            ]
+            ],
+            "height": 1.99
         },
         {
             "name": "Gate 0",
             "coordinates": [
                 -63,
                 55
-            ]
+            ],
+            "height": 2.85
         }
     ],
     "groundzero": [
@@ -93,14 +104,16 @@
             "coordinates": [
                 -20,
                 115
-            ]
+            ],
+            "height": 23.71
         },
         {
             "name": "Tartowers Sales Office",
             "coordinates": [
                 190,
                 135
-            ]
+            ],
+            "height": 16.46
         },
         {
             "name": "Mira Ave (Flare)",
@@ -123,14 +136,16 @@
             "coordinates": [
                 -220,
                 -37
-            ]
+            ],
+            "height": 13.79
         },
         {
             "name": "Saferoom Exfil",
             "coordinates": [
                 -48,
                 42
-            ]
+            ],
+            "height": 22.89
         }
     ],
     "labs": [
@@ -146,7 +161,8 @@
             "coordinates": [
                 -145,
                 -396
-            ]
+            ],
+            "height": -2.46
         },
         {
             "name": "Hangar Gate",
@@ -160,7 +176,8 @@
             "coordinates": [
                 -122,
                 -258
-            ]
+            ],
+            "height": -3.66
         }
     ],
     "labyrinth": [
@@ -169,14 +186,16 @@
             "coordinates": [
                 -7,
                 40
-            ]
+            ],
+            "height": -0.01
         },
         {
             "name": "Ariadne's Path",
             "coordinates": [
                 20,
                 0
-            ]
+            ],
+            "height": 1.07
         }
     ],
     "lighthouse": [
@@ -206,7 +225,8 @@
             "coordinates": [
                 110,
                 -990
-            ]
+            ],
+            "height": 11.86
         }
     ],
     "reserve": [
@@ -215,21 +235,24 @@
             "coordinates": [
                 35,
                 -222
-            ]
+            ],
+            "height": -5.97
         },
         {
             "name": "Cliff Descent",
             "coordinates": [
                 -10,
                 210
-            ]
+            ],
+            "height": 20.93
         },
         {
             "name": "D-2",
             "coordinates": [
                 -120,
                 170
-            ]
+            ],
+            "height": -17
         }
     ],
     "shoreline": [
@@ -238,14 +261,16 @@
             "coordinates": [
                 448,
                 -258
-            ]
+            ],
+            "height": -44.7
         },
         {
             "name": "Tunnel",
             "coordinates": [
                 373,
                 313
-            ]
+            ],
+            "height": -59.73
         },
         {
             "name": "Pier Boat",
@@ -259,14 +284,17 @@
             "coordinates": [
                 -212,
                 -361
-            ]
+            ],
+            "floor": "ground",
+            "height": -1
         },
         {
             "name": "Mountain Bunker",
             "coordinates": [
                 -390,
                 -390
-            ]
+            ],
+            "height": -2.55
         },
         {
             "name": "Road to North V-Ex",
@@ -280,7 +308,8 @@
             "coordinates": [
                 -1030,
                 300
-            ]
+            ],
+            "height": -60.79
         }
     ],
     "streets": [
@@ -289,70 +318,81 @@
             "coordinates": [
                 210,
                 -105
-            ]
+            ],
+            "height": -0.74
         },
         {
             "name": "Stylobate Building Elevator",
             "coordinates": [
                 -45,
                 -71
-            ]
+            ],
+            "height": 11.04
         },
         {
             "name": "Smugglers' Basement",
             "coordinates": [
                 75,
                 46
-            ]
+            ],
+            "floor": "-1",
+            "height": -0.6
         },
         {
             "name": "Klimov Street (Flare)",
             "coordinates": [
                 -263,
                 42
-            ]
+            ],
+            "height": 6.5
         },
         {
             "name": "Collapsed Crane",
             "coordinates": [
                 214,
                 272
-            ]
+            ],
+            "height": 3.44
         },
         {
             "name": "Sewer River",
             "coordinates": [
                 -265,
                 220
-            ]
+            ],
+            "height": -1.53
         },
         {
             "name": "Damaged House",
             "coordinates": [
                 -247,
                 342
-            ]
+            ],
+            "height": 6.17
         },
         {
             "name": "Crash Site",
             "coordinates": [
                 312,
                 404
-            ]
+            ],
+            "height": 6.8
         },
         {
             "name": "Primorsky Ave Taxi V-Ex",
             "coordinates": [
                 0,
                 460
-            ]
+            ],
+            "height": 3.2
         },
         {
             "name": "Courtyard",
             "coordinates": [
                 -150,
                 500
-            ]
+            ],
+            "height": 2.55
         }
     ],
     "terminal": [
@@ -370,42 +410,48 @@
             "coordinates": [
                 444,
                 59
-            ]
+            ],
+            "height": -13.54
         },
         {
             "name": "Power Line Passage (Flare)",
             "coordinates": [
                 574,
                 -85
-            ]
+            ],
+            "height": -1.75
         },
         {
             "name": "Bridge V-Ex",
             "coordinates": [
                 -485,
                 -505
-            ]
+            ],
+            "height": 15.58
         },
         {
             "name": "Northern UN Roadblock",
             "coordinates": [
                 -555,
                 -65
-            ]
+            ],
+            "height": 9.32
         },
         {
             "name": "ZB-016",
             "coordinates": [
                 -390,
                 10
-            ]
+            ],
+            "height": 4.15
         },
         {
             "name": "RUAF Gate",
             "coordinates": [
                 -140,
                 445
-            ]
+            ],
+            "height": -2.37
         }
     ]
 }

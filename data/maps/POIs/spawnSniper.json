@@ -5,28 +5,32 @@
             "coordinates": [
                 581.8,
                 0.9200001
-            ]
+            ],
+            "height": 3.06
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 107.138275,
                 -47.88827
-            ]
+            ],
+            "height": 16.24
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 253.800415,
                 -19.4134769
-            ]
+            ],
+            "height": 51.96
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 476.11853,
                 -71.85715
-            ]
+            ],
+            "height": 14.74
         }
     ],
     "groundzero": [
@@ -35,14 +39,16 @@
             "coordinates": [
                 61.6479034,
                 133.8455
-            ]
+            ],
+            "height": 35.41
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 104.531586,
                 107.521042
-            ]
+            ],
+            "height": 33.41
         }
     ],
     "shoreline": [
@@ -51,21 +57,24 @@
             "coordinates": [
                 -220.86,
                 189.53
-            ]
+            ],
+            "height": -29.75
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -153.28,
                 -269.44
-            ]
+            ],
+            "height": -5.28
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -232.69,
                 192.980011
-            ]
+            ],
+            "height": -29.75
         }
     ],
     "streets": [
@@ -74,84 +83,96 @@
             "coordinates": [
                 43.74,
                 -17.0099983
-            ]
+            ],
+            "height": 28.33
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -166.71,
                 390.43
-            ]
+            ],
+            "height": 23.2
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -161.81,
                 -4.299999
-            ]
+            ],
+            "height": 14.22
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -166.03,
                 410.85
-            ]
+            ],
+            "height": 23.18
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -24.67,
                 228.13
-            ]
+            ],
+            "height": 21.14
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -132.87,
                 -10.3600006
-            ]
+            ],
+            "height": 14.21
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -119.24,
                 -12.25
-            ]
+            ],
+            "height": 14.21
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 89.28,
                 101.34
-            ]
+            ],
+            "height": 34.91
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 58.61,
                 309.91
-            ]
+            ],
+            "height": 11.91
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 65.73,
                 -16.0600014
-            ]
+            ],
+            "height": 28.33
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 -147.78,
                 -7.22999954
-            ]
+            ],
+            "height": 14.21
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 55.02,
                 297.38
-            ]
+            ],
+            "height": 11.91
         }
     ],
     "terminal": [
@@ -160,14 +181,16 @@
             "coordinates": [
                 9.070068,
                 -212.47998
-            ]
+            ],
+            "height": -51.84
         },
         {
             "name": "sniper_spawn",
             "coordinates": [
                 20.1600342,
                 -211.719971
-            ]
+            ],
+            "height": -51.84
         }
     ]
 }

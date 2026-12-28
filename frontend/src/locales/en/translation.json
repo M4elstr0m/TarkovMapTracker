@@ -53,7 +53,9 @@
     "markerNames": "Marker names",
     "edgeNames": "Names on off-screen markers",
     "allNames": "Name every marker",
-    "distances": "Distances to markers"
+    "distances": "Distances to markers",
+    "autoFloor": "Switch floor with your height",
+    "autoRotate": "Rotate the map with your view"
   },
   "pingPanel": {
     "statusStamp": "CUSTOM PIN PANEL",
@@ -86,7 +88,11 @@
     "routePath": "Route path",
     "nextStopPath": "Path to next stop",
     "placeHint": "Click the map, Esc to cancel",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Floors",
+    "floorGround": "Ground",
+    "floorUnderground": "Underground",
+    "floorLevel": "Floor {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "SYSTEM UPDATE DETECTED",
     "description": "A newer version of the application is available.",
     "update": "UPDATE",
-    "maybeLater": "MAYBE LATER"
+    "maybeLater": "MAYBE LATER",
+    "visit": "VISIT",
+    "updating": "UPDATING…",
+    "close": "CLOSE",
+    "updateFailed": "The update failed. You can download the new version from the project page."
   },
   "route": {
     "create": "Create route",

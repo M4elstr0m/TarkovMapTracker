@@ -46,6 +46,9 @@ const hasOwnName = (poiType) =>
 export const hasPoiCaption = (poiType, showAllNames) =>
   showAllNames || poiType === "custom" || hasOwnName(poiType);
 
+// the ground and its markers, while another floor is on display
+export const DIMMED_OPACITY = 0.35;
+
 // stacking order of the markers, anything unlisted is loot
 const POI_LAYERS = {
   custom: 8,

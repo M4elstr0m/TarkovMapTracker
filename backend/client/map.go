@@ -76,6 +76,8 @@ func (a *App) FetchCurrentMapPOIs() map[string][]embedded.ReactPOI {
 				Type:        poiType,
 				Name:        poi.Name,
 				Description: poi.Description,
+				Height:      poi.Height,
+				Floor:       poi.Floor,
 				Coordinates: embedded.TYPE_ReactPOI_Coordinates{
 					X: int(x),
 					Y: int(y),

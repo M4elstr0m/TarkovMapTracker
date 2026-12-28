@@ -5,42 +5,48 @@
             "coordinates": [
                 -146.502,
                 402.771
-            ]
+            ],
+            "height": 2.12
         },
         {
             "name": "Tram",
             "coordinates": [
                 -225.285,
                 236.344
-            ]
+            ],
+            "height": 2.13
         },
         {
             "name": "Pinewood Hotel",
             "coordinates": [
                 -125.01,
                 72.014
-            ]
+            ],
+            "height": 0.74
         },
         {
             "name": "Old Scav Checkpoint",
             "coordinates": [
                 126.23,
                 35.47
-            ]
+            ],
+            "height": -2.56
         },
         {
             "name": "Collapsed Crane",
             "coordinates": [
                 207.25,
                 248.83
-            ]
+            ],
+            "height": 3.2
         },
         {
             "name": "City Center",
             "coordinates": [
                 -4.03,
                 202.88
-            ]
+            ],
+            "height": 2.19
         }
     ],
     "woods": [
@@ -49,7 +55,8 @@
             "coordinates": [
                 240.12,
                 -65.14
-            ]
+            ],
+            "height": 0
         },
         {
             "name": "Sawmill",
@@ -63,35 +70,40 @@
             "coordinates": [
                 178.1,
                 -718.51
-            ]
+            ],
+            "height": 23.95
         },
         {
             "name": "Sunken Village",
             "coordinates": [
                 -175.84,
                 -667.2
-            ]
+            ],
+            "height": 12.32
         },
         {
             "name": "Old Sawmill",
             "coordinates": [
                 -495.36,
                 -262.64
-            ]
+            ],
+            "height": 21.83
         },
         {
             "name": "Train Depot",
             "coordinates": [
                 -633.21,
                 141.54
-            ]
+            ],
+            "height": 8.19
         },
         {
             "name": "Junction",
             "coordinates": [
                 -94.28,
                 -389.26
-            ]
+            ],
+            "height": 26.15
         },
         {
             "name": "Emercom Base",

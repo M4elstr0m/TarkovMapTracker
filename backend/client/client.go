@@ -1,9 +1,13 @@
 package client
 
 import (
+	"log"
+
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/selfupdate"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/version"
+	glu "github.com/M4elstr0m/go-logging-utils"
 	"github.com/wailsapp/wails/v3/pkg/application"
 )
 
@@ -14,6 +18,7 @@ type VersionInfo struct {
 	CurrentTag  string `json:"current_tag"`
 	LatestTag   string `json:"latest_tag"`
 	ReleaseBody string `json:"body"`
+	CanUpdate   bool   `json:"can_update"`
 }
 
 func (a *App) GetVersionInfo() VersionInfo {
@@ -32,7 +37,17 @@ func (a *App) GetVersionInfo() VersionInfo {
 		CurrentTag:  version.CurrentTag,
 		LatestTag:   r.TagName,
 		ReleaseBody: r.Body,
+		CanUpdate:   selfupdate.IsSupported(),
 	}
+}
+
+func (a *App) InstallUpdate() error {
+	err := selfupdate.Install()
+	if err != nil {
+		log.Println(glu.Warning()+"update failed:", err)
+	}
+
+	return err
 }
 
 func (a *App) OpenGitHubInBrowser() {

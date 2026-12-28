@@ -53,7 +53,9 @@
     "markerNames": "Markörnamn",
     "edgeNames": "Namn utanför skärmen",
     "allNames": "Namnge alla markörer",
-    "distances": "Avstånd till markörer"
+    "distances": "Avstånd till markörer",
+    "autoFloor": "Byt våning efter din höjd",
+    "autoRotate": "Vrid kartan efter din blick"
   },
   "pingPanel": {
     "statusStamp": "PANEL FÖR EGNA MARKÖRER",
@@ -86,7 +88,11 @@
     "routePath": "Ruttens linje",
     "nextStopPath": "Väg till nästa stopp",
     "placeHint": "Klicka på kartan, Esc avbryter",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Våningar",
+    "floorGround": "Bottenvåning",
+    "floorUnderground": "Under mark",
+    "floorLevel": "Våning {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "SYSTEMUPPDATERING HITTAD",
     "description": "En nyare version av programmet finns tillgänglig.",
     "update": "UPPDATERA",
-    "maybeLater": "KANSKE SENARE"
+    "maybeLater": "KANSKE SENARE",
+    "visit": "BESÖK",
+    "updating": "UPPDATERAR…",
+    "close": "STÄNG",
+    "updateFailed": "Uppdateringen misslyckades. Du kan ladda ned den nya versionen från projektsidan."
   },
   "route": {
     "create": "Skapa rutt",

@@ -42,5 +42,5 @@ export default memo(RouteLayer);
 
 const S = {
   layer:
-    "pointer-events-none absolute left-0 top-0 size-full overflow-visible z-0",
+    "pointer-events-none absolute left-0 top-0 size-full overflow-visible z-[1]",
 };

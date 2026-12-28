@@ -53,7 +53,9 @@
     "markerNames": "Merkkien nimet",
     "edgeNames": "Nimet näytön ulkopuolella",
     "allNames": "Nimeä kaikki merkit",
-    "distances": "Etäisyydet merkkeihin"
+    "distances": "Etäisyydet merkkeihin",
+    "autoFloor": "Vaihda kerrosta korkeutesi mukaan",
+    "autoRotate": "Käännä karttaa katseen mukaan"
   },
   "pingPanel": {
     "statusStamp": "OMIEN MERKKIEN PANEELI",
@@ -86,7 +88,11 @@
     "routePath": "Reittiviiva",
     "nextStopPath": "Tie seuraavaan kohteeseen",
     "placeHint": "Napsauta karttaa, Esc peruuttaa",
-    "distance": "{{meters}} m"
+    "distance": "{{meters}} m",
+    "floors": "Kerrokset",
+    "floorGround": "Maantaso",
+    "floorUnderground": "Maan alla",
+    "floorLevel": "Kerros {{number}}"
   },
   "mapNames": {
     "customs": "Customs",
@@ -411,7 +417,11 @@
     "statusStamp": "JÄRJESTELMÄPÄIVITYS HAVAITTU",
     "description": "Sovelluksesta on saatavilla uudempi versio.",
     "update": "PÄIVITÄ",
-    "maybeLater": "EHKÄ MYÖHEMMIN"
+    "maybeLater": "EHKÄ MYÖHEMMIN",
+    "visit": "AVAA SIVU",
+    "updating": "PÄIVITETÄÄN…",
+    "close": "SULJE",
+    "updateFailed": "Päivitys epäonnistui. Voit ladata uuden version projektin sivulta."
   },
   "route": {
     "create": "Luo reitti",

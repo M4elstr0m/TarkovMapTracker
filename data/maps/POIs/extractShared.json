@@ -5,28 +5,33 @@
             "coordinates": [
                 -335,
                 -90
-            ]
+            ],
+            "height": 2.19
         },
         {
             "name": "Boiler Room Basement (Co-Op)",
             "coordinates": [
                 100,
                 -45
-            ]
+            ],
+            "floor": "-1",
+            "height": 5.15
         },
         {
             "name": "RUAF Roadblock",
             "coordinates": [
                 -10,
                 -140
-            ]
+            ],
+            "height": 1.65
         },
         {
             "name": "Old Gas Station",
             "coordinates": [
                 310,
                 -175
-            ]
+            ],
+            "height": -1.63
         }
     ],
     "factory": [
@@ -35,7 +40,8 @@
             "coordinates": [
                 59,
                 62
-            ]
+            ],
+            "height": 1.59
         }
     ],
     "groundzero": [
@@ -44,21 +50,25 @@
             "coordinates": [
                 150,
                 -100
-            ]
+            ],
+            "height": 24.66
         },
         {
             "name": "Scav Checkpoint (Co-Op)",
             "coordinates": [
                 25,
                 -80
-            ]
+            ],
+            "height": 24.51
         },
         {
             "name": "Nakatani Basement Stairs",
             "coordinates": [
                 -18,
                 335
-            ]
+            ],
+            "floor": "-1",
+            "height": 14.76
         }
     ],
     "interchange": [
@@ -67,14 +77,16 @@
             "coordinates": [
                 470,
                 -434
-            ]
+            ],
+            "height": 19.92
         },
         {
             "name": "Emercom Checkpoint",
             "coordinates": [
                 -323,
                 266
-            ]
+            ],
+            "height": 22.45
         },
         {
             "name": "Scav Camp (Co-Op)",
@@ -90,21 +102,25 @@
             "coordinates": [
                 -280,
                 -330
-            ]
+            ],
+            "floor": "-1",
+            "height": 0.32
         },
         {
             "name": "Cargo Elevator",
             "coordinates": [
                 -112,
                 -410
-            ]
+            ],
+            "height": 5.38
         },
         {
             "name": "Medical Block Elevator",
             "coordinates": [
                 -112,
                 -343
-            ]
+            ],
+            "height": -3.11
         }
     ],
     "lighthouse": [
@@ -127,14 +143,16 @@
             "coordinates": [
                 -363,
                 -124
-            ]
+            ],
+            "height": 28.76
         },
         {
             "name": "Southern Road",
             "coordinates": [
                 -300,
                 420
-            ]
+            ],
+            "height": 11.86
         }
     ],
     "reserve": [
@@ -143,28 +161,32 @@
             "coordinates": [
                 59,
                 -190
-            ]
+            ],
+            "height": -5.26
         },
         {
             "name": "Armored Train",
             "coordinates": [
                 144,
                 -146
-            ]
+            ],
+            "height": -3.92
         },
         {
             "name": "Scav Lands (Co-Op)",
             "coordinates": [
                 -127,
                 -144
-            ]
+            ],
+            "height": -3.28
         },
         {
             "name": "Sewer Manhole",
             "coordinates": [
                 39,
                 74
-            ]
+            ],
+            "height": -5.12
         }
     ],
     "shoreline": [
@@ -173,14 +195,16 @@
             "coordinates": [
                 -730,
                 -256
-            ]
+            ],
+            "height": -26
         },
         {
             "name": "Road to Customs",
             "coordinates": [
                 -860,
                 0
-            ]
+            ],
+            "height": -42.07
         }
     ],
     "streets": [
@@ -189,7 +213,9 @@
             "coordinates": [
                 -115,
                 62
-            ]
+            ],
+            "floor": "-1",
+            "height": -2.05
         }
     ],
     "terminal": [],
@@ -199,21 +225,24 @@
             "coordinates": [
                 93,
                 -844
-            ]
+            ],
+            "height": 16.57
         },
         {
             "name": "UN Roadblock",
             "coordinates": [
                 -540,
                 285
-            ]
+            ],
+            "height": 1.68
         },
         {
             "name": "Outskirts",
             "coordinates": [
                 350,
                 358
-            ]
+            ],
+            "height": -9.15
         }
     ]
 }
