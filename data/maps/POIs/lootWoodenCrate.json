@@ -3600,5 +3600,77 @@
                                       ],
                       "name":  "woodencrate"
                   }
-              ]
+              ],
+    "labyrinth":  [
+                      {
+                          "coordinates":  [
+                                              -41.6760025,
+                                              67.68054
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              0.570995569,
+                                              -36.31155
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -40.92447,
+                                              -18.637764
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              31.62504,
+                                              32.1780357
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              34.3222351,
+                                              19.8588047
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -15.4801331,
+                                              8.050238
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              15.7678661,
+                                              -4.323763
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -12.6104507,
+                                              31.711998
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              -2.205998,
+                                              55.6995468
+                                          ],
+                          "name":  "woodencrate"
+                      },
+                      {
+                          "coordinates":  [
+                                              2.368,
+                                              -4.200548
+                                          ],
+                          "name":  "woodencrate"
+                      }
+                  ]
 }

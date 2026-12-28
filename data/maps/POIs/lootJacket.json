@@ -2006,5 +2006,21 @@
                                       ],
                       "name":  "jacket"
                   }
-              ]
+              ],
+    "labyrinth":  [
+                      {
+                          "coordinates":  [
+                                              -29.3779755,
+                                              55.705658
+                                          ],
+                          "name":  "jacket"
+                      },
+                      {
+                          "coordinates":  [
+                                              25.615,
+                                              59.992
+                                          ],
+                          "name":  "jacket"
+                      }
+                  ]
 }

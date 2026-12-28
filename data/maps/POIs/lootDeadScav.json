@@ -1234,5 +1234,63 @@
                                       ],
                       "name":  "deadscav"
                   }
-              ]
+              ],
+    "labyrinth":  [
+                      {
+                          "coordinates":  [
+                                              -3.605656,
+                                              -32.3350754
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              -50.513,
+                                              -13.362999
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              -29.483,
+                                              28.098
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              12.9360008,
+                                              34.859
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              18.793,
+                                              26.241
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              -27.103,
+                                              43.133
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              12.6610012,
+                                              12.373
+                                          ],
+                          "name":  "deadscav"
+                      },
+                      {
+                          "coordinates":  [
+                                              -5.814,
+                                              16.981
+                                          ],
+                          "name":  "deadscav"
+                      }
+                  ]
 }

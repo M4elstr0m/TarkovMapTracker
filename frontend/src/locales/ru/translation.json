@@ -86,6 +86,8 @@
     "extractShared": "ОБЩАЯ",
     "extractTransit": "ПЕРЕХОД",
     "spawnPmc": "PMC",
+    "spawnSniper": "СНАЙПЕР",
+    "locationName": "НАЗВАНИЯ МЕСТ",
     "lootBankCashRegister": "БАНКОВСКИЙ КАССОВЫЙ АППАРАТ",
     "lootBankSafe": "БАНКОВСКИЙ СЕЙФ",
     "lootBuriedBarrelCache": "ЗАКОПАННАЯ БОЧКА",
@@ -128,16 +130,13 @@
       "customs": {
         "ZB-1011": "ZB-1011",
         "ZB-1012": "ZB-1012",
-        "Old Gas Station": "Старая заправка",
         "ZB-013": "ZB-013",
         "Dorms V-Ex": "В-Эвак Общежития",
-        "RUAF Roadblock": "Блокпост ФВС",
         "Smugglers' Boat": "Лодка контрабандистов",
         "Trailer Park": "Трейлерный парк",
         "Railroad Passage (Flare)": "Железнодорожный переход (Фальшфейер)"
       },
       "factory": {
-        "Gate 3": "Ворота 3",
         "Cellars": "Подвалы",
         "Smugglers' Passage": "Проход контрабандистов",
         "Courtyard Gate": "Ворота двора",
@@ -165,9 +164,7 @@
         "Ariadne's Path": "Путь Ариадны"
       },
       "lighthouse": {
-        "Southern Road": "Южная дорога",
         "Mountain Pass": "Горный перевал",
-        "Path to Shoreline": "Путь на Берег",
         "Passage by the Lake": "Проход у озера",
         "Road to Military Base V-Ex": "В-Эвак Дорога к военной базе",
         "Northern Checkpoint": "Северный блокпост"
@@ -184,7 +181,6 @@
         "Climber's Trail": "Тропа скалолаза",
         "Mountain Bunker": "Горный бункер",
         "Road to North V-Ex": "В-Эвак Северная дорога",
-        "Road to Customs": "Дорога на Таможню",
         "Railway Bridge": "Железнодорожный мост"
       },
       "streets": {
@@ -221,23 +217,18 @@
         "Railroad to Port": "Железная дорога к порту",
         "Trailer Park Workers' Shack": "Хижина рабочих трейлерного парка",
         "Railroad to Tarkov": "Железная дорога на Тарков",
-        "RUAF Roadblock": "Блокпост ФВС",
         "Warehouse 17": "Склад 17",
         "Factory Shacks": "Заводские хижины",
         "Warehouse 4": "Склад 4",
-        "Old Gas Station Gate": "Ворота старой заправки",
         "Factory Far Corner": "Дальний угол завода",
         "Administration Gate": "Ворота администрации",
         "Scav Checkpoint": "Блокпост Дикарей"
       },
       "factory": {
-        "Gate 3": "Ворота 3",
         "Camera Bunker Door": "Дверь бункера с камерами",
         "Office Window": "Окно офиса"
       },
       "lighthouse": {
-        "Path to Shoreline": "Путь на Берег",
-        "Southern Road Landslide": "Оползень южной дороги",
         "Hideout Under the Landing Stage": "Укрытие под причалом",
         "Scav Hideout at the Grotto": "Укрытие Дикарей в гроте",
         "Industrial Zone Gates": "Ворота промзоны"
@@ -249,7 +240,6 @@
         "Checkpoint Fence": "Забор КПП"
       },
       "shoreline": {
-        "Road to Customs": "Дорога на Таможню",
         "Lighthouse": "Маяк",
         "Ruined Road": "Разрушенная дорога",
         "East Wing Gym Entrance": "Вход в спортзал восточного крыла",
@@ -277,7 +267,9 @@
     "extractShared": {
       "customs": {
         "Crossroads": "Перекрёсток",
-        "Boiler Room Basement (Co-Op)": "Подвал котельной (Кооп)"
+        "Boiler Room Basement (Co-Op)": "Подвал котельной (Кооп)",
+        "RUAF Roadblock": "Блокпост ФВС",
+        "Old Gas Station": "Старая заправка"
       },
       "groundzero": {
         "Emercom Checkpoint": "Блокпост МЧС",
@@ -296,7 +288,9 @@
       },
       "lighthouse": {
         "Armored Train": "Бронепоезд",
-        "Side Tunnel (Co-Op)": "Боковой тоннель (Кооп)"
+        "Side Tunnel (Co-Op)": "Боковой тоннель (Кооп)",
+        "Path to Shoreline": "Путь на Берег",
+        "Southern Road": "Южная дорога"
       },
       "reserve": {
         "Bunker Hermetic Door": "Гермодверь бункера",
@@ -305,7 +299,8 @@
         "Sewer Manhole": "Канализационный люк"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Тропа контрабандистов (Кооп)"
+        "Smugglers' Path (Co-Op)": "Тропа контрабандистов (Кооп)",
+        "Road to Customs": "Дорога на Таможню"
       },
       "streets": {
         "Pinewood Basement (Co-Op)": "Подвал Пайнвуд (Кооп)"
@@ -314,6 +309,9 @@
         "Friendship Bridge (Co-Op)": "Мост Дружбы (Кооп)",
         "UN Roadblock": "Блокпост ООН",
         "Outskirts": "Окраина"
+      },
+      "factory": {
+        "Gate 3": "Ворота 3"
       }
     },
     "extractTransit": {
@@ -341,7 +339,8 @@
       "lighthouse": {
         "Transit to Shoreline": "Переход - Берег",
         "Transit to Reserve": "Переход - Резерв",
-        "Transit to Woods": "Переход - Лес"
+        "Transit to Woods": "Переход - Лес",
+        "Transit to Icebreaker": "Переход - Ледокол"
       },
       "reserve": {
         "Transit to Customs": "Переход - Таможня",
@@ -350,7 +349,8 @@
       },
       "shoreline": {
         "Transit to Lighthouse": "Переход - Маяк",
-        "Transit to Terminal": "Переход - Терминал"
+        "Transit to Terminal": "Переход - Терминал",
+        "Transit to Icebreaker": "Переход - Ледокол"
       },
       "streets": {
         "Transit to Ground Zero": "Переход - Эпицентр",

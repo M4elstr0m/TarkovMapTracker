@@ -1397,5 +1397,28 @@
                                       ],
                       "name":  "grenadebox"
                   }
-              ]
+              ],
+    "labyrinth":  [
+                      {
+                          "coordinates":  [
+                                              -29.5255222,
+                                              64.9401245
+                                          ],
+                          "name":  "grenadebox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -4.24128532,
+                                              36.20605
+                                          ],
+                          "name":  "grenadebox"
+                      },
+                      {
+                          "coordinates":  [
+                                              8.994999,
+                                              47.0436478
+                                          ],
+                          "name":  "grenadebox"
+                      }
+                  ]
 }

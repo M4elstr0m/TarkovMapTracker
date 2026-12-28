@@ -140,7 +140,8 @@ type Config struct {
 	MapDisplayFilter_POI_ExtractScav    bool `json:"mapdisplayfilter_poi_extractScav"`
 	MapDisplayFilter_POI_ExtractTransit bool `json:"mapdisplayfilter_poi_extractTransit"`
 
-	MapDisplayFilter_POI_SpawnPmc bool `json:"mapdisplayfilter_poi_spawnPmc"`
+	MapDisplayFilter_POI_SpawnPmc    bool `json:"mapdisplayfilter_poi_spawnPmc"`
+	MapDisplayFilter_POI_SpawnSniper bool `json:"mapdisplayfilter_poi_spawnSniper"`
 
 	MapDisplayFilter_POI_LootBankCashRegister     bool `json:"mapdisplayfilter_poi_lootBankCashRegister"`
 	MapDisplayFilter_POI_LootBankSafe             bool `json:"mapdisplayfilter_poi_lootBankSafe"`
@@ -172,6 +173,8 @@ type Config struct {
 
 	MapDisplayFilter_POI_BtrStop bool `json:"mapdisplayfilter_poi_btrStop"`
 
+	MapDisplayFilter_POI_LocationName bool `json:"mapdisplayfilter_poi_locationName"`
+
 	MapDisplayFilter_POI_Custom bool `json:"mapdisplayfilter_poi_custom"`
 }
 
@@ -186,7 +189,8 @@ func (cfg *Config) GenerateCurrentMapDisplayFiltersDict() map[string]*bool {
 		"mapdisplayfilter_poi_extractScav":    &cfg.MapDisplayFilter_POI_ExtractScav,
 		"mapdisplayfilter_poi_extractTransit": &cfg.MapDisplayFilter_POI_ExtractTransit,
 
-		"mapdisplayfilter_poi_spawnPmc": &cfg.MapDisplayFilter_POI_SpawnPmc,
+		"mapdisplayfilter_poi_spawnPmc":    &cfg.MapDisplayFilter_POI_SpawnPmc,
+		"mapdisplayfilter_poi_spawnSniper": &cfg.MapDisplayFilter_POI_SpawnSniper,
 
 		"mapdisplayfilter_poi_lootBankCashRegister":     &cfg.MapDisplayFilter_POI_LootBankCashRegister,
 		"mapdisplayfilter_poi_lootBankSafe":             &cfg.MapDisplayFilter_POI_LootBankSafe,
@@ -217,6 +221,8 @@ func (cfg *Config) GenerateCurrentMapDisplayFiltersDict() map[string]*bool {
 		"mapdisplayfilter_poi_lootWoodenCrate":          &cfg.MapDisplayFilter_POI_LootWoodenCrate,
 
 		"mapdisplayfilter_poi_btrStop": &cfg.MapDisplayFilter_POI_BtrStop,
+
+		"mapdisplayfilter_poi_locationName": &cfg.MapDisplayFilter_POI_LocationName,
 
 		"mapdisplayfilter_poi_custom": &cfg.MapDisplayFilter_POI_Custom,
 	}
@@ -309,6 +315,11 @@ func (cfg *Config) Load() error {
 		*cfg = Default() // reset cfg
 
 		return cfg.Save()
+	}
+
+	// filters missing from an older config file keep their default, so new POIs show up
+	for _, filter := range cfg.GenerateCurrentMapDisplayFiltersDict() {
+		*filter = DefaultOptMapDisplayFilter
 	}
 
 	err = json.Unmarshal(data, &cfg)

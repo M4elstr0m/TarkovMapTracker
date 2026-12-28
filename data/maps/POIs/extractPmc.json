@@ -15,13 +15,6 @@
             ]
         },
         {
-            "name": "Old Gas Station",
-            "coordinates": [
-                310,
-                -175
-            ]
-        },
-        {
             "name": "ZB-013",
             "coordinates": [
                 200,
@@ -33,13 +26,6 @@
             "coordinates": [
                 180,
                 210
-            ]
-        },
-        {
-            "name": "RUAF Roadblock",
-            "coordinates": [
-                -10,
-                -140
             ]
         },
         {
@@ -65,13 +51,6 @@
         }
     ],
     "factory": [
-        {
-            "name": "Gate 3",
-            "coordinates": [
-                59,
-                62
-            ]
-        },
         {
             "name": "Cellars",
             "coordinates": [
@@ -202,24 +181,10 @@
     ],
     "lighthouse": [
         {
-            "name": "Southern Road",
-            "coordinates": [
-                -300,
-                420
-            ]
-        },
-        {
             "name": "Mountain Pass",
             "coordinates": [
                 -176,
                 -9
-            ]
-        },
-        {
-            "name": "Path to Shoreline",
-            "coordinates": [
-                -363,
-                -124
             ]
         },
         {
@@ -308,13 +273,6 @@
             "coordinates": [
                 -545,
                 -385
-            ]
-        },
-        {
-            "name": "Road to Customs",
-            "coordinates": [
-                -860,
-                0
             ]
         },
         {

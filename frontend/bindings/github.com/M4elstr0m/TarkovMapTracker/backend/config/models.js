@@ -154,6 +154,13 @@ export class Config {
              */
             this["mapdisplayfilter_poi_spawnPmc"] = false;
         }
+        if (!("mapdisplayfilter_poi_spawnSniper" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_poi_spawnSniper"] = false;
+        }
         if (!("mapdisplayfilter_poi_lootBankCashRegister" in $$source)) {
             /**
              * @member
@@ -349,6 +356,13 @@ export class Config {
              * @type {boolean}
              */
             this["mapdisplayfilter_poi_btrStop"] = false;
+        }
+        if (!("mapdisplayfilter_poi_locationName" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_poi_locationName"] = false;
         }
         if (!("mapdisplayfilter_poi_custom" in $$source)) {
             /**

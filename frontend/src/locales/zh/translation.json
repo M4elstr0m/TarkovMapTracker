@@ -86,6 +86,8 @@
     "extractShared": "共用",
     "extractTransit": "中转",
     "spawnPmc": "PMC",
+    "spawnSniper": "狙击手",
+    "locationName": "地点名称",
     "lootBankCashRegister": "银行收银机",
     "lootBankSafe": "银行保险箱",
     "lootBuriedBarrelCache": "埋藏木桶",
@@ -128,16 +130,13 @@
       "customs": {
         "ZB-1011": "ZB-1011",
         "ZB-1012": "ZB-1012",
-        "Old Gas Station": "老加油站",
         "ZB-013": "ZB-013",
         "Dorms V-Ex": "宿舍车辆撤离点",
-        "RUAF Roadblock": "联邦军路障",
         "Smugglers' Boat": "走私者之船",
         "Trailer Park": "拖车公园",
         "Railroad Passage (Flare)": "铁路通道（信号弹）"
       },
       "factory": {
-        "Gate 3": "3号大门",
         "Cellars": "地窖",
         "Smugglers' Passage": "走私者通道",
         "Courtyard Gate": "庭院大门",
@@ -165,9 +164,7 @@
         "Ariadne's Path": "阿里阿德涅之路"
       },
       "lighthouse": {
-        "Southern Road": "南部道路",
         "Mountain Pass": "山口",
-        "Path to Shoreline": "通往海岸线之路",
         "Passage by the Lake": "湖边通道",
         "Road to Military Base V-Ex": "通往军事基地车辆撤离点",
         "Northern Checkpoint": "北部检查站"
@@ -184,7 +181,6 @@
         "Climber's Trail": "攀登者小径",
         "Mountain Bunker": "山地掩体",
         "Road to North V-Ex": "北部道路车辆撤离点",
-        "Road to Customs": "通往海关之路",
         "Railway Bridge": "铁路桥"
       },
       "streets": {
@@ -221,23 +217,18 @@
         "Railroad to Port": "通往港口铁路",
         "Trailer Park Workers' Shack": "拖车公园工人小屋",
         "Railroad to Tarkov": "通往塔科夫铁路",
-        "RUAF Roadblock": "联邦军路障",
         "Warehouse 17": "17号仓库",
         "Factory Shacks": "工厂棚屋",
         "Warehouse 4": "4号仓库",
-        "Old Gas Station Gate": "老加油站大门",
         "Factory Far Corner": "工厂远角",
         "Administration Gate": "行政楼大门",
         "Scav Checkpoint": "清道夫检查站"
       },
       "factory": {
-        "Gate 3": "3号大门",
         "Camera Bunker Door": "监控地堡门",
         "Office Window": "办公室窗户"
       },
       "lighthouse": {
-        "Path to Shoreline": "通往海岸线之路",
-        "Southern Road Landslide": "南部道路山体滑坡处",
         "Hideout Under the Landing Stage": "栈桥下藏身处",
         "Scav Hideout at the Grotto": "洞穴清道夫藏身处",
         "Industrial Zone Gates": "工业区大门"
@@ -249,7 +240,6 @@
         "Checkpoint Fence": "检查站围栏"
       },
       "shoreline": {
-        "Road to Customs": "通往海关之路",
         "Lighthouse": "灯塔",
         "Ruined Road": "废弃道路",
         "East Wing Gym Entrance": "东翼健身房入口",
@@ -277,7 +267,9 @@
     "extractShared": {
       "customs": {
         "Crossroads": "十字路口",
-        "Boiler Room Basement (Co-Op)": "锅炉房地下室（合作）"
+        "Boiler Room Basement (Co-Op)": "锅炉房地下室（合作）",
+        "RUAF Roadblock": "联邦军路障",
+        "Old Gas Station": "老加油站"
       },
       "groundzero": {
         "Emercom Checkpoint": "紧急情况部检查站",
@@ -296,7 +288,9 @@
       },
       "lighthouse": {
         "Armored Train": "装甲列车",
-        "Side Tunnel (Co-Op)": "侧隧道（合作）"
+        "Side Tunnel (Co-Op)": "侧隧道（合作）",
+        "Path to Shoreline": "通往海岸线之路",
+        "Southern Road": "南部道路"
       },
       "reserve": {
         "Bunker Hermetic Door": "地堡密封门",
@@ -305,7 +299,8 @@
         "Sewer Manhole": "下水道井盖"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "走私者小径（合作）"
+        "Smugglers' Path (Co-Op)": "走私者小径（合作）",
+        "Road to Customs": "通往海关之路"
       },
       "streets": {
         "Pinewood Basement (Co-Op)": "松木大厦地下室（合作）"
@@ -314,6 +309,9 @@
         "Friendship Bridge (Co-Op)": "友谊桥（合作）",
         "UN Roadblock": "联合国路障",
         "Outskirts": "郊区"
+      },
+      "factory": {
+        "Gate 3": "3号大门"
       }
     },
     "extractTransit": {
@@ -341,7 +339,8 @@
       "lighthouse": {
         "Transit to Shoreline": "中转 - 前往海岸线",
         "Transit to Reserve": "中转 - 前往储备站",
-        "Transit to Woods": "中转 - 前往森林"
+        "Transit to Woods": "中转 - 前往森林",
+        "Transit to Icebreaker": "中转 - 前往破冰船"
       },
       "reserve": {
         "Transit to Customs": "中转 - 前往海关",
@@ -350,7 +349,8 @@
       },
       "shoreline": {
         "Transit to Lighthouse": "中转 - 前往灯塔",
-        "Transit to Terminal": "中转 - 前往码头"
+        "Transit to Terminal": "中转 - 前往码头",
+        "Transit to Icebreaker": "中转 - 前往破冰船"
       },
       "streets": {
         "Transit to Ground Zero": "中转 - 前往中心区",

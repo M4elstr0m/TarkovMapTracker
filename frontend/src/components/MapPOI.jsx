@@ -11,6 +11,7 @@
 import { memo } from "react";
 import { useTranslation } from "react-i18next";
 import GlowIcon from "@components/common/GlowIcon";
+import { useViewportCulling } from "@/hooks/useViewportCulling";
 import { indexByFileName } from "@/utils/assets";
 import {
   COUNTER_MAP_ROTATION,
@@ -40,6 +41,7 @@ const DEFAULT_EXTRACT_COLOR = "#01E599"; // Default Green
 
 function MapPOI({ poi, mapName, onSelectCustomPOI }) {
   const { t } = useTranslation();
+  const containerRef = useViewportCulling();
 
   if (!(poi.type in POI_ASSETS)) {
     return null;
@@ -85,23 +87,36 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
     // bottom: '80%', // Position it exactly above the top of the container
     left: "50%",
     transform: "translateX(-50%)", // Center text horizontally relative to icon
+    zIndex: 1,
     // marginBottom: `${gap}px`, // Gap between name and icon
 
     fontSize: `${POI_BASE_SIZE * (isSecondaryLabel ? 0.23 : 0.3)}px`,
     fontWeight: "bold",
-    WebkitTextStroke: `${unscaled(isSecondaryLabel ? "0.01px" : "0.05px")} black`,
-    color: isSecondaryLabel ? "#FFFFFF" : color,
-    textShadow: `${unscaled("1px")} ${unscaled("1px")} ${unscaled(isSecondaryLabel ? "1px" : "2px")} black`,
+    WebkitTextStroke: isExtract
+      ? "0.4em white"
+      : `${unscaled(isSecondaryLabel ? "0.01px" : "0.05px")} black`,
+    strokeLinejoin: "round",
+    paintOrder: "stroke fill",
+    color: isExtract
+      ? `color-mix(in srgb, ${color} 70%, black)`
+      : isSecondaryLabel
+        ? "#FFFFFF"
+        : color,
+    textShadow: isExtract
+      ? "none"
+      : `${unscaled("1px")} ${unscaled("1px")} ${unscaled(isSecondaryLabel ? "1px" : "2px")} black`,
     whiteSpace: "nowrap",
 
     pointerEvents: "none",
   };
 
   return (
-    <span style={containerStyle}>
-      <span style={captionStyle} className="uppercase">
-        {hasCaption ? displayName : null}
-      </span>
+    <span ref={containerRef} style={containerStyle}>
+      {hasCaption && (
+        <span style={captionStyle} className="uppercase">
+          {displayName}
+        </span>
+      )}
       <span
         onClick={() => {
           if (isCustom) onSelectCustomPOI(poi.name);

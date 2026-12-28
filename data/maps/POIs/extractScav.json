@@ -57,13 +57,6 @@
             ]
         },
         {
-            "name": "RUAF Roadblock",
-            "coordinates": [
-                -9,
-                -139
-            ]
-        },
-        {
             "name": "Warehouse 17",
             "coordinates": [
                 51,
@@ -82,13 +75,6 @@
             "coordinates": [
                 342,
                 -26
-            ]
-        },
-        {
-            "name": "Old Gas Station Gate",
-            "coordinates": [
-                301,
-                -199
             ]
         },
         {
@@ -115,13 +101,6 @@
     ],
     "factory": [
         {
-            "name": "Gate 3",
-            "coordinates": [
-                59,
-                61
-            ]
-        },
-        {
             "name": "Camera Bunker Door",
             "coordinates": [
                 -16,
@@ -140,20 +119,6 @@
     "interchange": [],
     "labs": [],
     "lighthouse": [
-        {
-            "name": "Path to Shoreline",
-            "coordinates": [
-                -364,
-                -121
-            ]
-        },
-        {
-            "name": "Southern Road Landslide",
-            "coordinates": [
-                -281,
-                421
-            ]
-        },
         {
             "name": "Hideout Under the Landing Stage",
             "coordinates": [
@@ -207,13 +172,6 @@
         }
     ],
     "shoreline": [
-        {
-            "name": "Road to Customs",
-            "coordinates": [
-                -859,
-                0
-            ]
-        },
         {
             "name": "Lighthouse",
             "coordinates": [

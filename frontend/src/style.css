@@ -36,6 +36,10 @@ body {
   initial-value: 0deg;
 }
 
+.poi-culled > * {
+    display: none;
+}
+
 .map-marker {
   scale: var(--marker-scale);
   transition: --marker-scale 200ms ease-out;

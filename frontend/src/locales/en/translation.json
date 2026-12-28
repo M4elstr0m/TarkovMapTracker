@@ -86,6 +86,8 @@
     "extractShared": "SHARED",
     "extractTransit": "TRANSIT",
     "spawnPmc": "PMC",
+    "spawnSniper": "SNIPER",
+    "locationName": "LOCATION NAMES",
     "lootBankCashRegister": "BANK CASH REGISTER",
     "lootBankSafe": "BANK SAFE",
     "lootBuriedBarrelCache": "BURIED BARREL",
@@ -128,16 +130,13 @@
       "customs": {
         "ZB-1011": "ZB-1011",
         "ZB-1012": "ZB-1012",
-        "Old Gas Station": "Old Gas Station",
         "ZB-013": "ZB-013",
         "Dorms V-Ex": "Dorms V-Ex",
-        "RUAF Roadblock": "RUAF Roadblock",
         "Smugglers' Boat": "Smugglers' Boat",
         "Trailer Park": "Trailer Park",
         "Railroad Passage (Flare)": "Railroad Passage (Flare)"
       },
       "factory": {
-        "Gate 3": "Gate 3",
         "Cellars": "Cellars",
         "Smugglers' Passage": "Smugglers' Passage",
         "Courtyard Gate": "Courtyard Gate",
@@ -165,9 +164,7 @@
         "Ariadne's Path": "Ariadne's Path"
       },
       "lighthouse": {
-        "Southern Road": "Southern Road",
         "Mountain Pass": "Mountain Pass",
-        "Path to Shoreline": "Path to Shoreline",
         "Passage by the Lake": "Passage by the Lake",
         "Road to Military Base V-Ex": "Road to Military Base V-Ex",
         "Northern Checkpoint": "Northern Checkpoint"
@@ -184,7 +181,6 @@
         "Climber's Trail": "Climber's Trail",
         "Mountain Bunker": "Mountain Bunker",
         "Road to North V-Ex": "Road to North V-Ex",
-        "Road to Customs": "Road to Customs",
         "Railway Bridge": "Railway Bridge"
       },
       "streets": {
@@ -221,23 +217,18 @@
         "Railroad to Port": "Railroad to Port",
         "Trailer Park Workers' Shack": "Trailer Park Workers' Shack",
         "Railroad to Tarkov": "Railroad to Tarkov",
-        "RUAF Roadblock": "RUAF Roadblock",
         "Warehouse 17": "Warehouse 17",
         "Factory Shacks": "Factory Shacks",
         "Warehouse 4": "Warehouse 4",
-        "Old Gas Station Gate": "Old Gas Station Gate",
         "Factory Far Corner": "Factory Far Corner",
         "Administration Gate": "Administration Gate",
         "Scav Checkpoint": "Scav Checkpoint"
       },
       "factory": {
-        "Gate 3": "Gate 3",
         "Camera Bunker Door": "Camera Bunker Door",
         "Office Window": "Office Window"
       },
       "lighthouse": {
-        "Path to Shoreline": "Path to Shoreline",
-        "Southern Road Landslide": "Southern Road Landslide",
         "Hideout Under the Landing Stage": "Hideout Under the Landing Stage",
         "Scav Hideout at the Grotto": "Scav Hideout at the Grotto",
         "Industrial Zone Gates": "Industrial Zone Gates"
@@ -249,7 +240,6 @@
         "Checkpoint Fence": "Checkpoint Fence"
       },
       "shoreline": {
-        "Road to Customs": "Road to Customs",
         "Lighthouse": "Lighthouse",
         "Ruined Road": "Ruined Road",
         "East Wing Gym Entrance": "East Wing Gym Entrance",
@@ -277,7 +267,9 @@
     "extractShared": {
       "customs": {
         "Crossroads": "Crossroads",
-        "Boiler Room Basement (Co-Op)": "Boiler Room Basement (Co-Op)"
+        "Boiler Room Basement (Co-Op)": "Boiler Room Basement (Co-Op)",
+        "RUAF Roadblock": "RUAF Roadblock",
+        "Old Gas Station": "Old Gas Station"
       },
       "groundzero": {
         "Emercom Checkpoint": "Emercom Checkpoint",
@@ -296,7 +288,9 @@
       },
       "lighthouse": {
         "Armored Train": "Armored Train",
-        "Side Tunnel (Co-Op)": "Side Tunnel (Co-Op)"
+        "Side Tunnel (Co-Op)": "Side Tunnel (Co-Op)",
+        "Path to Shoreline": "Path to Shoreline",
+        "Southern Road": "Southern Road"
       },
       "reserve": {
         "Bunker Hermetic Door": "Bunker Hermetic Door",
@@ -305,7 +299,8 @@
         "Sewer Manhole": "Sewer Manhole"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Smugglers' Path (Co-Op)"
+        "Smugglers' Path (Co-Op)": "Smugglers' Path (Co-Op)",
+        "Road to Customs": "Road to Customs"
       },
       "streets": {
         "Pinewood Basement (Co-Op)": "Pinewood Basement (Co-Op)"
@@ -314,6 +309,9 @@
         "Friendship Bridge (Co-Op)": "Friendship Bridge (Co-Op)",
         "UN Roadblock": "UN Roadblock",
         "Outskirts": "Outskirts"
+      },
+      "factory": {
+        "Gate 3": "Gate 3"
       }
     },
     "extractTransit": {
@@ -341,7 +339,8 @@
       "lighthouse": {
         "Transit to Shoreline": "Transit to Shoreline",
         "Transit to Reserve": "Transit to Reserve",
-        "Transit to Woods": "Transit to Woods"
+        "Transit to Woods": "Transit to Woods",
+        "Transit to Icebreaker": "Transit to Icebreaker"
       },
       "reserve": {
         "Transit to Customs": "Transit to Customs",
@@ -350,7 +349,8 @@
       },
       "shoreline": {
         "Transit to Lighthouse": "Transit to Lighthouse",
-        "Transit to Terminal": "Transit to Terminal"
+        "Transit to Terminal": "Transit to Terminal",
+        "Transit to Icebreaker": "Transit to Icebreaker"
       },
       "streets": {
         "Transit to Ground Zero": "Transit to Ground Zero",

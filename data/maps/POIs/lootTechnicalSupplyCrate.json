@@ -572,5 +572,42 @@
                                               ],
                               "name":  "technicalsupplycrate"
                           }
-                      ]
+                      ],
+    "labyrinth":  [
+                  {
+                      "coordinates":  [
+                                          14.9629993,
+                                          64.89
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          36.67741,
+                                          56.54196
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -0.0290000439,
+                                          43.322
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -24.712,
+                                          50.6030045
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  },
+                  {
+                      "coordinates":  [
+                                          -22.33,
+                                          22.677002
+                                      ],
+                      "name":  "technicalsupplycrate"
+                  }
+              ]
 }

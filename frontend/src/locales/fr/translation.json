@@ -86,6 +86,8 @@
     "extractShared": "PARTAGÉE",
     "extractTransit": "TRANSIT",
     "spawnPmc": "PMC",
+    "spawnSniper": "SNIPER",
+    "locationName": "NOMS DE LIEUX",
     "lootBankCashRegister": "CAISSE DE BANQUE",
     "lootBankSafe": "COFFRE DE BANQUE",
     "lootBuriedBarrelCache": "BARIL ENTERRÉ",
@@ -128,16 +130,13 @@
       "customs": {
         "ZB-1011": "ZB-1011",
         "ZB-1012": "ZB-1012",
-        "Old Gas Station": "Ancienne Station-Service",
         "ZB-013": "ZB-013",
         "Dorms V-Ex": "V-Ex Dortoirs",
-        "RUAF Roadblock": "Barrage RUAF",
         "Smugglers' Boat": "Bateau des Contrebandiers",
         "Trailer Park": "Parc à remorques",
         "Railroad Passage (Flare)": "Passage Ferroviaire (Fusée)"
       },
       "factory": {
-        "Gate 3": "Portail 3",
         "Cellars": "Caves",
         "Smugglers' Passage": "Passage des Contrebandiers",
         "Courtyard Gate": "Portail de la Cour",
@@ -165,9 +164,7 @@
         "Ariadne's Path": "Le Chemin d'Ariane"
       },
       "lighthouse": {
-        "Southern Road": "Route du Sud",
         "Mountain Pass": "Col de Montagne",
-        "Path to Shoreline": "Chemin vers Shoreline",
         "Passage by the Lake": "Passage près du Lac",
         "Road to Military Base V-Ex": "V-Ex Route vers la Base Militaire",
         "Northern Checkpoint": "Poste de Contrôle Nord"
@@ -184,7 +181,6 @@
         "Climber's Trail": "Sentier des Grimpeurs",
         "Mountain Bunker": "Bunker de Montagne",
         "Road to North V-Ex": "V-Ex Route du Nord",
-        "Road to Customs": "Route vers Douanes",
         "Railway Bridge": "Pont Ferroviaire"
       },
       "streets": {
@@ -221,23 +217,18 @@
         "Railroad to Port": "Voie Ferrée vers le Port",
         "Trailer Park Workers' Shack": "Cabane des Ouvriers du Camp de Caravanes",
         "Railroad to Tarkov": "Voie Ferrée vers Tarkov",
-        "RUAF Roadblock": "Barrage RUAF",
         "Warehouse 17": "Entrepôt 17",
         "Factory Shacks": "Cabanes de l'Usine",
         "Warehouse 4": "Entrepôt 4",
-        "Old Gas Station Gate": "Portail de l'Ancienne Station-Service",
         "Factory Far Corner": "Coin Éloigné de l'Usine",
         "Administration Gate": "Portail de l'Administration",
         "Scav Checkpoint": "Poste de Contrôle Scav"
       },
       "factory": {
-        "Gate 3": "Portail 3",
         "Camera Bunker Door": "Porte du Bunker des Caméras",
         "Office Window": "Fenêtre du Bureau"
       },
       "lighthouse": {
-        "Path to Shoreline": "Chemin vers Shoreline",
-        "Southern Road Landslide": "Éboulement de la Route du Sud",
         "Hideout Under the Landing Stage": "Cachette Sous le Ponton",
         "Scav Hideout at the Grotto": "Cachette Scav de la Grotte",
         "Industrial Zone Gates": "Portails de la Zone Industrielle"
@@ -249,7 +240,6 @@
         "Checkpoint Fence": "Clôture du Poste de Contrôle"
       },
       "shoreline": {
-        "Road to Customs": "Route vers Customs",
         "Lighthouse": "Lighthouse",
         "Ruined Road": "Route en Ruine",
         "East Wing Gym Entrance": "Entrée de la Salle de Sport Aile Est",
@@ -277,7 +267,9 @@
     "extractShared": {
       "customs": {
         "Crossroads": "Carrefour",
-        "Boiler Room Basement (Co-Op)": "Sous-sol de la Chaufferie (Coop)"
+        "Boiler Room Basement (Co-Op)": "Sous-sol de la Chaufferie (Coop)",
+        "RUAF Roadblock": "Barrage RUAF",
+        "Old Gas Station": "Ancienne Station-Service"
       },
       "groundzero": {
         "Emercom Checkpoint": "Poste de Contrôle Emercom",
@@ -296,7 +288,9 @@
       },
       "lighthouse": {
         "Armored Train": "Train Blindé",
-        "Side Tunnel (Co-Op)": "Tunnel Latéral (Coop)"
+        "Side Tunnel (Co-Op)": "Tunnel Latéral (Coop)",
+        "Path to Shoreline": "Chemin vers Shoreline",
+        "Southern Road": "Route du Sud"
       },
       "reserve": {
         "Bunker Hermetic Door": "Porte Hermétique du Bunker",
@@ -305,7 +299,8 @@
         "Sewer Manhole": "Trou d'Homme des Égouts"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Chemin des Contrebandiers (Coop)"
+        "Smugglers' Path (Co-Op)": "Chemin des Contrebandiers (Coop)",
+        "Road to Customs": "Route vers Douanes"
       },
       "streets": {
         "Pinewood Basement (Co-Op)": "Sous-sol Pinewood (Coop)"
@@ -314,6 +309,9 @@
         "Friendship Bridge (Co-Op)": "Pont de l'Amitié (Coop)",
         "UN Roadblock": "Barrage de l'ONU",
         "Outskirts": "Périphérie"
+      },
+      "factory": {
+        "Gate 3": "Portail 3"
       }
     },
     "extractTransit": {
@@ -341,7 +339,8 @@
       "lighthouse": {
         "Transit to Shoreline": "Transit vers Littoral",
         "Transit to Reserve": "Transit vers Base militaire",
-        "Transit to Woods": "Transit vers Bois"
+        "Transit to Woods": "Transit vers Bois",
+        "Transit to Icebreaker": "Transit vers Icebreaker"
       },
       "reserve": {
         "Transit to Customs": "Transit vers Douanes",
@@ -350,7 +349,8 @@
       },
       "shoreline": {
         "Transit to Lighthouse": "Transit vers Phare",
-        "Transit to Terminal": "Transit vers Terminal"
+        "Transit to Terminal": "Transit vers Terminal",
+        "Transit to Icebreaker": "Transit vers Icebreaker"
       },
       "streets": {
         "Transit to Ground Zero": "Transit vers Point zéro",

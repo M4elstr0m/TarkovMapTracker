@@ -1,0 +1,173 @@
+{
+    "customs": [
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                581.8,
+                0.9200001
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                107.138275,
+                -47.88827
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                253.800415,
+                -19.4134769
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                476.11853,
+                -71.85715
+            ]
+        }
+    ],
+    "groundzero": [
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                61.6479034,
+                133.8455
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                104.531586,
+                107.521042
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -220.86,
+                189.53
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -153.28,
+                -269.44
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -232.69,
+                192.980011
+            ]
+        }
+    ],
+    "streets": [
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                43.74,
+                -17.0099983
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -166.71,
+                390.43
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -161.81,
+                -4.299999
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -166.03,
+                410.85
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -24.67,
+                228.13
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -132.87,
+                -10.3600006
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -119.24,
+                -12.25
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                89.28,
+                101.34
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                58.61,
+                309.91
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                65.73,
+                -16.0600014
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                -147.78,
+                -7.22999954
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                55.02,
+                297.38
+            ]
+        }
+    ],
+    "terminal": [
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                9.070068,
+                -212.47998
+            ]
+        },
+        {
+            "name": "sniper_spawn",
+            "coordinates": [
+                20.1600342,
+                -211.719971
+            ]
+        }
+    ]
+}

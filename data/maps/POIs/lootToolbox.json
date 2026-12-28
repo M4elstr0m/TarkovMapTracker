@@ -4883,5 +4883,35 @@
                                       ],
                       "name":  "toolbox"
                   }
-              ]
+              ],
+    "labyrinth":  [
+                      {
+                          "coordinates":  [
+                                              -7.731301,
+                                              -32.5366
+                                          ],
+                          "name":  "toolbox"
+                      },
+                      {
+                          "coordinates":  [
+                                              24.22985,
+                                              58.37879
+                                          ],
+                          "name":  "toolbox"
+                      },
+                      {
+                          "coordinates":  [
+                                              -11.1325989,
+                                              27.766
+                                          ],
+                          "name":  "toolbox"
+                      },
+                      {
+                          "coordinates":  [
+                                              23.0566,
+                                              11.311
+                                          ],
+                          "name":  "toolbox"
+                      }
+                  ]
 }

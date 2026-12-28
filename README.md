@@ -216,16 +216,16 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.0.3 - Map view rotation
 - [x] v3.1.0 - The open source update: Linux support, performance and stability fixes
 - [x] v3.1.1 - Clear the location history, GTK4 on Linux, fixes and security updates
+- [x] v3.2.0 - Location names, sniper spawns, updated POIs, accurate positions on Streets, faster zooming
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
-- [ ] More localization (Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38)) & localized README.md files
-- [ ] POI data update & additions: sniper spawns [#40](https://github.com/M4elstr0m/TarkovMapTracker/issues/40), loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32), location names [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
+- [ ] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, Portuguese & localized README.md files
+- [ ] More POIs: loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Tips and Tricks pop-up
 - [ ] Static website on github.io
 - [ ] Tutorial video
 - [ ] Quests panel, with quest item locations [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Coop Team feature (without servers)
 - [ ] Icon size setting, for readable icons on every map [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39)
-- [ ] Better position accuracy on some maps, such as Streets [#40](https://github.com/M4elstr0m/TarkovMapTracker/issues/40)
 - [ ] Option to auto delete screenshots [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37)
 - [ ] Zoom keyboard shortcuts, even when the app is not focused [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Persistent POI markers on the edges of the map [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)

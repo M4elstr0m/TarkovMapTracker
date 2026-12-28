@@ -5,6 +5,7 @@ const MARKER_SCALES = {
   custom: { size: [10, 3], gap: [0.2, 0.1], dropShadow: [3, 0.5] },
   label: { size: [8, 3], gap: [0.6, 0.4] },
   loot: { size: [8, 1], gap: [0.6, 0.4] },
+  location: { size: [9, 2.7] },
 
   // export settings to config.go ??
   self: { size: [28, 3], gap: [2.5, 0.2], dropShadow: [2.5, 0.3] },
@@ -15,7 +16,7 @@ const MARKER_SCALES = {
   "history-path": { stroke: [2, 0.3] },
 };
 
-const POI_VARIANTS = ["extract", "custom", "label", "loot"];
+const POI_VARIANTS = ["extract", "custom", "label", "loot", "location"];
 
 // POIs are laid out at this size and scaled down, because WebKit snaps small
 // layout boxes to whole pixels before the map zoom magnifies them

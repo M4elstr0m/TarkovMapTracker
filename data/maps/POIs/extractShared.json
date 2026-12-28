@@ -13,9 +13,31 @@
                 100,
                 -45
             ]
+        },
+        {
+            "name": "RUAF Roadblock",
+            "coordinates": [
+                -10,
+                -140
+            ]
+        },
+        {
+            "name": "Old Gas Station",
+            "coordinates": [
+                310,
+                -175
+            ]
         }
     ],
-    "factory": [],
+    "factory": [
+        {
+            "name": "Gate 3",
+            "coordinates": [
+                59,
+                62
+            ]
+        }
+    ],
     "groundzero": [
         {
             "name": "Emercom Checkpoint",
@@ -99,6 +121,20 @@
                 -75,
                 -310
             ]
+        },
+        {
+            "name": "Path to Shoreline",
+            "coordinates": [
+                -363,
+                -124
+            ]
+        },
+        {
+            "name": "Southern Road",
+            "coordinates": [
+                -300,
+                420
+            ]
         }
     ],
     "reserve": [
@@ -137,6 +173,13 @@
             "coordinates": [
                 -730,
                 -256
+            ]
+        },
+        {
+            "name": "Road to Customs",
+            "coordinates": [
+                -860,
+                0
             ]
         }
     ],

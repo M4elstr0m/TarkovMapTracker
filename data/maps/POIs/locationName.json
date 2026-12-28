@@ -1,0 +1,1534 @@
+{
+    "streets": [
+        {
+            "name": "Primorsky Ave.",
+            "coordinates": [
+                9,
+                308
+            ]
+        },
+        {
+            "name": "Primorsky Ave.",
+            "coordinates": [
+                9,
+                104
+            ]
+        },
+        {
+            "name": "Primorsky Ave.",
+            "coordinates": [
+                9,
+                -80
+            ]
+        },
+        {
+            "name": "Kilmov St.",
+            "coordinates": [
+                125,
+                10
+            ]
+        },
+        {
+            "name": "Kilmov St.",
+            "coordinates": [
+                -104,
+                28
+            ]
+        },
+        {
+            "name": "Nikitskaya St.",
+            "coordinates": [
+                -125,
+                210
+            ]
+        },
+        {
+            "name": "Verhnyaya St.",
+            "coordinates": [
+                -112,
+                361
+            ]
+        },
+        {
+            "name": "Malevecha St.",
+            "coordinates": [
+                -200,
+                290
+            ]
+        },
+        {
+            "name": "Chekannaya St.",
+            "coordinates": [
+                111,
+                251
+            ]
+        },
+        {
+            "name": "Nizhnyaya St.",
+            "coordinates": [
+                -101,
+                441
+            ]
+        },
+        {
+            "name": "Razvedchikov St.",
+            "coordinates": [
+                174,
+                430
+            ]
+        },
+        {
+            "name": "Zmejskij Alley",
+            "coordinates": [
+                140,
+                150
+            ]
+        },
+        {
+            "name": "Kamchatskaya St.",
+            "coordinates": [
+                232,
+                100
+            ]
+        },
+        {
+            "name": "Kilmov Shopping Mall",
+            "coordinates": [
+                -128,
+                -35
+            ]
+        },
+        {
+            "name": "Beluga",
+            "coordinates": [
+                -45,
+                -52
+            ]
+        },
+        {
+            "name": "Cardinal Apartments",
+            "coordinates": [
+                99,
+                -71
+            ]
+        },
+        {
+            "name": "Construction",
+            "coordinates": [
+                230,
+                295
+            ]
+        },
+        {
+            "name": "Lexos",
+            "coordinates": [
+                66,
+                305
+            ]
+        },
+        {
+            "name": "Sparja Grocery",
+            "coordinates": [
+                140,
+                300
+            ]
+        },
+        {
+            "name": "Cinema",
+            "coordinates": [
+                -175,
+                400
+            ]
+        },
+        {
+            "name": "Shestyorochka",
+            "coordinates": [
+                -218,
+                135
+            ]
+        },
+        {
+            "name": "Pinewood Hotel",
+            "coordinates": [
+                -35,
+                64
+            ]
+        },
+        {
+            "name": "Teppakot / Koener",
+            "coordinates": [
+                65,
+                398
+            ]
+        },
+        {
+            "name": "Concordia",
+            "coordinates": [
+                140,
+                362
+            ]
+        },
+        {
+            "name": "Cardinal Bank",
+            "coordinates": [
+                89,
+                -20
+            ]
+        },
+        {
+            "name": "LERM Expo",
+            "coordinates": [
+                239,
+                -60
+            ]
+        },
+        {
+            "name": "Sparja Express",
+            "coordinates": [
+                -64,
+                166
+            ]
+        },
+        {
+            "name": "Burger Spot",
+            "coordinates": [
+                -30,
+                138
+            ]
+        },
+        {
+            "name": "Post Office",
+            "coordinates": [
+                42,
+                97
+            ]
+        },
+        {
+            "name": "Pharmacy 1",
+            "coordinates": [
+                42,
+                160
+            ]
+        },
+        {
+            "name": "Office",
+            "coordinates": [
+                -173,
+                226
+            ]
+        },
+        {
+            "name": "Corner Restaurant",
+            "coordinates": [
+                -197,
+                340
+            ]
+        },
+        {
+            "name": "Pharmacy 2",
+            "coordinates": [
+                -43,
+                335
+            ]
+        },
+        {
+            "name": "Pharmacy 3",
+            "coordinates": [
+                90,
+                -277
+            ]
+        },
+        {
+            "name": "Tarbank",
+            "coordinates": [
+                67,
+                230
+            ]
+        },
+        {
+            "name": "School",
+            "coordinates": [
+                211,
+                129
+            ]
+        },
+        {
+            "name": "Vet Clinic",
+            "coordinates": [
+                222,
+                173
+            ]
+        },
+        {
+            "name": "Hive",
+            "coordinates": [
+                -212,
+                300
+            ]
+        },
+        {
+            "name": "Family Market",
+            "coordinates": [
+                -223,
+                279
+            ]
+        },
+        {
+            "name": "Marked Hotel",
+            "coordinates": [
+                -200,
+                248
+            ]
+        },
+        {
+            "name": "South Hotel",
+            "coordinates": [
+                -175,
+                297
+            ]
+        },
+        {
+            "name": "Abandon Factory",
+            "coordinates": [
+                -119,
+                287
+            ]
+        },
+        {
+            "name": "Diner",
+            "coordinates": [
+                -80,
+                235
+            ]
+        },
+        {
+            "name": "Primorskij 49",
+            "coordinates": [
+                -13,
+                244
+            ]
+        },
+        {
+            "name": "Prestigio Cafe",
+            "coordinates": [
+                39,
+                230
+            ]
+        },
+        {
+            "name": "Bilbo Coffee",
+            "coordinates": [
+                -70,
+                343
+            ]
+        }
+    ],
+    "groundzero": [
+        {
+            "name": "TerraGroup",
+            "coordinates": [
+                -50,
+                0
+            ]
+        },
+        {
+            "name": "Skyside",
+            "coordinates": [
+                150,
+                1
+            ]
+        },
+        {
+            "name": "Fusion",
+            "coordinates": [
+                141,
+                142
+            ]
+        },
+        {
+            "name": "Empire",
+            "coordinates": [
+                14,
+                201
+            ]
+        },
+        {
+            "name": "Capital Insight",
+            "coordinates": [
+                115,
+                285
+            ]
+        },
+        {
+            "name": "Nakatani",
+            "coordinates": [
+                2,
+                324
+            ]
+        },
+        {
+            "name": "Elemental Global",
+            "coordinates": [
+                80,
+                -118
+            ]
+        },
+        {
+            "name": "Oasis",
+            "coordinates": [
+                115,
+                104
+            ]
+        },
+        {
+            "name": "ASAP Winery",
+            "coordinates": [
+                115,
+                30
+            ]
+        },
+        {
+            "name": "Tarbank",
+            "coordinates": [
+                43,
+                150
+            ]
+        },
+        {
+            "name": "GAGRIN Hotel",
+            "coordinates": [
+                58,
+                234
+            ]
+        },
+        {
+            "name": "M Showroom",
+            "coordinates": [
+                97,
+                223
+            ]
+        }
+    ],
+    "customs": [
+        {
+            "name": "Big Red",
+            "coordinates": [
+                -215,
+                -119
+            ]
+        },
+        {
+            "name": "Dorms",
+            "coordinates": [
+                200,
+                150
+            ]
+        },
+        {
+            "name": "New Gas",
+            "coordinates": [
+                404,
+                31
+            ]
+        },
+        {
+            "name": "Old Gas",
+            "coordinates": [
+                331,
+                -173
+            ]
+        },
+        {
+            "name": "Fortress",
+            "coordinates": [
+                201,
+                -127
+            ]
+        },
+        {
+            "name": "Crackhouse",
+            "coordinates": [
+                83,
+                -153
+            ]
+        },
+        {
+            "name": "Streamer House",
+            "coordinates": [
+                567,
+                -67
+            ]
+        },
+        {
+            "name": "Main Bridge",
+            "coordinates": [
+                -69,
+                9
+            ]
+        },
+        {
+            "name": "Sniper Hill",
+            "coordinates": [
+                110,
+                85
+            ]
+        },
+        {
+            "name": "Storage",
+            "coordinates": [
+                -288,
+                -134
+            ]
+        },
+        {
+            "name": "Trailer Park",
+            "coordinates": [
+                -211,
+                -219
+            ]
+        },
+        {
+            "name": "Junk Bridge",
+            "coordinates": [
+                -66,
+                46
+            ]
+        },
+        {
+            "name": "Repair Shop",
+            "coordinates": [
+                106,
+                -90
+            ]
+        },
+        {
+            "name": "Sniper Ridge",
+            "coordinates": [
+                491,
+                63
+            ]
+        },
+        {
+            "name": "Old Construction",
+            "coordinates": [
+                75,
+                -9
+            ]
+        },
+        {
+            "name": "Skeleton",
+            "coordinates": [
+                200,
+                -13
+            ]
+        },
+        {
+            "name": "Warehouse 3",
+            "coordinates": [
+                390,
+                -94
+            ]
+        },
+        {
+            "name": "Depot",
+            "coordinates": [
+                472,
+                -67
+            ]
+        },
+        {
+            "name": "Warehouse 7",
+            "coordinates": [
+                555,
+                -118
+            ]
+        },
+        {
+            "name": "Military Checkpoint",
+            "coordinates": [
+                572,
+                0
+            ]
+        },
+        {
+            "name": "Bus Station",
+            "coordinates": [
+                238,
+                53
+            ]
+        },
+        {
+            "name": "Warehouse 4",
+            "coordinates": [
+                333,
+                -67
+            ]
+        },
+        {
+            "name": "Powerline Tower",
+            "coordinates": [
+                497,
+                110
+            ]
+        },
+        {
+            "name": "Warehouse 17",
+            "coordinates": [
+                46,
+                -59
+            ]
+        }
+    ],
+    "factory": [
+        {
+            "name": "Office Building",
+            "coordinates": [
+                21,
+                39
+            ]
+        },
+        {
+            "name": "North Stairs",
+            "coordinates": [
+                35,
+                39
+            ]
+        },
+        {
+            "name": "South Stairs",
+            "coordinates": [
+                9,
+                39
+            ]
+        },
+        {
+            "name": "Connector",
+            "coordinates": [
+                29.5,
+                17
+            ]
+        },
+        {
+            "name": "Platform",
+            "coordinates": [
+                -3,
+                37
+            ]
+        },
+        {
+            "name": "Med Tent",
+            "coordinates": [
+                -18,
+                -29
+            ]
+        },
+        {
+            "name": "Silos",
+            "coordinates": [
+                4.5,
+                10.5
+            ]
+        },
+        {
+            "name": "Heli Crash",
+            "coordinates": [
+                30,
+                -8.5
+            ]
+        },
+        {
+            "name": "Scav Bunker",
+            "coordinates": [
+                -20.5,
+                23
+            ]
+        },
+        {
+            "name": "Blue Containers",
+            "coordinates": [
+                -18,
+                50
+            ]
+        },
+        {
+            "name": "Wood Room",
+            "coordinates": [
+                -45.5,
+                61
+            ]
+        },
+        {
+            "name": "Glass Hall",
+            "coordinates": [
+                68.25,
+                -20
+            ]
+        },
+        {
+            "name": "Boilers",
+            "coordinates": [
+                56,
+                5
+            ]
+        },
+        {
+            "name": "Pumping Station",
+            "coordinates": [
+                41,
+                -11
+            ]
+        },
+        {
+            "name": "East Halls",
+            "coordinates": [
+                44,
+                -36
+            ]
+        },
+        {
+            "name": "Forklifts",
+            "coordinates": [
+                66,
+                -42
+            ]
+        }
+    ],
+    "interchange": [
+        {
+            "name": "Power Station",
+            "coordinates": [
+                -186.4,
+                -318.7
+            ]
+        },
+        {
+            "name": "Go Kart",
+            "coordinates": [
+                155,
+                -253
+            ]
+        },
+        {
+            "name": "Four Camp",
+            "coordinates": [
+                158,
+                -78.5
+            ]
+        },
+        {
+            "name": "Cargo Containers",
+            "coordinates": [
+                68.2,
+                312.9
+            ]
+        },
+        {
+            "name": "Wall Break",
+            "coordinates": [
+                -260.2,
+                123.8
+            ]
+        },
+        {
+            "name": "Ramps",
+            "coordinates": [
+                -175.5,
+                145.1
+            ]
+        },
+        {
+            "name": "Oli Tower",
+            "coordinates": [
+                202.3,
+                219.4
+            ]
+        },
+        {
+            "name": "Idea Tower",
+            "coordinates": [
+                46.5,
+                -358.5
+            ]
+        },
+        {
+            "name": "Scav Camp",
+            "coordinates": [
+                263.2,
+                -11.1
+            ]
+        },
+        {
+            "name": "Highway Construction",
+            "coordinates": [
+                373.5,
+                -391.2
+            ]
+        },
+        {
+            "name": "Garage A",
+            "coordinates": [
+                33,
+                -222
+            ]
+        },
+        {
+            "name": "Garage B",
+            "coordinates": [
+                47,
+                -112
+            ]
+        },
+        {
+            "name": "Garage C",
+            "coordinates": [
+                0,
+                47
+            ]
+        },
+        {
+            "name": "Garage D",
+            "coordinates": [
+                20,
+                138
+            ]
+        }
+    ],
+    "labs": [
+        {
+            "name": "Parking",
+            "coordinates": [
+                -230,
+                -400
+            ]
+        },
+        {
+            "name": "Vestibules #1",
+            "coordinates": [
+                -246,
+                -379
+            ]
+        },
+        {
+            "name": "Vestibules #2",
+            "coordinates": [
+                -216,
+                -379
+            ]
+        },
+        {
+            "name": "Main Working Area",
+            "coordinates": [
+                -172,
+                -342
+            ]
+        },
+        {
+            "name": "Negotiation Room",
+            "coordinates": [
+                -148,
+                -398
+            ]
+        },
+        {
+            "name": "Infirmary Lvl 1",
+            "coordinates": [
+                -130,
+                -398
+            ]
+        },
+        {
+            "name": "Test Room",
+            "coordinates": [
+                -130,
+                -356
+            ]
+        },
+        {
+            "name": "Server Room",
+            "coordinates": [
+                -125,
+                -308
+            ]
+        },
+        {
+            "name": "Warehouse Tunnels",
+            "coordinates": [
+                -116,
+                -266
+            ]
+        },
+        {
+            "name": "Warehouse",
+            "coordinates": [
+                -163,
+                -269
+            ]
+        },
+        {
+            "name": "Warehouse Gate",
+            "coordinates": [
+                -170,
+                -248
+            ]
+        },
+        {
+            "name": "Lecture Hall",
+            "coordinates": [
+                -207,
+                -305
+            ]
+        },
+        {
+            "name": "Recreation Area",
+            "coordinates": [
+                -221,
+                -343
+            ]
+        },
+        {
+            "name": "Gym",
+            "coordinates": [
+                -236,
+                -302
+            ]
+        },
+        {
+            "name": "Men's Locker Room",
+            "coordinates": [
+                -241,
+                -280
+            ]
+        },
+        {
+            "name": "Women's Locker Room",
+            "coordinates": [
+                -232,
+                -280
+            ]
+        },
+        {
+            "name": "Boiler Room",
+            "coordinates": [
+                -259,
+                -366
+            ]
+        },
+        {
+            "name": "Security Barracks",
+            "coordinates": [
+                -260,
+                -319
+            ]
+        },
+        {
+            "name": "Reception",
+            "coordinates": [
+                -260,
+                -342
+            ]
+        }
+    ],
+    "lighthouse": [
+        {
+            "name": "Train Yard",
+            "coordinates": [
+                -30,
+                -882
+            ]
+        },
+        {
+            "name": "Drug Lab",
+            "coordinates": [
+                -120,
+                -841
+            ]
+        },
+        {
+            "name": "Water Treatment",
+            "coordinates": [
+                -65,
+                -600
+            ]
+        },
+        {
+            "name": "Plant 1",
+            "coordinates": [
+                40,
+                -618
+            ]
+        },
+        {
+            "name": "Plant 2",
+            "coordinates": [
+                -97,
+                -737
+            ]
+        },
+        {
+            "name": "Plant 3",
+            "coordinates": [
+                -189,
+                -665
+            ]
+        },
+        {
+            "name": "Pipes",
+            "coordinates": [
+                -182,
+                -552
+            ]
+        },
+        {
+            "name": "Gunner Nest",
+            "coordinates": [
+                18,
+                -453
+            ]
+        },
+        {
+            "name": "Island",
+            "coordinates": [
+                -177,
+                -356
+            ]
+        },
+        {
+            "name": "Cabins",
+            "coordinates": [
+                -278,
+                -323
+            ]
+        },
+        {
+            "name": "Cottages",
+            "coordinates": [
+                -162,
+                -225
+            ]
+        },
+        {
+            "name": "Convenience",
+            "coordinates": [
+                -55,
+                -288
+            ]
+        },
+        {
+            "name": "Red Brick",
+            "coordinates": [
+                -75,
+                -284
+            ]
+        },
+        {
+            "name": "Hillside",
+            "coordinates": [
+                -151,
+                -243
+            ]
+        },
+        {
+            "name": "Boathouses",
+            "coordinates": [
+                125,
+                -153
+            ]
+        },
+        {
+            "name": "Dead Tree",
+            "coordinates": [
+                62,
+                -60
+            ]
+        },
+        {
+            "name": "Construction",
+            "coordinates": [
+                0,
+                -188
+            ]
+        },
+        {
+            "name": "Pikes Peak Resort",
+            "coordinates": [
+                -107,
+                -53
+            ]
+        },
+        {
+            "name": "Grand Chalet",
+            "coordinates": [
+                -133,
+                100
+            ]
+        },
+        {
+            "name": "Tennis Court",
+            "coordinates": [
+                -70,
+                129
+            ]
+        },
+        {
+            "name": "Lightkeeper Island",
+            "coordinates": [
+                382,
+                496
+            ]
+        },
+        {
+            "name": "Crash Site",
+            "coordinates": [
+                -125,
+                296
+            ]
+        }
+    ],
+    "reserve": [
+        {
+            "name": "K Buildings",
+            "coordinates": [
+                28,
+                -102
+            ]
+        },
+        {
+            "name": "White Queen",
+            "coordinates": [
+                -25,
+                180
+            ]
+        },
+        {
+            "name": "White Pawn",
+            "coordinates": [
+                -104,
+                93
+            ]
+        },
+        {
+            "name": "Black Bishop",
+            "coordinates": [
+                -140,
+                -14.5
+            ]
+        },
+        {
+            "name": "White Bishop",
+            "coordinates": [
+                -67,
+                -30
+            ]
+        },
+        {
+            "name": "White King",
+            "coordinates": [
+                -49.5,
+                15.5
+            ]
+        },
+        {
+            "name": "Black Knight",
+            "coordinates": [
+                14.5,
+                -10.8
+            ]
+        },
+        {
+            "name": "White Knight",
+            "coordinates": [
+                82.2,
+                -30.2
+            ]
+        },
+        {
+            "name": "White Rook",
+            "coordinates": [
+                149,
+                -124
+            ]
+        },
+        {
+            "name": "Train Station",
+            "coordinates": [
+                161,
+                -149
+            ]
+        },
+        {
+            "name": "Black Pawn",
+            "coordinates": [
+                -165,
+                57
+            ]
+        },
+        {
+            "name": "Barracks",
+            "coordinates": [
+                167,
+                -222
+            ]
+        },
+        {
+            "name": "E1 Bunkers",
+            "coordinates": [
+                -220,
+                -13
+            ]
+        },
+        {
+            "name": "E2 Bunkers",
+            "coordinates": [
+                173,
+                -3
+            ]
+        },
+        {
+            "name": "д - Warehouse Bunkers",
+            "coordinates": [
+                80,
+                -167
+            ]
+        },
+        {
+            "name": "Garage",
+            "coordinates": [
+                96,
+                30
+            ]
+        },
+        {
+            "name": "Mechanic",
+            "coordinates": [
+                55.5,
+                60.6
+            ]
+        },
+        {
+            "name": "Gas Station",
+            "coordinates": [
+                29.7,
+                29.5
+            ]
+        },
+        {
+            "name": "Shipping Yard",
+            "coordinates": [
+                -31,
+                -150
+            ]
+        },
+        {
+            "name": "K1",
+            "coordinates": [
+                -1,
+                -71
+            ]
+        },
+        {
+            "name": "K2",
+            "coordinates": [
+                66,
+                -90
+            ]
+        },
+        {
+            "name": "K3",
+            "coordinates": [
+                -5.5,
+                -94
+            ]
+        },
+        {
+            "name": "K4",
+            "coordinates": [
+                60,
+                -112
+            ]
+        },
+        {
+            "name": "K5",
+            "coordinates": [
+                -10.5,
+                -115
+            ]
+        },
+        {
+            "name": "K6",
+            "coordinates": [
+                54,
+                -132
+            ]
+        },
+        {
+            "name": "Dome",
+            "coordinates": [
+                -8.5,
+                175
+            ]
+        },
+        {
+            "name": "Tarmac",
+            "coordinates": [
+                -120,
+                37
+            ]
+        }
+    ],
+    "shoreline": [
+        {
+            "name": "Resort",
+            "coordinates": [
+                -258.2,
+                -71.2
+            ]
+        },
+        {
+            "name": "Power Station",
+            "coordinates": [
+                -215.8,
+                178.4
+            ]
+        },
+        {
+            "name": "Gas Station",
+            "coordinates": [
+                -189.3,
+                420
+            ]
+        },
+        {
+            "name": "Weather Station",
+            "coordinates": [
+                -496,
+                257
+            ]
+        },
+        {
+            "name": "Radio Tower",
+            "coordinates": [
+                -708.9,
+                93.91
+            ]
+        },
+        {
+            "name": "Swamp",
+            "coordinates": [
+                326,
+                -118.5
+            ]
+        },
+        {
+            "name": "Village",
+            "coordinates": [
+                418.4,
+                118
+            ]
+        },
+        {
+            "name": "Cabins",
+            "coordinates": [
+                288,
+                144
+            ]
+        },
+        {
+            "name": "Cottages",
+            "coordinates": [
+                128,
+                93
+            ]
+        },
+        {
+            "name": "Tank Bridge",
+            "coordinates": [
+                -355,
+                188
+            ]
+        },
+        {
+            "name": "Pier",
+            "coordinates": [
+                -338.6,
+                525
+            ]
+        },
+        {
+            "name": "Scav Island",
+            "coordinates": [
+                216,
+                424
+            ]
+        },
+        {
+            "name": "Bus Stop",
+            "coordinates": [
+                -96,
+                -6
+            ]
+        },
+        {
+            "name": "Construction",
+            "coordinates": [
+                52,
+                134
+            ]
+        },
+        {
+            "name": "Bunker",
+            "coordinates": [
+                -153,
+                -290
+            ]
+        },
+        {
+            "name": "Crane",
+            "coordinates": [
+                -625,
+                484
+            ]
+        },
+        {
+            "name": "Scav Farm",
+            "coordinates": [
+                -622,
+                -202
+            ]
+        },
+        {
+            "name": "West Wing",
+            "coordinates": [
+                -171,
+                -83
+            ]
+        },
+        {
+            "name": "East Wing",
+            "coordinates": [
+                -329,
+                -83
+            ]
+        },
+        {
+            "name": "Admin",
+            "coordinates": [
+                -252,
+                -146
+            ]
+        }
+    ],
+    "woods": [
+        {
+            "name": "Sawmill",
+            "coordinates": [
+                10,
+                -3
+            ]
+        },
+        {
+            "name": "Scav Town",
+            "coordinates": [
+                -485,
+                -390
+            ]
+        },
+        {
+            "name": "Old Sawmill",
+            "coordinates": [
+                -517,
+                -210
+            ]
+        },
+        {
+            "name": "Cultist Village",
+            "coordinates": [
+                -80,
+                -680
+            ]
+        },
+        {
+            "name": "USEC Camp",
+            "coordinates": [
+                290,
+                -475
+            ]
+        },
+        {
+            "name": "Military Camp",
+            "coordinates": [
+                -188,
+                235
+            ]
+        },
+        {
+            "name": "Ponds",
+            "coordinates": [
+                -5,
+                -515
+            ]
+        },
+        {
+            "name": "Crash Site",
+            "coordinates": [
+                -252,
+                -37
+            ]
+        },
+        {
+            "name": "Checkpoint",
+            "coordinates": [
+                239,
+                -65
+            ]
+        },
+        {
+            "name": "Shack",
+            "coordinates": [
+                244,
+                125
+            ]
+        },
+        {
+            "name": "Lumber",
+            "coordinates": [
+                -16,
+                -122
+            ]
+        },
+        {
+            "name": "Cabins",
+            "coordinates": [
+                -3,
+                -74
+            ]
+        },
+        {
+            "name": "Bus Stop",
+            "coordinates": [
+                -234,
+                357
+            ]
+        },
+        {
+            "name": "Jaeger's Camp",
+            "coordinates": [
+                -327,
+                19
+            ]
+        },
+        {
+            "name": "Sniper Rock",
+            "coordinates": [
+                85,
+                -147
+            ]
+        },
+        {
+            "name": "Convoy",
+            "coordinates": [
+                200,
+                -606
+            ]
+        }
+    ]
+}

@@ -595,5 +595,28 @@
                                               ],
                               "name":  "woodenammobox"
                           }
-                      ]
+                      ],
+    "labyrinth":  [
+                  {
+                      "coordinates":  [
+                                          -26.9478569,
+                                          -15.7985344
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          3.89298487,
+                                          28.51279
+                                      ],
+                      "name":  "woodenammobox"
+                  },
+                  {
+                      "coordinates":  [
+                                          -2.90050817,
+                                          -0.3394909
+                                      ],
+                      "name":  "woodenammobox"
+                  }
+              ]
 }

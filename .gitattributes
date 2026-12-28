@@ -1,2 +1,3 @@
 frontend/** linguist-detectable=false
 frontend/bindings/** linguist-generated=true
+build/** linguist-detectable=false
