@@ -1,10 +1,10 @@
 {
 	"fixed": {
-		"file_version": "3.4.0"
+		"file_version": "3.5.0"
 	},
 	"info": {
 		"0000": {
-			"ProductVersion": "3.4.0",
+			"ProductVersion": "3.5.0",
 			"CompanyName": "M4elstr0m",
 			"FileDescription": "Watch your live in-game position in Tarkov",
 			"LegalCopyright": "© 2026, M4elstr0m",

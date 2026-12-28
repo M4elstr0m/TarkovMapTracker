@@ -11,7 +11,7 @@ info:
   description: "Watch your live in-game position in Tarkov" # The application description
   copyright: "© 2026, M4elstr0m" # Copyright text
   comments: "" # Comments
-  version: "3.4.0" # The application version
+  version: "3.5.0" # The application version
 
 # iOS build configuration (uncomment to customise iOS project generation)
 # Note: Keys under `ios` OVERRIDE values under `info` when set.
