@@ -74,6 +74,13 @@ export function ClearLocationHistory() {
 }
 
 /**
+ * @returns {$CancellablePromise<number>}
+ */
+export function DeleteScreenshots() {
+    return $Call.ByID(1813606728);
+}
+
+/**
  * @returns {$CancellablePromise<config$0.Config | null>}
  */
 export function FetchConfig() {
@@ -253,6 +260,24 @@ export function SetDisplayFilter(displayFilter, value) {
  */
 export function SetInternalMapDimensions(width, height) {
     return $Call.ByID(2484739060, width, height);
+}
+
+/**
+ * @param {string} mapName
+ * @param {config$0.Config_Route} route
+ * @returns {$CancellablePromise<void>}
+ */
+export function SetRoute(mapName, route) {
+    return $Call.ByID(1582662697, mapName, route);
+}
+
+/**
+ * @param {string} mapName
+ * @param {string[]} keys
+ * @returns {$CancellablePromise<void>}
+ */
+export function SetTrackedPOIs(mapName, keys) {
+    return $Call.ByID(2266457367, mapName, keys);
 }
 
 /**

@@ -45,7 +45,15 @@
     "clearAllArmed": "TÖM ALLT (AKTIVERAT)",
     "clearPreferences": "TÖM INSTÄLLNINGAR",
     "saved": "SPARAT",
-    "saveConfig": "SPARA KONFIGURATION"
+    "saveConfig": "SPARA KONFIGURATION",
+    "iconSize": "Ikonstorlek",
+    "deleteScreenshots": "TA BORT SKÄRMBILDER",
+    "confirmDelete": "BEKRÄFTA BORTTAGNING",
+    "screenshotsDeleted": "BORTTAGNA: {{count}}",
+    "markerNames": "Markörnamn",
+    "edgeNames": "Namn utanför skärmen",
+    "allNames": "Namnge alla markörer",
+    "distances": "Avstånd till markörer"
   },
   "pingPanel": {
     "statusStamp": "PANEL FÖR EGNA MARKÖRER",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Vänliga spelare",
     "friendlyHistory": "Vänners historik",
     "allPois": "ALLA PUNKTER",
-    "localTime": "LOKAL TID"
+    "localTime": "LOKAL TID",
+    "trackHint": "Högerklicka på en markör för att följa den",
+    "routePath": "Ruttens linje",
+    "nextStopPath": "Väg till nästa stopp",
+    "placeHint": "Klicka på kartan, Esc avbryter",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "En nyare version av programmet finns tillgänglig.",
     "update": "UPPDATERA",
     "maybeLater": "KANSKE SENARE"
+  },
+  "route": {
+    "create": "Skapa rutt",
+    "title": "RUTT",
+    "hint": "Klicka på markörerna i ordning",
+    "done": "Klar",
+    "undo": "Ångra senaste",
+    "skip": "Hoppa över",
+    "clear": "Rensa rutten",
+    "stop": "STOPP {{number}}/{{total}}",
+    "complete": "RUTTEN KLAR",
+    "restart": "Börja om",
+    "legUsed": "Den sträckan finns redan i rutten",
+    "recalculated": "Rutten har räknats om"
   }
 }

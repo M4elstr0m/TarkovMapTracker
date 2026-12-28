@@ -4,6 +4,7 @@
 
 export {
     Config,
+    Config_Route,
     Config_SystemWindow,
     Config_UserLastLocation
 } from "./models.js";

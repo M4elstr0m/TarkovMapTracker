@@ -32,6 +32,8 @@ type ReactPlayer struct {
 	Y        float64                              `json:"y"` // z in game
 	R        float64                              `json:"r"` // rotation
 	Valid    bool                                 `json:"valid"`
+	GameX    float64                              `json:"game_x"`
+	GameZ    float64                              `json:"game_z"`
 	IsSelf   bool                                 `json:"is_self"`
 	History  []embedded.TYPE_ReactPOI_Coordinates `json:"history"`
 }
@@ -103,6 +105,8 @@ func ConvertAllPlayersLocations() (convertedLocations []ReactPlayer) {
 			Y:        y,
 			R:        r,
 			Valid:    p.CurrentLocation.Valid,
+			GameX:    p.CurrentLocation.X,
+			GameZ:    p.CurrentLocation.Z,
 			IsSelf:   isSelf,
 			History:  history,
 		}

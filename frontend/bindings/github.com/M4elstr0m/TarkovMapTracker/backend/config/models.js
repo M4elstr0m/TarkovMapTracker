@@ -82,6 +82,48 @@ export class Config {
              */
             this["zoom_level_max"] = 0;
         }
+        if (!("icon_scale" in $$source)) {
+            /**
+             * @member
+             * @type {number}
+             */
+            this["icon_scale"] = 0;
+        }
+        if (!("show_edge_names" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["show_edge_names"] = false;
+        }
+        if (!("show_all_names" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["show_all_names"] = false;
+        }
+        if (!("show_distances" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["show_distances"] = false;
+        }
+        if (!("tracked_pois" in $$source)) {
+            /**
+             * @member
+             * @type {{ [_ in string]?: string[] }}
+             */
+            this["tracked_pois"] = {};
+        }
+        if (!("routes" in $$source)) {
+            /**
+             * @member
+             * @type {{ [_ in string]?: Config_Route }}
+             */
+            this["routes"] = {};
+        }
         if (!("user_last_location" in $$source)) {
             /**
              * @member
@@ -117,6 +159,21 @@ export class Config {
              * @type {boolean}
              */
             this["mapdisplayfilter_player_friendlyPlayerHistory"] = false;
+        }
+        if (!("mapdisplayfilter_route_path" in $$source)) {
+            /**
+             * // Routes
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_route_path"] = false;
+        }
+        if (!("mapdisplayfilter_route_next" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["mapdisplayfilter_route_next"] = false;
         }
         if (!("mapdisplayfilter_poi_extractPmc" in $$source)) {
             /**
@@ -382,19 +439,78 @@ export class Config {
      */
     static createFrom($$source = {}) {
         const $$createField1_0 = $$createType0;
-        const $$createField9_0 = $$createType1;
-        const $$createField10_0 = $$createType2;
+        const $$createField13_0 = $$createType2;
+        const $$createField14_0 = $$createType4;
+        const $$createField15_0 = $$createType5;
+        const $$createField16_0 = $$createType6;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("system_window" in $$parsedSource) {
             $$parsedSource["system_window"] = $$createField1_0($$parsedSource["system_window"]);
         }
+        if ("tracked_pois" in $$parsedSource) {
+            $$parsedSource["tracked_pois"] = $$createField13_0($$parsedSource["tracked_pois"]);
+        }
+        if ("routes" in $$parsedSource) {
+            $$parsedSource["routes"] = $$createField14_0($$parsedSource["routes"]);
+        }
         if ("user_last_location" in $$parsedSource) {
-            $$parsedSource["user_last_location"] = $$createField9_0($$parsedSource["user_last_location"]);
+            $$parsedSource["user_last_location"] = $$createField15_0($$parsedSource["user_last_location"]);
         }
         if ("user_last_history" in $$parsedSource) {
-            $$parsedSource["user_last_history"] = $$createField10_0($$parsedSource["user_last_history"]);
+            $$parsedSource["user_last_history"] = $$createField16_0($$parsedSource["user_last_history"]);
         }
         return new Config(/** @type {Partial<Config>} */($$parsedSource));
+    }
+}
+
+export class Config_Route {
+    /**
+     * Creates a new Config_Route instance.
+     * @param {Partial<Config_Route>} [$$source = {}] - The source object to create the Config_Route.
+     */
+    constructor($$source = {}) {
+        if (!("stops" in $$source)) {
+            /**
+             * @member
+             * @type {string[]}
+             */
+            this["stops"] = [];
+        }
+        if (!("planned" in $$source)) {
+            /**
+             * order as created, only set once recalculated
+             * @member
+             * @type {string[]}
+             */
+            this["planned"] = [];
+        }
+        if (!("reached" in $$source)) {
+            /**
+             * @member
+             * @type {number}
+             */
+            this["reached"] = 0;
+        }
+
+        Object.assign(this, $$source);
+    }
+
+    /**
+     * Creates a new Config_Route instance from a string or object.
+     * @param {any} [$$source = {}]
+     * @returns {Config_Route}
+     */
+    static createFrom($$source = {}) {
+        const $$createField0_0 = $$createType1;
+        const $$createField1_0 = $$createType1;
+        let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
+        if ("stops" in $$parsedSource) {
+            $$parsedSource["stops"] = $$createField0_0($$parsedSource["stops"]);
+        }
+        if ("planned" in $$parsedSource) {
+            $$parsedSource["planned"] = $$createField1_0($$parsedSource["planned"]);
+        }
+        return new Config_Route(/** @type {Partial<Config_Route>} */($$parsedSource));
     }
 }
 
@@ -555,5 +671,9 @@ export class Config_UserLastLocation {
 
 // Private type creation functions
 const $$createType0 = Config_SystemWindow.createFrom;
-const $$createType1 = Config_UserLastLocation.createFrom;
-const $$createType2 = $Create.Array($$createType1);
+const $$createType1 = $Create.Array($Create.Any);
+const $$createType2 = $Create.Map($Create.Any, $$createType1);
+const $$createType3 = Config_Route.createFrom;
+const $$createType4 = $Create.Map($Create.Any, $$createType3);
+const $$createType5 = Config_UserLastLocation.createFrom;
+const $$createType6 = $Create.Array($$createType5);

@@ -45,7 +45,15 @@
     "clearAllArmed": "LIMPAR TUDO (ARMADO)",
     "clearPreferences": "LIMPAR PREFERÊNCIAS",
     "saved": "SALVO",
-    "saveConfig": "SALVAR CONFIGURAÇÃO"
+    "saveConfig": "SALVAR CONFIGURAÇÃO",
+    "iconSize": "Tamanho dos ícones",
+    "deleteScreenshots": "EXCLUIR CAPTURAS",
+    "confirmDelete": "CONFIRMAR EXCLUSÃO",
+    "screenshotsDeleted": "EXCLUÍDAS: {{count}}",
+    "markerNames": "Nomes dos marcadores",
+    "edgeNames": "Nomes fora da tela",
+    "allNames": "Nomear todos os marcadores",
+    "distances": "Distâncias até os marcadores"
   },
   "pingPanel": {
     "statusStamp": "PAINEL DE MARCADORES PERSONALIZADOS",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Jogadores aliados",
     "friendlyHistory": "Histórico dos aliados",
     "allPois": "TODOS OS PONTOS",
-    "localTime": "HORA LOCAL"
+    "localTime": "HORA LOCAL",
+    "trackHint": "Clique com o botão direito num marcador para segui-lo",
+    "routePath": "Traçado da rota",
+    "nextStopPath": "Caminho até a parada",
+    "placeHint": "Clique no mapa, Esc cancela",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "Uma versão mais recente do aplicativo está disponível.",
     "update": "ATUALIZAR",
     "maybeLater": "MAIS TARDE"
+  },
+  "route": {
+    "create": "Criar rota",
+    "title": "ROTA",
+    "hint": "Clique nos marcadores em ordem",
+    "done": "Concluir",
+    "undo": "Desfazer último",
+    "skip": "Pular",
+    "clear": "Limpar rota",
+    "stop": "PARADA {{number}}/{{total}}",
+    "complete": "ROTA CONCLUÍDA",
+    "restart": "Reiniciar",
+    "legUsed": "Esse trecho já está na rota",
+    "recalculated": "Rota recalculada"
   }
 }

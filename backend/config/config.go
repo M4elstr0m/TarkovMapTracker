@@ -48,6 +48,12 @@ var (
 	DefaultOptZoomLevelMin uint = 1
 	DefaultOptZoomLevelMax uint = 10
 
+	DefaultOptIconScale uint = 100
+
+	DefaultOptShowEdgeNames bool = true
+	DefaultOptShowAllNames  bool = false
+	DefaultOptShowDistances bool = true
+
 	// Map Display Filters
 	DefaultOptMapDisplayFilter bool = true
 )
@@ -69,6 +75,16 @@ const (
 
 	OptZoomLevelMin ConfigOpt = "ZoomLevelMin"
 	OptZoomLevelMax ConfigOpt = "ZoomLevelMax"
+
+	OptIconScale ConfigOpt = "IconScale"
+
+	OptShowEdgeNames ConfigOpt = "ShowEdgeNames"
+	OptShowAllNames  ConfigOpt = "ShowAllNames"
+	OptShowDistances ConfigOpt = "ShowDistances"
+
+	OptTrackedPOIs ConfigOpt = "TrackedPOIs"
+
+	OptRoutes ConfigOpt = "Routes"
 
 	OptUserLastLocation ConfigOpt = "UserLastLocation"
 	OptUserLastHistory  ConfigOpt = "UserLastHistory"
@@ -124,6 +140,16 @@ type Config struct {
 	ZoomLevelMin uint `json:"zoom_level_min"`
 	ZoomLevelMax uint `json:"zoom_level_max"`
 
+	IconScale uint `json:"icon_scale"`
+
+	ShowEdgeNames bool `json:"show_edge_names"`
+	ShowAllNames  bool `json:"show_all_names"`
+	ShowDistances bool `json:"show_distances"`
+
+	TrackedPOIs map[string][]string `json:"tracked_pois"`
+
+	Routes map[string]Config_Route `json:"routes"`
+
 	UserLastLocation Config_UserLastLocation    `json:"user_last_location"`
 	UserLastHistory  [9]Config_UserLastLocation `json:"user_last_history"`
 
@@ -133,6 +159,10 @@ type Config struct {
 	MapDisplayFilter_Player_SelfHistory           bool `json:"mapdisplayfilter_player_selfHistory"`
 	MapDisplayFilter_Player_FriendlyPlayer        bool `json:"mapdisplayfilter_player_friendlyPlayer"`
 	MapDisplayFilter_Player_FriendlyPlayerHistory bool `json:"mapdisplayfilter_player_friendlyPlayerHistory"`
+
+	// // Routes
+	MapDisplayFilter_Route_Path bool `json:"mapdisplayfilter_route_path"`
+	MapDisplayFilter_Route_Next bool `json:"mapdisplayfilter_route_next"`
 
 	// // POIs
 	MapDisplayFilter_POI_ExtractPmc     bool `json:"mapdisplayfilter_poi_extractPmc"`
@@ -183,6 +213,9 @@ func (cfg *Config) GenerateCurrentMapDisplayFiltersDict() map[string]*bool {
 		"mapdisplayfilter_player_selfHistory":           &cfg.MapDisplayFilter_Player_SelfHistory,
 		"mapdisplayfilter_player_friendlyPlayer":        &cfg.MapDisplayFilter_Player_FriendlyPlayer,
 		"mapdisplayfilter_player_friendlyPlayerHistory": &cfg.MapDisplayFilter_Player_FriendlyPlayerHistory,
+
+		"mapdisplayfilter_route_path": &cfg.MapDisplayFilter_Route_Path,
+		"mapdisplayfilter_route_next": &cfg.MapDisplayFilter_Route_Next,
 
 		"mapdisplayfilter_poi_extractPmc":     &cfg.MapDisplayFilter_POI_ExtractPmc,
 		"mapdisplayfilter_poi_extractShared":  &cfg.MapDisplayFilter_POI_ExtractShared,
@@ -274,6 +307,30 @@ func Default(only ...ConfigOpt) Config {
 		cfg.ZoomLevelMax = DefaultOptZoomLevelMax
 	}
 
+	if doAll || slices.Contains(only, OptIconScale) {
+		cfg.IconScale = DefaultOptIconScale
+	}
+
+	if doAll || slices.Contains(only, OptShowEdgeNames) {
+		cfg.ShowEdgeNames = DefaultOptShowEdgeNames
+	}
+
+	if doAll || slices.Contains(only, OptShowAllNames) {
+		cfg.ShowAllNames = DefaultOptShowAllNames
+	}
+
+	if doAll || slices.Contains(only, OptShowDistances) {
+		cfg.ShowDistances = DefaultOptShowDistances
+	}
+
+	if doAll || slices.Contains(only, OptTrackedPOIs) {
+		cfg.TrackedPOIs = map[string][]string{}
+	}
+
+	if doAll || slices.Contains(only, OptRoutes) {
+		cfg.Routes = map[string]Config_Route{}
+	}
+
 	if doAll || slices.Contains(only, OptUserLastHistory) {
 		cfg.UserLastHistory = [9]Config_UserLastLocation{}
 	}
@@ -321,6 +378,10 @@ func (cfg *Config) Load() error {
 	for _, filter := range cfg.GenerateCurrentMapDisplayFiltersDict() {
 		*filter = DefaultOptMapDisplayFilter
 	}
+
+	cfg.IconScale = DefaultOptIconScale
+	cfg.ShowEdgeNames = DefaultOptShowEdgeNames
+	cfg.ShowDistances = DefaultOptShowDistances
 
 	err = json.Unmarshal(data, &cfg)
 	if err != nil {

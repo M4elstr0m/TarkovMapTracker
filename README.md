@@ -116,7 +116,7 @@ To display your position correctly, you will have to select among the maps the o
 
 These are the feature of the TarkovMapTracker
 
-_Entries marked by a "*", are brand-new features from v3.3.x_
+_Entries marked by a "*", are brand-new features from v3.4.x_
 
 - Geolocate player on a map
 - Calculate player's rotation on a map
@@ -130,8 +130,8 @@ _Entries marked by a "*", are brand-new features from v3.3.x_
 - Detect new screenshots with new method (+performance)
 - Enable/disable POIs on the map using a Filters panel
 - Create custom POIs (ping system)
-- _*_ Localization in 13 languages
-- _*_ Extract, map and loot names as the game displays them, in the languages it supports
+- Localization in 13 languages
+- Extract, map and loot names as the game displays them, in the languages it supports
 - **The open source update**: the source code is now public, this is the main feature of v3.1.0
 - Linux support
 - Find the screenshots folder automatically under Proton and Wine
@@ -140,6 +140,11 @@ _Entries marked by a "*", are brand-new features from v3.3.x_
 - Clear the location history
 - Location names on the map
 - Sniper spawns
+- _*_ Persistent markers on the edge of the map, with their distance
+- _*_ Routes between points of interest
+- _*_ Place pins by clicking the map, and read in-game coordinates under the mouse
+- _*_ Icon size and marker name settings
+- _*_ Delete your screenshots from the app
 
 ## 🛠️ Settings
 
@@ -230,6 +235,7 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.1.1 - Clear the location history, GTK4 on Linux, fixes and security updates
 - [x] v3.2.0 - Location names, sniper spawns, updated POIs, accurate positions on Streets, faster zooming
 - [x] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, German, Portuguese, Dutch, Polish, Swedish, Finnish, Norwegian & in-game names
+- [x] v3.4.0 - Persistent markers and routes [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32), icon size setting [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39), screenshot deletion [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37), click to place pins
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
 - [ ] More POIs: loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Tips and Tricks pop-up
@@ -237,11 +243,9 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [ ] Tutorial video
 - [ ] Quests panel, with quest item locations [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Coop Team feature (without servers)
-- [ ] Icon size setting, for readable icons on every map [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39)
-- [ ] Option to auto delete screenshots [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37)
 - [ ] Zoom keyboard shortcuts, even when the app is not focused [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
-- [ ] Persistent POI markers on the edges of the map [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
-- [ ] Route creation between POIs [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
+- [ ] Change map automatically from the game logs [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
+- [ ] View the map in a browser over the local network [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
 - [ ] Floor switching [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] In-game map overlay, still to be investigated [#30](https://github.com/M4elstr0m/TarkovMapTracker/issues/30)
 

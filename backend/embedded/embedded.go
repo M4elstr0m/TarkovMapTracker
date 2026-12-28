@@ -50,6 +50,7 @@ type (
 	}
 
 	ReactPOI struct {
+		Key         string                    `json:"key"`
 		Type        string                    `json:"type"`
 		Name        string                    `json:"name"`
 		Description string                    `json:"description"`

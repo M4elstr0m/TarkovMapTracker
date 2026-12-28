@@ -5,6 +5,7 @@ import {
   POI_BASE_SIZE,
   scaleVar,
 } from "@/utils/markerScale";
+import { getPoiLayer } from "@/utils/poiAppearance";
 
 const locationNameStyle = {
   position: "absolute",
@@ -30,7 +31,7 @@ function LocationName({ poi }) {
     width: `${POI_BASE_SIZE}px`,
     height: `${POI_BASE_SIZE}px`,
     transform: `translate(-50%, -50%) ${COUNTER_MAP_ROTATION} scale(${scaleVar("location", "scale")})`,
-    zIndex: 5,
+    zIndex: getPoiLayer("locationName"),
     pointerEvents: "none",
   };
 

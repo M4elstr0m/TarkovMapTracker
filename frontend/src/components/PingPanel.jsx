@@ -44,14 +44,16 @@ const parseCoordinates = (coordinates) => {
   return numeric.every((num) => !isNaN(num)) ? numeric : null;
 };
 
-function PingPanel({ onClose, name }) {
+function PingPanel({ onClose, name, initialCoordinates }) {
   const { t } = useTranslation();
   const isExisting = !!name;
 
   const [savedPoi, setSavedPoi] = useState(null);
   const [poiName, setPoiName] = useState(() => t("pingPanel.defaultName"));
   const [description, setDescription] = useState("");
-  const [coordinates, setCoordinates] = useState([0, 0]);
+  const [coordinates, setCoordinates] = useState(
+    () => initialCoordinates ?? [0, 0],
+  );
 
   const [isSaved, setIsSaved] = useState(true); // only when existing
 
@@ -116,7 +118,7 @@ function PingPanel({ onClose, name }) {
 
     if (numericCoords) {
       setIsSaved(true);
-      AddCustomPOI(poiName, description, numericCoords);
+      await AddCustomPOI(poiName, description, numericCoords);
 
       await SaveCustomPOIs();
     }
@@ -180,6 +182,8 @@ function PingPanel({ onClose, name }) {
             <input
               type="text"
               value={poiName}
+              autoFocus={!!initialCoordinates}
+              onFocus={(e) => e.target.select()}
               placeholder={t("pingPanel.namePlaceholder")}
               onChange={(e) =>
                 edit(setPoiName, e.target.value.slice(0, NAME_MAX_LENGTH))

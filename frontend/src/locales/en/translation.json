@@ -45,7 +45,15 @@
     "clearAllArmed": "CLEAR ALL (ARMED)",
     "clearPreferences": "CLEAR PREFERENCES",
     "saved": "SAVED",
-    "saveConfig": "SAVE CONFIG"
+    "saveConfig": "SAVE CONFIG",
+    "iconSize": "Icon size",
+    "deleteScreenshots": "DELETE SCREENSHOTS",
+    "confirmDelete": "CONFIRM DELETION",
+    "screenshotsDeleted": "DELETED: {{count}}",
+    "markerNames": "Marker names",
+    "edgeNames": "Names on off-screen markers",
+    "allNames": "Name every marker",
+    "distances": "Distances to markers"
   },
   "pingPanel": {
     "statusStamp": "CUSTOM PIN PANEL",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Friendly Players",
     "friendlyHistory": "Friendly History",
     "allPois": "ALL POIS",
-    "localTime": "LOCAL TIME"
+    "localTime": "LOCAL TIME",
+    "trackHint": "Right-click a marker to track it",
+    "routePath": "Route path",
+    "nextStopPath": "Path to next stop",
+    "placeHint": "Click the map, Esc to cancel",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "A newer version of the application is available.",
     "update": "UPDATE",
     "maybeLater": "MAYBE LATER"
+  },
+  "route": {
+    "create": "Create route",
+    "title": "ROUTE",
+    "hint": "Click markers in order",
+    "done": "Done",
+    "undo": "Undo last",
+    "skip": "Skip",
+    "clear": "Clear route",
+    "stop": "STOP {{number}}/{{total}}",
+    "complete": "ROUTE COMPLETE",
+    "restart": "Restart",
+    "legUsed": "That leg is already in the route",
+    "recalculated": "Route recalculated"
   }
 }

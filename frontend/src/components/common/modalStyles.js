@@ -9,7 +9,7 @@ export const modalStyles = {
   label:
     "text-[10px] uppercase tracking-[0.2em] text-emerald-700 font-bold select-none",
   input:
-    "flex-1 bg-black/40 border border-emerald-900/40 px-3 py-2 text-xs text-emerald-400 outline-none focus:border-emerald-500/60 transition-colors placeholder:text-emerald-900",
+    "flex-1 bg-black/48 border border-emerald-900/40 px-3 py-2 text-xs text-emerald-400 outline-none focus:border-emerald-500/60 transition-colors placeholder:text-emerald-900",
   buttonPrimary:
     "flex-1 flex items-center justify-center bg-emerald-600 hover:bg-emerald-500 disabled:bg-emerald-900/40 disabled:text-emerald-800 text-black font-bold py-2.5 px-6 text-xs tracking-[0.2em] transition-all duration-200 select-none",
   buttonSecondary:

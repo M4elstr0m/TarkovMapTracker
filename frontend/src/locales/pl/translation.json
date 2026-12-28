@@ -45,7 +45,15 @@
     "clearAllArmed": "WYCZYŚĆ WSZYSTKO (UZBROJONE)",
     "clearPreferences": "WYCZYŚĆ PREFERENCJE",
     "saved": "ZAPISANO",
-    "saveConfig": "ZAPISZ USTAWIENIA"
+    "saveConfig": "ZAPISZ USTAWIENIA",
+    "iconSize": "Rozmiar ikon",
+    "deleteScreenshots": "USUŃ ZRZUTY EKRANU",
+    "confirmDelete": "POTWIERDŹ USUNIĘCIE",
+    "screenshotsDeleted": "USUNIĘTO: {{count}}",
+    "markerNames": "Nazwy znaczników",
+    "edgeNames": "Nazwy poza ekranem",
+    "allNames": "Nazwij wszystkie znaczniki",
+    "distances": "Odległości do znaczników"
   },
   "pingPanel": {
     "statusStamp": "PANEL WŁASNYCH ZNACZNIKÓW",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Sojusznicy",
     "friendlyHistory": "Historia sojuszników",
     "allPois": "WSZYSTKIE PUNKTY",
-    "localTime": "CZAS LOKALNY"
+    "localTime": "CZAS LOKALNY",
+    "trackHint": "Kliknij znacznik prawym przyciskiem, aby go śledzić",
+    "routePath": "Przebieg trasy",
+    "nextStopPath": "Droga do punktu",
+    "placeHint": "Kliknij mapę, Esc anuluje",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Skład celny",
@@ -399,5 +412,19 @@
     "description": "Dostępna jest nowsza wersja aplikacji.",
     "update": "ZAKTUALIZUJ",
     "maybeLater": "MOŻE PÓŹNIEJ"
+  },
+  "route": {
+    "create": "Utwórz trasę",
+    "title": "TRASA",
+    "hint": "Klikaj znaczniki po kolei",
+    "done": "Gotowe",
+    "undo": "Cofnij ostatni",
+    "skip": "Pomiń",
+    "clear": "Wyczyść trasę",
+    "stop": "PUNKT {{number}}/{{total}}",
+    "complete": "TRASA UKOŃCZONA",
+    "restart": "Od nowa",
+    "legUsed": "Ten odcinek już jest na trasie",
+    "recalculated": "Trasa przeliczona"
   }
 }

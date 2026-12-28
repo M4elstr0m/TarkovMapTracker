@@ -45,7 +45,15 @@
     "clearAllArmed": "ALLES LÖSCHEN (SCHARF)",
     "clearPreferences": "EINSTELLUNGEN LÖSCHEN",
     "saved": "GESPEICHERT",
-    "saveConfig": "SPEICHERN"
+    "saveConfig": "SPEICHERN",
+    "iconSize": "Symbolgröße",
+    "deleteScreenshots": "BILDSCHIRMFOTOS LÖSCHEN",
+    "confirmDelete": "LÖSCHEN BESTÄTIGEN",
+    "screenshotsDeleted": "GELÖSCHT: {{count}}",
+    "markerNames": "Markierungsnamen",
+    "edgeNames": "Namen am Bildschirmrand",
+    "allNames": "Alle Markierungen benennen",
+    "distances": "Entfernungen zu Markierungen"
   },
   "pingPanel": {
     "statusStamp": "EIGENE MARKIERUNGEN",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Verbündete Spieler",
     "friendlyHistory": "Verlauf der Verbündeten",
     "allPois": "ALLE ORTE",
-    "localTime": "ORTSZEIT"
+    "localTime": "ORTSZEIT",
+    "trackHint": "Rechtsklick auf eine Markierung, um sie zu verfolgen",
+    "routePath": "Routenverlauf",
+    "nextStopPath": "Weg zum nächsten Stopp",
+    "placeHint": "Auf die Karte klicken, Esc bricht ab",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "Eine neuere Version der Anwendung ist verfügbar.",
     "update": "AKTUALISIEREN",
     "maybeLater": "VIELLEICHT SPÄTER"
+  },
+  "route": {
+    "create": "Route erstellen",
+    "title": "ROUTE",
+    "hint": "Markierungen der Reihe nach anklicken",
+    "done": "Fertig",
+    "undo": "Letzten entfernen",
+    "skip": "Überspringen",
+    "clear": "Route löschen",
+    "stop": "STOPP {{number}}/{{total}}",
+    "complete": "ROUTE BEENDET",
+    "restart": "Neu starten",
+    "legUsed": "Dieser Abschnitt ist schon Teil der Route",
+    "recalculated": "Route neu berechnet"
   }
 }

@@ -1,6 +1,7 @@
 package client
 
 import (
+	"fmt"
 	"log"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
@@ -71,6 +72,7 @@ func (a *App) FetchCurrentMapPOIs() map[string][]embedded.ReactPOI {
 			var x, y, _ float64 = coords.Convert()
 
 			pois = append(pois, embedded.ReactPOI{
+				Key:         fmt.Sprintf("%s:%g,%g", poiType, poi.Coordinates[0], poi.Coordinates[1]),
 				Type:        poiType,
 				Name:        poi.Name,
 				Description: poi.Description,

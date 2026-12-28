@@ -38,13 +38,13 @@ function toPoiVariables(variant, { size, ...others }) {
   ];
 }
 
-export function getMarkerScaleVariables(zoomPercent) {
+export function getMarkerScaleVariables(zoomPercent, userScale = 1) {
   return Object.fromEntries(
     Object.entries(MARKER_SCALES).flatMap(([variant, properties]) => {
       const values = Object.fromEntries(
         Object.entries(properties).map(([property, range]) => [
           property,
-          interpolate(range, zoomPercent),
+          interpolate(range, zoomPercent) * userScale,
         ]),
       );
 

@@ -8,40 +8,38 @@
 //     extractShared: IconExtractShared,
 // };
 
-import { memo } from "react";
+import { memo, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import GlowIcon from "@components/common/GlowIcon";
+import { cn } from "@/utils/cn";
 import { useViewportCulling } from "@/hooks/useViewportCulling";
-import { indexByFileName } from "@/utils/assets";
 import {
   COUNTER_MAP_ROTATION,
   POI_BASE_SIZE,
   scaleVar,
 } from "@/utils/markerScale";
+import {
+  getPoiColor,
+  getPoiDisplayName,
+  getPoiLayer,
+  hasPoiCaption,
+  POI_ASSETS,
+  SECONDARY_LABEL_TYPES,
+} from "@/utils/poiAppearance";
 
-// This creates an object where keys are file paths and values are the image URLs
-const icons = import.meta.glob("@assets/icons/POIs/*.png", {
-  eager: true,
-  import: "default",
-});
-
-const POI_ASSETS = indexByFileName(icons);
-
-const SECONDARY_LABEL_TYPES = ["btrStop"];
-
-const EXTRACT_COLORS = {
-  extractPmc: "#01E599", // Green
-  extractScav: "#E59400", // Yellow
-  extractShared: "#01E4E5", // Cyan
-  extractTransit: "#E53500", // Red
-  custom: "#FEFEFE",
-};
-
-const DEFAULT_EXTRACT_COLOR = "#01E599"; // Default Green
-
-function MapPOI({ poi, mapName, onSelectCustomPOI }) {
+function MapPOI({
+  poi,
+  mapName,
+  onSelectCustomPOI,
+  isTracked,
+  onToggleTracked,
+  onPickStop,
+  stopNumber,
+  showAllNames,
+}) {
   const { t } = useTranslation();
   const containerRef = useViewportCulling();
+  const pressedAt = useRef(null);
 
   if (!(poi.type in POI_ASSETS)) {
     return null;
@@ -50,14 +48,10 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
   const isExtract = poi.type.startsWith("extract");
   const isCustom = poi.type === "custom";
   const isSecondaryLabel = SECONDARY_LABEL_TYPES.includes(poi.type);
-  const hasCaption = isExtract || isCustom || isSecondaryLabel;
-
-  const displayName =
-    isExtract || isSecondaryLabel
-      ? t(`extracts.${poi.type}.${mapName}.${poi.name}`, {
-          defaultValue: poi.name,
-        })
-      : poi.name;
+  const hasCaption = hasPoiCaption(poi.type, showAllNames);
+  const isMinorLabel = !isExtract && !isCustom && !isSecondaryLabel;
+  const isEditable = isCustom && !onPickStop;
+  const displayName = getPoiDisplayName(t, poi, mapName);
 
   const variant =
     (isCustom && "custom") ||
@@ -66,7 +60,23 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
     "loot";
   const scale = scaleVar(variant, "scale");
   const unscaled = (length) => `calc(${length} / ${scale})`;
-  const color = EXTRACT_COLORS[poi.type] ?? DEFAULT_EXTRACT_COLOR;
+  const color = getPoiColor(poi.type);
+  // panning starts and ends on the same marker, only a still press is a pick
+  const isStillPress = (e) =>
+    !pressedAt.current ||
+    Math.hypot(
+      e.clientX - pressedAt.current.x,
+      e.clientY - pressedAt.current.y,
+    ) < 5;
+
+  const handleClick = (e) => {
+    if (onPickStop) {
+      if (isStillPress(e)) onPickStop(poi.key);
+    } else if (isCustom) {
+      onSelectCustomPOI(poi.name);
+    }
+  };
+
   const iconLabel = poi.type + ": " + displayName + " (POI)";
 
   const containerStyle = {
@@ -78,7 +88,7 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
     // This centers the entire "player box" on the coordinates, and cancels
     // out the map's own rotation so the icon+caption stay screen-upright
     transform: `translate(-50%, -50%) ${COUNTER_MAP_ROTATION} scale(${scale})`,
-    zIndex: isCustom ? 8 : isExtract ? 7 : 6,
+    zIndex: getPoiLayer(poi.type),
   };
 
   const captionStyle = {
@@ -110,19 +120,56 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
     pointerEvents: "none",
   };
 
+  // same look as the location names
+  const pinLabelStyle = {
+    fontSize: unscaled(
+      `${POI_BASE_SIZE * 0.3}px * ${scaleVar("location", "scale")}`,
+    ),
+    WebkitTextStroke: "0.2em black",
+    color: "#FFFFFF",
+    textShadow: "none",
+  };
+
+  // sized off the location names, the marker itself shrinks far more on zoom
+  const minorLabelStyle = {
+    fontSize: unscaled(
+      `${POI_BASE_SIZE * 0.22}px * ${scaleVar("location", "scale")}`,
+    ),
+    WebkitTextStroke: "0.15em black",
+    color: "#FFFFFF",
+    textShadow: "none",
+  };
+
   return (
-    <span ref={containerRef} style={containerStyle}>
+    <span ref={containerRef} style={containerStyle} data-poi-key={poi.key}>
       {hasCaption && (
-        <span style={captionStyle} className="uppercase">
+        <span
+          style={{
+            ...captionStyle,
+            ...(isMinorLabel && minorLabelStyle),
+            ...(isCustom && pinLabelStyle),
+          }}
+          className="uppercase"
+        >
           {displayName}
         </span>
       )}
       <span
-        onClick={() => {
-          if (isCustom) onSelectCustomPOI(poi.name);
+        onMouseDown={(e) => {
+          pressedAt.current = { x: e.clientX, y: e.clientY };
         }}
-        className="map-marker relative block size-full"
+        onClick={handleClick}
+        onContextMenu={(e) => {
+          e.preventDefault();
+          onToggleTracked(poi.key);
+        }}
+        className={cn("map-marker relative block size-full", {
+          "cursor-pointer": onPickStop,
+          "cursor-edit": isEditable,
+        })}
       >
+        {isTracked && <span className={S.trackedRing} />}
+        {stopNumber && <span className={S.stopNumber}>{stopNumber}</span>}
         {isExtract || isCustom ? (
           <GlowIcon
             src={POI_ASSETS[poi.type]}
@@ -144,3 +191,10 @@ function MapPOI({ poi, mapName, onSelectCustomPOI }) {
 }
 
 export default memo(MapPOI);
+
+const S = {
+  stopNumber:
+    "pointer-events-none absolute -right-[35px] -top-[25px] z-10 flex h-[65px] min-w-[65px] whitespace-nowrap px-[12px] items-center justify-center rounded-full border-[6px] border-emerald-500 bg-black font-mono text-[36px] font-bold text-emerald-400",
+  trackedRing:
+    "pointer-events-none absolute -inset-[22px] rounded-full border-[8px] border-white shadow-[0_0_0_5px_black] animate-pulse",
+};

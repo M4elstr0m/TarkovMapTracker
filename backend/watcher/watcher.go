@@ -50,6 +50,10 @@ func (s *WatcherService) listen() {
 
 				player.Self.UseData(playerCoordinates)
 
+				if playerCoordinates.Valid {
+					advanceRoute(app, playerCoordinates.X, playerCoordinates.Z)
+				}
+
 				// playerCoordinates.Time.Hours() HEREEEEE send data with event to time display
 
 				app.Event.EmitEvent(&application.CustomEvent{
@@ -66,6 +70,25 @@ func (s *WatcherService) listen() {
 			log.Println(glu.Warning()+"watcher error:", err)
 		}
 	}
+}
+
+// config.Mutex must be held
+func advanceRoute(app *application.App, x, z float64) {
+	var mapName string = config.Current.CurrentMap
+	var route config.Config_Route = config.Current.Routes[mapName]
+
+	next, recalculated := route.Advance(x, z)
+	if next.Reached == route.Reached {
+		return
+	}
+
+	config.Current.SetRoute(mapName, next)
+	_ = config.Current.Save()
+
+	app.Event.EmitEvent(&application.CustomEvent{
+		Name: "tmt:map:route-change",
+		Data: map[string]any{"map": mapName, "route": next, "recalculated": recalculated},
+	})
 }
 
 func (s *WatcherService) Replace(path string) {

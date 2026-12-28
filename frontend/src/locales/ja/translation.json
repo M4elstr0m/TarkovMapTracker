@@ -45,7 +45,15 @@
     "clearAllArmed": "すべて消去（有効）",
     "clearPreferences": "設定を消去",
     "saved": "保存しました",
-    "saveConfig": "設定を保存"
+    "saveConfig": "設定を保存",
+    "iconSize": "アイコンのサイズ",
+    "deleteScreenshots": "スクリーンショットを削除",
+    "confirmDelete": "削除を確認",
+    "screenshotsDeleted": "削除しました: {{count}}",
+    "markerNames": "マーカー名",
+    "edgeNames": "画面外マーカーの名前",
+    "allNames": "すべてのマーカー名を表示",
+    "distances": "マーカーまでの距離"
   },
   "pingPanel": {
     "statusStamp": "カスタムピンパネル",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "味方プレイヤー",
     "friendlyHistory": "味方の履歴",
     "allPois": "すべての地点",
-    "localTime": "現地時間"
+    "localTime": "現地時間",
+    "trackHint": "マーカーを右クリックで追跡",
+    "routePath": "ルートの線",
+    "nextStopPath": "次の目標への線",
+    "placeHint": "マップをクリック、Escで中止",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "新しいバージョンのアプリケーションが利用可能です。",
     "update": "更新",
     "maybeLater": "後で"
+  },
+  "route": {
+    "create": "ルートを作成",
+    "title": "ルート",
+    "hint": "順番にマーカーをクリック",
+    "done": "完了",
+    "undo": "最後を取り消す",
+    "skip": "スキップ",
+    "clear": "ルートを消去",
+    "stop": "目標 {{number}}/{{total}}",
+    "complete": "ルート完了",
+    "restart": "最初から",
+    "legUsed": "その区間はすでにルートにあります",
+    "recalculated": "ルートを再計算しました"
   }
 }

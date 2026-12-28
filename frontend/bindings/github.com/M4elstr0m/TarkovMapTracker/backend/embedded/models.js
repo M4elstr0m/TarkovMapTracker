@@ -12,6 +12,13 @@ export class ReactPOI {
      * @param {Partial<ReactPOI>} [$$source = {}] - The source object to create the ReactPOI.
      */
     constructor($$source = {}) {
+        if (!("key" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["key"] = "";
+        }
         if (!("type" in $$source)) {
             /**
              * @member
@@ -50,10 +57,10 @@ export class ReactPOI {
      * @returns {ReactPOI}
      */
     static createFrom($$source = {}) {
-        const $$createField3_0 = $$createType0;
+        const $$createField4_0 = $$createType0;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("coordinates" in $$parsedSource) {
-            $$parsedSource["coordinates"] = $$createField3_0($$parsedSource["coordinates"]);
+            $$parsedSource["coordinates"] = $$createField4_0($$parsedSource["coordinates"]);
         }
         return new ReactPOI(/** @type {Partial<ReactPOI>} */($$parsedSource));
     }

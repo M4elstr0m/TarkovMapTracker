@@ -54,6 +54,20 @@ export class ReactPlayer {
              */
             this["valid"] = false;
         }
+        if (!("game_x" in $$source)) {
+            /**
+             * @member
+             * @type {number}
+             */
+            this["game_x"] = 0;
+        }
+        if (!("game_z" in $$source)) {
+            /**
+             * @member
+             * @type {number}
+             */
+            this["game_z"] = 0;
+        }
         if (!("is_self" in $$source)) {
             /**
              * @member
@@ -78,10 +92,10 @@ export class ReactPlayer {
      * @returns {ReactPlayer}
      */
     static createFrom($$source = {}) {
-        const $$createField6_0 = $$createType1;
+        const $$createField8_0 = $$createType1;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("history" in $$parsedSource) {
-            $$parsedSource["history"] = $$createField6_0($$parsedSource["history"]);
+            $$parsedSource["history"] = $$createField8_0($$parsedSource["history"]);
         }
         return new ReactPlayer(/** @type {Partial<ReactPlayer>} */($$parsedSource));
     }

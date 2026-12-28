@@ -45,7 +45,15 @@
     "clearAllArmed": "TØM ALT (AKTIVERT)",
     "clearPreferences": "TØM BRUKERVALG",
     "saved": "LAGRET",
-    "saveConfig": "LAGRE KONFIGURASJON"
+    "saveConfig": "LAGRE KONFIGURASJON",
+    "iconSize": "Ikonstørrelse",
+    "deleteScreenshots": "SLETT SKJERMBILDER",
+    "confirmDelete": "BEKREFT SLETTING",
+    "screenshotsDeleted": "SLETTET: {{count}}",
+    "markerNames": "Markørnavn",
+    "edgeNames": "Navn utenfor skjermen",
+    "allNames": "Navngi alle markører",
+    "distances": "Avstander til markører"
   },
   "pingPanel": {
     "statusStamp": "PANEL FOR EGNE MARKØRER",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Vennlige spillere",
     "friendlyHistory": "Venners historikk",
     "allPois": "ALLE PUNKTER",
-    "localTime": "LOKAL TID"
+    "localTime": "LOKAL TID",
+    "trackHint": "Høyreklikk på en markør for å følge den",
+    "routePath": "Rutelinje",
+    "nextStopPath": "Vei til neste stopp",
+    "placeHint": "Klikk på kartet, Esc avbryter",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "En nyere versjon av programmet er tilgjengelig.",
     "update": "OPPDATER",
     "maybeLater": "KANSKJE SENERE"
+  },
+  "route": {
+    "create": "Lag rute",
+    "title": "RUTE",
+    "hint": "Klikk på markørene i rekkefølge",
+    "done": "Ferdig",
+    "undo": "Angre siste",
+    "skip": "Hopp over",
+    "clear": "Fjern ruten",
+    "stop": "STOPP {{number}}/{{total}}",
+    "complete": "RUTEN ER FULLFØRT",
+    "restart": "Start på nytt",
+    "legUsed": "Den strekningen er allerede i ruten",
+    "recalculated": "Ruten er beregnet på nytt"
   }
 }

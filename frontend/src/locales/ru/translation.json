@@ -45,7 +45,15 @@
     "clearAllArmed": "ПОЛНАЯ ОЧИСТКА (АКТИВНА)",
     "clearPreferences": "ОЧИСТИТЬ НАСТРОЙКИ",
     "saved": "СОХРАНЕНО",
-    "saveConfig": "СОХРАНИТЬ"
+    "saveConfig": "СОХРАНИТЬ",
+    "iconSize": "Размер значков",
+    "deleteScreenshots": "УДАЛИТЬ СНИМКИ",
+    "confirmDelete": "ПОДТВЕРДИТЬ УДАЛЕНИЕ",
+    "screenshotsDeleted": "УДАЛЕНО: {{count}}",
+    "markerNames": "Названия меток",
+    "edgeNames": "Названия за краем экрана",
+    "allNames": "Подписывать все метки",
+    "distances": "Расстояния до меток"
   },
   "pingPanel": {
     "statusStamp": "ПАНЕЛЬ ПОЛЬЗОВАТЕЛЬСКИХ МЕТОК",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Союзные игроки",
     "friendlyHistory": "История союзников",
     "allPois": "ВСЕ ТОЧКИ",
-    "localTime": "МЕСТНОЕ ВРЕМЯ"
+    "localTime": "МЕСТНОЕ ВРЕМЯ",
+    "trackHint": "Щёлкните метку правой кнопкой, чтобы отслеживать её",
+    "routePath": "Линия маршрута",
+    "nextStopPath": "Путь к цели",
+    "placeHint": "Щёлкните карту, Esc отменяет",
+    "distance": "{{meters}} м"
   },
   "mapNames": {
     "customs": "Таможня",
@@ -399,5 +412,19 @@
     "description": "Доступна новая версия приложения.",
     "update": "ОБНОВИТЬ",
     "maybeLater": "ПОЗЖЕ"
+  },
+  "route": {
+    "create": "Создать маршрут",
+    "title": "МАРШРУТ",
+    "hint": "Щёлкайте метки по порядку",
+    "done": "Готово",
+    "undo": "Отменить последнюю",
+    "skip": "Пропустить",
+    "clear": "Очистить маршрут",
+    "stop": "ТОЧКА {{number}}/{{total}}",
+    "complete": "МАРШРУТ ПРОЙДЕН",
+    "restart": "Начать заново",
+    "legUsed": "Этот отрезок уже есть в маршруте",
+    "recalculated": "Маршрут перестроен"
   }
 }

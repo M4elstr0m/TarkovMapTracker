@@ -45,7 +45,15 @@
     "clearAllArmed": "TYHJENNÄ KAIKKI (VIRITETTY)",
     "clearPreferences": "TYHJENNÄ ASETUKSET",
     "saved": "TALLENNETTU",
-    "saveConfig": "TALLENNA ASETUKSET"
+    "saveConfig": "TALLENNA ASETUKSET",
+    "iconSize": "Kuvakkeiden koko",
+    "deleteScreenshots": "POISTA KUVAKAAPPAUKSET",
+    "confirmDelete": "VAHVISTA POISTO",
+    "screenshotsDeleted": "POISTETTU: {{count}}",
+    "markerNames": "Merkkien nimet",
+    "edgeNames": "Nimet näytön ulkopuolella",
+    "allNames": "Nimeä kaikki merkit",
+    "distances": "Etäisyydet merkkeihin"
   },
   "pingPanel": {
     "statusStamp": "OMIEN MERKKIEN PANEELI",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Liittolaispelaajat",
     "friendlyHistory": "Liittolaisten historia",
     "allPois": "KAIKKI KOHTEET",
-    "localTime": "PAIKALLINEN AIKA"
+    "localTime": "PAIKALLINEN AIKA",
+    "trackHint": "Seuraa merkkiä napsauttamalla sitä hiiren oikealla",
+    "routePath": "Reittiviiva",
+    "nextStopPath": "Tie seuraavaan kohteeseen",
+    "placeHint": "Napsauta karttaa, Esc peruuttaa",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "Sovelluksesta on saatavilla uudempi versio.",
     "update": "PÄIVITÄ",
     "maybeLater": "EHKÄ MYÖHEMMIN"
+  },
+  "route": {
+    "create": "Luo reitti",
+    "title": "REITTI",
+    "hint": "Napsauta merkkejä järjestyksessä",
+    "done": "Valmis",
+    "undo": "Kumoa viimeisin",
+    "skip": "Ohita",
+    "clear": "Tyhjennä reitti",
+    "stop": "KOHDE {{number}}/{{total}}",
+    "complete": "REITTI VALMIS",
+    "restart": "Aloita alusta",
+    "legUsed": "Tämä osuus on jo reitillä",
+    "recalculated": "Reitti laskettu uudelleen"
   }
 }

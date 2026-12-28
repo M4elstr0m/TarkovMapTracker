@@ -31,7 +31,7 @@ function Footer({ config, setConfig }) {
         </span>
 
         {/* Main HUD bar */}
-        <div className={S.layout.controlsGroup}>
+        <div data-hud className={S.layout.controlsGroup}>
           <MapSelector />
 
           <button
@@ -61,7 +61,7 @@ const S = {
     footerWrapper:
       "fixed bottom-0 left-0 w-full flex flex-col items-center justify-center pb-6 pointer-events-none z-990 select-none",
     controlsGroup:
-      "flex items-center gap-4 pointer-events-auto bg-[#0a0a0a]/90 p-2 border border-emerald-900/40 shadow-2xl select-none",
+      "flex items-center gap-4 pointer-events-auto bg-[#0a0a0a]/96 p-2 border border-emerald-900/40 shadow-2xl select-none",
   },
   decor: {
     button:

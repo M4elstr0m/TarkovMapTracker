@@ -45,7 +45,15 @@
     "clearAllArmed": "ALLES WISSEN (GEACTIVEERD)",
     "clearPreferences": "VOORKEUREN WISSEN",
     "saved": "OPGESLAGEN",
-    "saveConfig": "CONFIGURATIE OPSLAAN"
+    "saveConfig": "CONFIGURATIE OPSLAAN",
+    "iconSize": "Pictogramgrootte",
+    "deleteScreenshots": "SCHERMAFDRUKKEN WISSEN",
+    "confirmDelete": "WISSEN BEVESTIGEN",
+    "screenshotsDeleted": "GEWIST: {{count}}",
+    "markerNames": "Markeringsnamen",
+    "edgeNames": "Namen buiten beeld",
+    "allNames": "Alle markeringen benoemen",
+    "distances": "Afstanden tot markeringen"
   },
   "pingPanel": {
     "statusStamp": "PANEEL VOOR EIGEN MARKERINGEN",
@@ -73,7 +81,12 @@
     "friendlyPlayers": "Bevriende spelers",
     "friendlyHistory": "Geschiedenis van vrienden",
     "allPois": "ALLE PUNTEN",
-    "localTime": "PLAATSELIJKE TIJD"
+    "localTime": "PLAATSELIJKE TIJD",
+    "trackHint": "Rechtsklik op een markering om die te volgen",
+    "routePath": "Routelijn",
+    "nextStopPath": "Weg naar volgende stop",
+    "placeHint": "Klik op de kaart, Esc annuleert",
+    "distance": "{{meters}} m"
   },
   "mapNames": {
     "customs": "Customs",
@@ -399,5 +412,19 @@
     "description": "Er is een nieuwere versie van de toepassing beschikbaar.",
     "update": "BIJWERKEN",
     "maybeLater": "LATER"
+  },
+  "route": {
+    "create": "Route maken",
+    "title": "ROUTE",
+    "hint": "Klik de markeringen op volgorde aan",
+    "done": "Klaar",
+    "undo": "Laatste ongedaan maken",
+    "skip": "Overslaan",
+    "clear": "Route wissen",
+    "stop": "STOP {{number}}/{{total}}",
+    "complete": "ROUTE VOLTOOID",
+    "restart": "Opnieuw starten",
+    "legUsed": "Dat traject zit al in de route",
+    "recalculated": "Route herberekend"
   }
 }

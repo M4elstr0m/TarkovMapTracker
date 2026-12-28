@@ -13,7 +13,7 @@ function TimeDisplay({ time }) {
   const Icon = hour >= DAY_START_HOUR && hour < DAY_END_HOUR ? Sun : Moon;
 
   return (
-    <div className={S.wrapper}>
+    <div data-hud className={S.wrapper}>
       <div className={S.box}>
         <div className={S.header}>
           <Icon size={12} className={S.icon} />
@@ -30,7 +30,7 @@ export default TimeDisplay;
 const S = {
   wrapper:
     "fixed top-8 left-1/2 -translate-x-1/2 w-min z-50 pointer-events-none select-none",
-  box: "flex flex-col items-center justify-center bg-black/60 border border-emerald-900/60 px-6 py-1 pointer-events-auto min-w-[120px] select-none",
+  box: "flex flex-col items-center justify-center bg-black/68 border border-emerald-900/60 px-6 py-1 pointer-events-auto min-w-[120px] select-none",
   header: "flex items-center gap-2 animate-pulse select-none",
   label: "text-[8px] text-emerald-600 tracking-tighter uppercase font-bold",
   icon: "text-emerald-500/40",

@@ -14,6 +14,9 @@ import {
   Crosshair,
   Check,
   Eraser,
+  Trash,
+  Scaling,
+  Tag,
 } from "lucide-react";
 import {
   OpenScreenshotsFolder,
@@ -25,6 +28,7 @@ import {
   SetClearLogsOnExit,
   SetClearAllDataOnExit,
   ClearLocationHistory,
+  DeleteScreenshots,
 } from "@bindings/client/app";
 import i18n, { SUPPORTED_LOCALES } from "../i18n";
 import { cn } from "@/utils/cn";
@@ -34,6 +38,7 @@ import ModalFrame from "@components/common/ModalFrame";
 import ModalHeader from "@components/common/ModalHeader";
 import FieldSection from "@components/common/FieldSection";
 import UndoButton from "@components/common/UndoButton";
+import Select from "@components/common/Select";
 import { modalStyles } from "@components/common/modalStyles";
 
 const USERNAME_MAX_LENGTH = 20;
@@ -43,10 +48,20 @@ const EDITABLE_KEYS = [
   "screenshots_path",
   "locale",
   "auto_find_player",
+  "icon_scale",
+  "show_edge_names",
+  "show_all_names",
+  "show_distances",
 ];
 
 const pickEditable = (config) =>
   Object.fromEntries(EDITABLE_KEYS.map((key) => [key, config[key]]));
+
+const NAME_OPTIONS = [
+  { key: "show_edge_names", label: "settings.edgeNames" },
+  { key: "show_all_names", label: "settings.allNames" },
+  { key: "show_distances", label: "settings.distances" },
+];
 
 function ArmedToggle({
   armed,
@@ -83,6 +98,9 @@ function SettingsPanel({ config, setConfig, onClose }) {
 
   const [isHistoryCleared, setIsHistoryCleared] = useState(false);
 
+  const [isDeleteArmed, setIsDeleteArmed] = useState(false);
+  const [deletedCount, setDeletedCount] = useState(null);
+
   const { isVisible, close } = useModalTransition(onClose);
 
   const editDraft = (key, value) => {
@@ -105,14 +123,41 @@ function SettingsPanel({ config, setConfig, onClose }) {
     setIsHistoryCleared(true);
   };
 
-  const handleSave = () => {
+  const handleDeleteScreenshots = async () => {
+    if (!isDeleteArmed) {
+      setIsDeleteArmed(true);
+      return;
+    }
+
+    setIsDeleteArmed(false);
+    setDeletedCount(await DeleteScreenshots());
+  };
+
+  const deleteLabel = () => {
+    if (deletedCount !== null) {
+      return t("settings.screenshotsDeleted", { count: deletedCount });
+    }
+    return isDeleteArmed
+      ? t("settings.confirmDelete")
+      : t("settings.deleteScreenshots");
+  };
+
+  const handleSave = async () => {
     setIsSaved(true);
 
     const changedKeys = EDITABLE_KEYS.filter((key) => !isUnchanged(key));
     const hasChanged = (key) => changedKeys.includes(key);
 
-    if (hasChanged("locale") || hasChanged("auto_find_player")) {
-      PushConfig({ ...config, ...draft });
+    const pushedKeys = [
+      "locale",
+      "auto_find_player",
+      "icon_scale",
+      "show_edge_names",
+      "show_all_names",
+      "show_distances",
+    ];
+    if (pushedKeys.some(hasChanged)) {
+      await PushConfig({ ...config, ...draft });
     }
 
     if (hasChanged("username")) {
@@ -141,7 +186,12 @@ function SettingsPanel({ config, setConfig, onClose }) {
         title={t("settings.title")}
       />
 
-      <div className={cn(modalStyles.contentBody, "gap-4")}>
+      <div
+        className={cn(
+          modalStyles.contentBody,
+          "gap-6 max-h-[calc(100vh-17rem)] overflow-y-auto pr-2 custom-scrollbar *:shrink-0",
+        )}
+      >
         {/* Username & Language Section */}
         <div className="grid grid-cols-2 gap-3">
           <FieldSection icon={User} label={t("settings.username")}>
@@ -161,17 +211,15 @@ function SettingsPanel({ config, setConfig, onClose }) {
 
           <FieldSection icon={Globe} label={t("settings.language")}>
             <div className="flex gap-2">
-              <select
+              <Select
                 value={draft.locale}
-                onChange={(e) => editDraft("locale", e.target.value)}
-                className={cn(modalStyles.input, "min-w-0")}
-              >
-                {SUPPORTED_LOCALES.map((locale) => (
-                  <option key={locale} value={locale}>
-                    {t(`languages.${locale}`)}
-                  </option>
-                ))}
-              </select>
+                options={SUPPORTED_LOCALES.map((locale) => ({
+                  value: locale,
+                  label: t(`languages.${locale}`),
+                }))}
+                onChange={(locale) => editDraft("locale", locale)}
+                className="min-w-0"
+              />
               <UndoButton
                 onClick={() => revertDraft("locale")}
                 disabled={isUnchanged("locale")}
@@ -194,6 +242,20 @@ function SettingsPanel({ config, setConfig, onClose }) {
               disabled={isUnchanged("screenshots_path")}
             />
           </div>
+          <button
+            onClick={handleDeleteScreenshots}
+            onBlur={() => setIsDeleteArmed(false)}
+            disabled={deletedCount !== null}
+            className={cn(
+              modalStyles.buttonSecondary,
+              "w-full mt-2",
+              isDeleteArmed &&
+                "border-red-700/60 bg-red-900/20 text-red-500 hover:bg-red-900/40",
+            )}
+          >
+            <Trash size={12} className="mr-2 shrink-0 opacity-50" />
+            {deleteLabel()}
+          </button>
         </FieldSection>
 
         {/* Map Behavior Section */}
@@ -233,6 +295,39 @@ function SettingsPanel({ config, setConfig, onClose }) {
                 : t("settings.clearHistory")}
             </button>
           </div>
+        </FieldSection>
+
+        <FieldSection
+          icon={Scaling}
+          label={`${t("settings.iconSize")}: ${draft.icon_scale}%`}
+        >
+          <input
+            type="range"
+            min={50}
+            max={250}
+            step={10}
+            value={draft.icon_scale}
+            onChange={(e) => editDraft("icon_scale", Number(e.target.value))}
+            onDoubleClick={() => editDraft("icon_scale", 100)}
+            className="w-full h-1 accent-emerald-500 cursor-pointer bg-emerald-900/40 appearance-none"
+          />
+        </FieldSection>
+
+        <FieldSection icon={Tag} label={t("settings.markerNames")}>
+          {NAME_OPTIONS.map(({ key, label }) => (
+            <label
+              key={key}
+              className="flex items-center justify-between gap-2 py-1 text-[10px] font-bold tracking-[0.1em] uppercase text-emerald-600 cursor-pointer select-none"
+            >
+              <span>{t(label)}</span>
+              <input
+                type="checkbox"
+                checked={!!draft[key]}
+                onChange={() => editDraft(key, !draft[key])}
+                className="appearance-none shrink-0 w-3.5 h-3.5 border border-emerald-500/40 checked:bg-emerald-500 checked:border-emerald-400 hover:border-emerald-500 cursor-pointer transition-all"
+              />
+            </label>
+          ))}
         </FieldSection>
 
         {/* Quick Access Folders */}

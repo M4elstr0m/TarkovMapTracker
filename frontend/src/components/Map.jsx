@@ -1,16 +1,24 @@
-import { useState, useRef, useMemo, useCallback } from "react";
+import { useState, useRef, useMemo, useCallback, useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import { TransformWrapper, TransformComponent } from "react-zoom-pan-pinch";
 import MapImage from "@components/MapImage";
 import PingPanel from "@components/PingPanel";
 import PopupLayer from "@components/common/PopupLayer";
+import CursorCoordinates from "@components/map/CursorCoordinates";
 import FilterPanel from "@components/map/FilterPanel";
 import MapControls from "@components/map/MapControls";
 import PlayerLayer from "@components/map/PlayerLayer";
 import PoiLayer from "@components/map/PoiLayer";
+import RouteLayer from "@components/map/RouteLayer";
+import RoutePanel from "@components/map/RoutePanel";
 import TimeDisplay from "@components/map/TimeDisplay";
+import TrackedIndicators from "@components/map/TrackedIndicators";
+import { SetTrackedPOIs } from "@bindings/client/app";
 import { useDimensionsSync } from "@/hooks/useDimensionsSync";
 import { useMapData } from "@/hooks/useMapData";
+import { useRoute } from "@/hooks/useRoute";
+import { screenToGame } from "@/utils/coordinates";
+import { cn } from "@/utils/cn";
 import { getMarkerScaleVariables } from "@/utils/markerScale";
 
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
@@ -29,6 +37,22 @@ function Map({ config, setConfig }) {
 
   const [showPOICreationOverlay, setShowPOICreationOverlay] = useState(false);
   const [selectedCustomPOIName, setSelectedCustomPOIName] = useState(null);
+
+  // waiting for the click that drops a pin
+  const [isPlacingPin, setIsPlacingPin] = useState(false);
+  const [placedCoordinates, setPlacedCoordinates] = useState(null);
+  const pressedAt = useRef(null);
+
+  useEffect(() => {
+    if (!isPlacingPin) return;
+
+    const cancelOnEscape = (e) => {
+      if (e.key === "Escape") setIsPlacingPin(false);
+    };
+    window.addEventListener("keydown", cancelOnEscape);
+
+    return () => window.removeEventListener("keydown", cancelOnEscape);
+  }, [isPlacingPin]);
 
   const findPlayer = () =>
     transformWrapperRef.current?.zoomToElement("player-self");
@@ -58,6 +82,8 @@ function Map({ config, setConfig }) {
           current_map: mapName,
         }));
         setMapRotation(0);
+        route.cancel();
+        setIsPlacingPin(false);
       },
     });
 
@@ -70,6 +96,124 @@ function Map({ config, setConfig }) {
   );
 
   const dimensions = useDimensionsSync(containerRef, reloadMarkers);
+
+  const trackedKeys = useMemo(
+    () => config.tracked_pois?.[config.current_map] ?? [],
+    [config.tracked_pois, config.current_map],
+  );
+
+  const route = useRoute(config, setConfig, mapPOIs);
+  const { stopPOIs, currentStop } = route;
+  const showRoutePath = !!config.mapdisplayfilter_route_path;
+
+  const isRouteDone = !route.isCreating && route.reached >= route.total;
+
+  // a revisited marker carries every one of its positions in the route
+  const stopNumbers = useMemo(() => {
+    const numbers = new globalThis.Map();
+    if (isRouteDone) return numbers;
+
+    stopPOIs.forEach((poi, i) => {
+      const isShown = route.isCreating || showRoutePath || i === route.reached;
+      if (!poi || !isShown) return;
+
+      const previous = numbers.get(poi.key);
+      numbers.set(poi.key, previous ? `${previous}·${i + 1}` : `${i + 1}`);
+    });
+
+    return numbers;
+  }, [isRouteDone, stopPOIs, route.isCreating, showRoutePath, route.reached]);
+
+  const routeLegs = useMemo(() => {
+    const points = stopPOIs.map((poi) => poi?.coordinates);
+    const isShown = route.isCreating || (showRoutePath && !isRouteDone);
+    const from = route.isCreating ? 0 : route.reached;
+    const self = playersData?.find((player) => player.is_self);
+
+    return {
+      walked: isShown ? points.slice(0, from + 1).filter(Boolean) : [],
+      ahead: isShown ? points.slice(from).filter(Boolean) : [],
+      toNext:
+        config.mapdisplayfilter_route_next && self?.valid && currentStop
+          ? [self, currentStop.coordinates]
+          : [],
+    };
+  }, [
+    stopPOIs,
+    route.isCreating,
+    route.reached,
+    showRoutePath,
+    isRouteDone,
+    playersData,
+    currentStop,
+    config.mapdisplayfilter_route_next,
+  ]);
+
+  // distances are only shown once a screenshot has located the player
+  const distanceOrigin = config.show_distances
+    ? playersData?.find((player) => player.is_self && player.valid)
+    : undefined;
+
+  const trackedPOIs = useMemo(
+    () =>
+      Object.values(mapPOIs ?? {})
+        .flatMap((poiList) => poiList ?? [])
+        .filter((poi) => trackedKeys.includes(poi.key)),
+    [mapPOIs, trackedKeys],
+  );
+
+  const edgePOIs = useMemo(
+    () =>
+      currentStop && !trackedPOIs.includes(currentStop)
+        ? [...trackedPOIs, currentStop]
+        : trackedPOIs,
+    [trackedPOIs, currentStop],
+  );
+
+  const toggleTracked = useCallback(
+    (key) => {
+      const keys = trackedKeys.includes(key)
+        ? trackedKeys.filter((other) => other !== key)
+        : [...trackedKeys, key];
+
+      setConfig((prevConfig) => ({
+        ...prevConfig,
+        tracked_pois: {
+          ...prevConfig.tracked_pois,
+          [prevConfig.current_map]: keys,
+        },
+      }));
+      SetTrackedPOIs(config.current_map, keys);
+    },
+    [trackedKeys, config.current_map, setConfig],
+  );
+
+  const rememberPress = (e) => {
+    pressedAt.current = { x: e.clientX, y: e.clientY };
+  };
+
+  const placePin = (e) => {
+    if (!isPlacingPin) return;
+    // markers must not react to the click that places a pin on them
+    e.stopPropagation();
+
+    const start = pressedAt.current;
+    const hasPanned =
+      start && Math.hypot(e.clientX - start.x, e.clientY - start.y) >= 5;
+    const coordinates = screenToGame(
+      containerRef.current,
+      e.clientX,
+      e.clientY,
+      mapData,
+      mapRotation,
+    );
+    if (hasPanned || !coordinates) return;
+
+    setIsPlacingPin(false);
+    setSelectedCustomPOIName(null);
+    setPlacedCoordinates(coordinates);
+    setShowPOICreationOverlay(true);
+  };
 
   // Derived purely from the map's own config (xmin/xmax/zmin/zmax), never
   // from the live-measured "map-view" size below: sizing the wrapper off a
@@ -102,6 +246,9 @@ function Map({ config, setConfig }) {
           <PingPanel
             onClose={() => setShowPOICreationOverlay(false)}
             name={selectedCustomPOIName}
+            initialCoordinates={
+              selectedCustomPOIName ? undefined : placedCoordinates
+            }
           />
         </PopupLayer>
       )}
@@ -117,9 +264,22 @@ function Map({ config, setConfig }) {
           onResetView={() => transformWrapperRef.current?.resetTransform()}
           onFindPlayer={findPlayer}
           onAddPin={() => {
-            setSelectedCustomPOIName(null);
-            setShowPOICreationOverlay(!showPOICreationOverlay);
+            route.cancel();
+            setIsPlacingPin(!isPlacingPin);
           }}
+          isPlacingPin={isPlacingPin}
+          routeSlot={
+            <RoutePanel
+              route={{
+                ...route,
+                start: () => {
+                  setIsPlacingPin(false);
+                  route.start();
+                },
+              }}
+              mapName={config.current_map}
+            />
+          }
           rotation={mapRotation}
           onRotationChange={setMapRotation}
         >
@@ -135,8 +295,34 @@ function Map({ config, setConfig }) {
         {/* TOP CENTER: TIME DISPLAY */}
         <TimeDisplay time={inGameTime} />
 
+        <TrackedIndicators
+          pois={edgePOIs}
+          stopNumbers={stopNumbers}
+          showNames={config.show_edge_names}
+          showAllNames={config.show_all_names}
+          player={distanceOrigin}
+          nextStopKey={currentStop?.key}
+          mapName={config.current_map}
+          onSelect={(element) =>
+            transformWrapperRef.current?.zoomToElement(element, zoomLevel)
+          }
+          onUntrack={toggleTracked}
+        />
+
+        <CursorCoordinates
+          mapRef={containerRef}
+          mapData={mapData}
+          rotation={mapRotation}
+          isPlacing={isPlacingPin}
+        />
+
         <div
-          className="h-[65vh] w-auto border border-gray-300 overflow-visible relative"
+          onMouseDownCapture={rememberPress}
+          onClickCapture={placePin}
+          className={cn(
+            "h-[65vh] w-auto border border-gray-300 overflow-visible relative",
+            isPlacingPin && "cursor-crosshair [&_*]:!cursor-crosshair",
+          )}
           style={{
             aspectRatio: mapAspectRatio ?? undefined,
             borderWidth: `${displayFrameBorder ? "1" : "0"}px`,
@@ -154,6 +340,7 @@ function Map({ config, setConfig }) {
             panning={{
               velocityDisabled: true,
               activateInactivePan: true,
+              allowRightClickPan: false,
             }}
             wheel={{
               smoothStep: 0.001 * zoomLevel,
@@ -170,7 +357,10 @@ function Map({ config, setConfig }) {
                 className="map-view relative overflow-visible"
                 ref={containerRef}
                 style={{
-                  ...getMarkerScaleVariables(zoomPercent),
+                  ...getMarkerScaleVariables(
+                    zoomPercent,
+                    config.icon_scale / 100,
+                  ),
                   "--map-rotation": `${mapRotation}deg`,
                   "--wails-draggable": "no-drag",
                   transform: `rotate(${mapRotation}deg)`,
@@ -184,11 +374,19 @@ function Map({ config, setConfig }) {
                     {playersData && (
                       <PlayerLayer players={playersData} config={config} />
                     )}
+                    <RouteLayer {...routeLegs} />
                     {mapPOIs && (
                       <PoiLayer
                         mapPOIs={mapPOIs}
                         config={config}
                         onSelectCustomPOI={selectCustomPOI}
+                        trackedKeys={trackedKeys}
+                        onToggleTracked={toggleTracked}
+                        onPickStop={
+                          route.isCreating ? route.togglePick : undefined
+                        }
+                        stopNumbers={stopNumbers}
+                        currentKey={currentStop?.key}
                       />
                     )}
                   </span>
