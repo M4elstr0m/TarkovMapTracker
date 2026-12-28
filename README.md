@@ -97,7 +97,7 @@ Pick the **installer**, or the **standalone** archive which keeps all of its fil
 
 **Windows:** run the `windows-installer.exe`, or extract the `windows-standalone` archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
 
-**Linux:** run the installer with `./TarkovMapTracker-vX.Y.Z-linux-installer.sh`, or extract the `linux-standalone` archive and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
+**Linux:** run the installer with `bash TarkovMapTracker-vX.Y.Z-linux-installer.sh`, or extract the `linux-standalone` archive and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
 
 <br>
 
