@@ -91,17 +91,19 @@ Do not hesitate to reach me, using the links on <a href="https://github.com/M4el
 
 Download the [latest](https://github.com/M4elstr0m/TarkovMapTracker/releases/latest) TarkovMapTracker version from the [releases tab](https://github.com/M4elstr0m/TarkovMapTracker/releases)
 
-Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTracker/releases/latest) to see what's new!
-
-## 📚 Usage
+<br>
 
 Pick the **installer**, or the **standalone** archive which keeps all of its files in its own folder.
 
 **Windows:** run the `windows-installer.exe`, or extract the `windows-standalone` archive and launch ***TarkovMapTracker.exe*** (if Windows prevents you to open the app, just click on "More infos" and "Run anyway")
 
-**Linux:** run the installer with `bash TarkovMapTracker-vX.Y.Z-linux-installer.sh`, or extract the `linux-standalone` archive and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
+**Linux:** run the installer with `./TarkovMapTracker-vX.Y.Z-linux-installer.sh`, or extract the `linux-standalone` archive and launch ***TarkovMapTracker*** (`gtk4` and `webkitgtk-6.0` have to be installed)
 
 <br>
+
+Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTracker/releases/latest) to see what's new!
+
+## 📚 Usage
 
 To display your position correctly, you will have to select among the maps the one you are going to play. To do so, simply press the **SELECT MAP** button. Then take an in-game screenshots (using the EFT in-game hotkey), and that's all!
 
