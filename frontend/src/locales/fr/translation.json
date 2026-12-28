@@ -11,8 +11,17 @@
   "languages": {
     "en": "English",
     "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "pt": "Português (Brasil)",
+    "nl": "Nederlands",
+    "ru": "Русский",
     "zh": "中文",
-    "ru": "Русский"
+    "ja": "日本語",
+    "pl": "Polski",
+    "sv": "Svenska",
+    "fi": "Suomi",
+    "nb": "Norsk bokmål"
   },
   "footer": {
     "by": "PAR",
@@ -88,33 +97,33 @@
     "spawnPmc": "PMC",
     "spawnSniper": "SNIPER",
     "locationName": "NOMS DE LIEUX",
-    "lootBankCashRegister": "CAISSE DE BANQUE",
-    "lootBankSafe": "COFFRE DE BANQUE",
+    "lootBankCashRegister": "CAISSE ENREGISTREUSE DE BANQUE",
+    "lootBankSafe": "COFFRE-FORT DE BANQUE",
     "lootBuriedBarrelCache": "BARIL ENTERRÉ",
     "lootCashRegister": "CAISSE ENREGISTREUSE",
-    "lootCivilianBody": "CORPS DE CIVIL",
+    "lootCivilianBody": "CIVIL MORT",
     "lootDeadScav": "SCAV MORT",
     "lootDrawer": "TIROIR",
     "lootDuffleBag": "SAC DE SPORT",
-    "lootGrenadeBox": "CAISSE DE GRENADES",
+    "lootGrenadeBox": "CAISSE À GRENADES",
     "lootGroundCache": "CACHE AU SOL",
     "lootJacket": "VESTE",
-    "lootLabTechnicianBody": "CORPS DE TECHNICIEN",
-    "lootMedbagSmu06": "SAC MÉDICAL (SMU06)",
-    "lootMedcase": "MALLETTE MÉDICALE",
+    "lootLabTechnicianBody": "TECHNICIEN DE LABO",
+    "lootMedbagSmu06": "SAC DE PREMIERS SECOURS SMU06",
+    "lootMedcase": "MALLETTE DE PREMIERS SECOURS",
     "lootMedicalSupplyCrate": "CAISSE DE FOURNITURES MÉDICALES",
     "lootPcBlock": "TOUR D'ORDINATEUR",
-    "lootPlasticSuitcase": "MALLETTE PLASTIQUE",
-    "lootPmcBody": "CORPS DE PMC",
+    "lootPlasticSuitcase": "VALISE EN PLASTIQUE",
+    "lootPmcBody": "CADAVRE D'OPÉRATEUR",
     "lootRationSupplyCrate": "CAISSE DE RATIONS",
     "lootSafe": "COFFRE-FORT",
     "lootScavBody": "CORPS DE SCAV",
-    "lootShturmansStash": "CACHE DE SHTURMAN",
-    "lootTechnicalSupplyCrate": "CAISSE TECHNIQUE",
-    "lootToolbox": "BOÎTE À OUTILS",
-    "lootWeaponBox": "CAISSE D'ARMES",
-    "lootWoodenAmmoBox": "CAISSE DE MUNITIONS EN BOIS",
-    "lootWoodenCrate": "CAISSE EN BOIS",
+    "lootShturmansStash": "PLANQUE DE SHTURMAN",
+    "lootTechnicalSupplyCrate": "CAISSE DE FOURNITURES TECHNIQUES",
+    "lootToolbox": "CAISSE À OUTILS",
+    "lootWeaponBox": "CAISSE D'ARME",
+    "lootWoodenAmmoBox": "CAISSE À MUNITIONS EN BOIS",
+    "lootWoodenCrate": "CAISSE MILITAIRE",
     "btrStop": "ARRÊT BTR",
     "custom": "POINTS"
   },
@@ -129,257 +138,257 @@
     "extractPmc": {
       "customs": {
         "ZB-1011": "ZB-1011",
-        "ZB-1012": "ZB-1012",
-        "ZB-013": "ZB-013",
-        "Dorms V-Ex": "V-Ex Dortoirs",
-        "Smugglers' Boat": "Bateau des Contrebandiers",
+        "ZB-1012": "Bunker des contrebandiers (ZB-1012)",
+        "ZB-013": "ZB-1013",
+        "Dorms V-Ex": "Véhicule des dortoirs",
+        "Smugglers' Boat": "Bateau des contrebandiers",
         "Trailer Park": "Parc à remorques",
-        "Railroad Passage (Flare)": "Passage Ferroviaire (Fusée)"
+        "Railroad Passage (Flare)": "Voie ferrée (fusée détresse)"
       },
       "factory": {
         "Cellars": "Caves",
-        "Smugglers' Passage": "Passage des Contrebandiers",
-        "Courtyard Gate": "Portail de la Cour",
-        "Med Tent": "Tente Médicale",
-        "Gate 0": "Portail 0"
+        "Smugglers' Passage": "Passage des contrebandiers",
+        "Courtyard Gate": "Portail de la cour",
+        "Med Tent": "Portes tente médicale",
+        "Gate 0": "Porte 0"
       },
       "groundzero": {
-        "Police Cordon V-Ex": "V-Ex Cordon de Police",
-        "Tartowers Sales Office": "Bureau des Ventes Tartowers",
-        "Mira Ave (Flare)": "Avenue Mira (Fusée)"
+        "Police Cordon V-Ex": "Véhicule du cordon de police",
+        "Tartowers Sales Office": "Bureau de vente Tartowers",
+        "Mira Ave (Flare)": "Avenue Mira (fusée détresse)"
       },
       "interchange": {
-        "Power Station V-Ex": "V-Ex Centrale Électrique",
-        "Hole in the Fence": "Trou dans la Clôture",
-        "Saferoom Exfil": "Exfil Salle Sécurisée"
+        "Power Station V-Ex": "Véhicule de la centrale électrique",
+        "Hole in the Fence": "Trou dans la clôture",
+        "Saferoom Exfil": "Pièce sécurisée"
       },
       "labs": {
-        "Parking Gate": "Portail du Parking",
-        "Ventilation Shaft": "Conduit de Ventilation",
-        "Hangar Gate": "Portail du Hangar",
-        "Sewage Conduit": "Bouche d'Égout"
+        "Parking Gate": "Porte du garage",
+        "Ventilation Shaft": "Conduit de ventilation",
+        "Hangar Gate": "Porte du hangar",
+        "Sewage Conduit": "Conduit d'eaux usées"
       },
       "labyrinth": {
-        "The Way Up": "La Voie du Haut",
-        "Ariadne's Path": "Le Chemin d'Ariane"
+        "The Way Up": "Vers la surface",
+        "Ariadne's Path": "Chemin d’Ariane"
       },
       "lighthouse": {
-        "Mountain Pass": "Col de Montagne",
-        "Passage by the Lake": "Passage près du Lac",
+        "Mountain Pass": "Le col",
+        "Passage by the Lake": "Passage côté lac",
         "Road to Military Base V-Ex": "V-Ex Route vers la Base Militaire",
-        "Northern Checkpoint": "Poste de Contrôle Nord"
+        "Northern Checkpoint": "Poste de contrôle nord"
       },
       "reserve": {
-        "Exit to Woods": "Sortie vers Woods",
-        "Cliff Descent": "Descente de la Falaise",
+        "Exit to Woods": "Sortie vers les bois",
+        "Cliff Descent": "Falaise",
         "D-2": "D-2"
       },
       "shoreline": {
-        "Path to Lighthouse": "Chemin vers Lighthouse",
+        "Path to Lighthouse": "Sentier vers le phare",
         "Tunnel": "Tunnel",
-        "Pier Boat": "Bateau de la Jetée",
-        "Climber's Trail": "Sentier des Grimpeurs",
-        "Mountain Bunker": "Bunker de Montagne",
-        "Road to North V-Ex": "V-Ex Route du Nord",
-        "Railway Bridge": "Pont Ferroviaire"
+        "Pier Boat": "Jetée",
+        "Climber's Trail": "Parcours d'escalade",
+        "Mountain Bunker": "Bunker de la montagne",
+        "Road to North V-Ex": "Véhicule de la route nord",
+        "Railway Bridge": "Pont ferroviaire"
       },
       "streets": {
-        "Expo Checkpoint": "Poste de Contrôle Expo",
-        "Stylobate Building Elevator": "Ascenseur du Bâtiment Stylobate",
-        "Smugglers' Basement": "Sous-sol des Contrebandiers",
-        "Klimov Street (Flare)": "Rue Klimov (Fusée)",
-        "Collapsed Crane": "Grue Effondrée",
-        "Sewer River": "Rivière des Égouts",
-        "Damaged House": "Maison Endommagée",
-        "Crash Site": "Site du Crash",
-        "Primorsky Ave Taxi V-Ex": "V-Ex Taxi Avenue Primorsky",
-        "Courtyard": "Cour"
+        "Expo Checkpoint": "Point de contrôle de l'expo",
+        "Stylobate Building Elevator": "Ascenseur du bâtiment Stylobate",
+        "Smugglers' Basement": "Sous-sol des contrebandiers",
+        "Klimov Street (Flare)": "Rue Klimov (fusée détresse)",
+        "Collapsed Crane": "Grue effondrée",
+        "Sewer River": "Sewer River",
+        "Damaged House": "Maison endommagée",
+        "Crash Site": "Site du crash",
+        "Primorsky Ave Taxi V-Ex": "Véhicule de l'avenue Primorsky",
+        "Courtyard": "Cour intérieure"
       },
       "terminal": {
         "Zubr Boat": "Bateau Zubr"
       },
       "woods": {
         "ZB-014": "ZB-014",
-        "Power Line Passage (Flare)": "Passage de la Ligne Électrique (Fusée)",
-        "Bridge V-Ex": "V-Ex Pont",
-        "Northern UN Roadblock": "Barrage de l'ONU Nord",
+        "Power Line Passage (Flare)": "Ligne haute tension (fusée détresse)",
+        "Bridge V-Ex": "Véhicule du pont",
+        "Northern UN Roadblock": "Barrage ONU nord",
         "ZB-016": "ZB-016",
-        "RUAF Gate": "Portail RUAF"
+        "RUAF Gate": "Porte RUAF"
       }
     },
     "extractScav": {
       "customs": {
-        "Military Base CP": "PC Base Militaire",
-        "Passage Between Rocks": "Passage Entre les Rochers",
-        "Railroad to Military Base": "Voie Ferrée vers la Base Militaire",
-        "Old Road Gate": "Portail de l'Ancienne Route",
-        "Sniper Roadblock": "Barrage du Sniper",
-        "Railroad to Port": "Voie Ferrée vers le Port",
+        "Military Base CP": "Poste de contrôle scav",
+        "Passage Between Rocks": "Passage entre les rochers",
+        "Railroad to Military Base": "Railroad to Reserve",
+        "Old Road Gate": "Portail de la vieille route",
+        "Sniper Roadblock": "Barrage sniper",
+        "Railroad to Port": "Rails vers le port",
         "Trailer Park Workers' Shack": "Cabane des Ouvriers du Camp de Caravanes",
-        "Railroad to Tarkov": "Voie Ferrée vers Tarkov",
+        "Railroad to Tarkov": "Rails vers Tarkov",
         "Warehouse 17": "Entrepôt 17",
-        "Factory Shacks": "Cabanes de l'Usine",
+        "Factory Shacks": "Préfabriqués de l'usine",
         "Warehouse 4": "Entrepôt 4",
         "Factory Far Corner": "Coin Éloigné de l'Usine",
-        "Administration Gate": "Portail de l'Administration",
-        "Scav Checkpoint": "Poste de Contrôle Scav"
+        "Administration Gate": "Portail administratif",
+        "Scav Checkpoint": "Poste de contrôle scav"
       },
       "factory": {
-        "Camera Bunker Door": "Porte du Bunker des Caméras",
-        "Office Window": "Fenêtre du Bureau"
+        "Camera Bunker Door": "Caméra porte Bunker",
+        "Office Window": "Fenêtre du bureau"
       },
       "lighthouse": {
-        "Hideout Under the Landing Stage": "Cachette Sous le Ponton",
-        "Scav Hideout at the Grotto": "Cachette Scav de la Grotte",
-        "Industrial Zone Gates": "Portails de la Zone Industrielle"
+        "Hideout Under the Landing Stage": "Planque sous le débarcadère",
+        "Scav Hideout at the Grotto": "Planque scav de la grotte",
+        "Industrial Zone Gates": "Portail de la zone industrielle"
       },
       "reserve": {
-        "Hole in the Wall by the Mountains": "Trou dans le Mur près des Montagnes",
-        "Heating Pipe": "Tuyau de Chauffage",
-        "Depot Hermetic Door": "Porte Hermétique du Dépôt",
-        "Checkpoint Fence": "Clôture du Poste de Contrôle"
+        "Hole in the Wall by the Mountains": "Trou dans la clôture vers les montagnes",
+        "Heating Pipe": "Le tuyau de chauffage",
+        "Depot Hermetic Door": "Porte hermétique du dépôt",
+        "Checkpoint Fence": "Grillage du poste de contrôle"
       },
       "shoreline": {
-        "Lighthouse": "Lighthouse",
-        "Ruined Road": "Route en Ruine",
-        "East Wing Gym Entrance": "Entrée de la Salle de Sport Aile Est",
-        "Admin Basement": "Sous-sol Administratif"
+        "Lighthouse": "Phare",
+        "Ruined Road": "Route en ruine",
+        "East Wing Gym Entrance": "Gymnase de l'aile est",
+        "Admin Basement": "Sous-sol administration"
       },
       "streets": {
-        "Entrance to Catacombs": "Entrée des Catacombes",
-        "Ventilation Shaft": "Conduit de Ventilation",
-        "Sewer Manhole": "Trou d'Homme des Égouts",
-        "Near Kamchatskaya Arch": "Près de l'Arche Kamchatskaya",
-        "Cardinal Apartment Complex Parking": "Parking de la Résidence Cardinal",
-        "Klimov Shopping Mall Exfil": "Exfil Centre Commercial Klimov"
+        "Entrance to Catacombs": "Entrée des catacombes",
+        "Ventilation Shaft": "Conduit de ventilation",
+        "Sewer Manhole": "Bouche d'égout",
+        "Near Kamchatskaya Arch": "Arche Kamchatskaya",
+        "Cardinal Apartment Complex Parking": "Parking du complexe d'appartements Cardinal",
+        "Klimov Shopping Mall Exfil": "Centre-commercial Klimov"
       },
       "woods": {
-        "Dead Man's Place": "Le Repaire du Mort",
-        "Boat": "Bateau",
-        "Scav House": "Maison des Scavs",
-        "Scav Bunker": "Bunker des Scavs",
-        "Mountain Stash": "Planque de Montagne",
-        "Eastern Rocks": "Rochers de l'Est",
-        "Old Railway Depot": "Ancien Dépôt Ferroviaire",
+        "Dead Man's Place": "Place de l'homme mort",
+        "Boat": "Le bateau",
+        "Scav House": "Cabane de scav",
+        "Scav Bunker": "Bunker scav",
+        "Mountain Stash": "Cache de la montagne",
+        "Eastern Rocks": "Rochers est",
+        "Old Railway Depot": "Ancienne gare",
         "RUAF Roadblock": "Barrage RUAF"
       }
     },
     "extractShared": {
       "customs": {
-        "Crossroads": "Carrefour",
-        "Boiler Room Basement (Co-Op)": "Sous-sol de la Chaufferie (Coop)",
+        "Crossroads": "Crossroads",
+        "Boiler Room Basement (Co-Op)": "Sous-sol de la chaufferie (Co-Op)",
         "RUAF Roadblock": "Barrage RUAF",
-        "Old Gas Station": "Ancienne Station-Service"
+        "Old Gas Station": "Ancienne station-service"
       },
       "groundzero": {
-        "Emercom Checkpoint": "Poste de Contrôle Emercom",
-        "Scav Checkpoint (Co-Op)": "Poste de Contrôle Scav (Coop)",
-        "Nakatani Basement Stairs": "Escaliers du Sous-sol Nakatani"
+        "Emercom Checkpoint": "Point de contrôle Emercom",
+        "Scav Checkpoint (Co-Op)": "Poste de contrôle scav (Co-op)",
+        "Nakatani Basement Stairs": "Escaliers du souterrain Nakatani"
       },
       "interchange": {
-        "Railway Exfil": "Exfil Ferroviaire",
-        "Emercom Checkpoint": "Poste de Contrôle Emercom",
-        "Scav Camp (Co-Op)": "Camp Scav (Coop)"
+        "Railway Exfil": "Railway Exfil",
+        "Emercom Checkpoint": "Emercom Checkpoint",
+        "Scav Camp (Co-Op)": "Camp scav (Co-op)"
       },
       "labs": {
-        "Main Elevator": "Ascenseur Principal",
-        "Cargo Elevator": "Ascenseur de Fret",
-        "Medical Block Elevator": "Ascenseur du Bloc Médical"
+        "Main Elevator": "Ascenseur principal",
+        "Cargo Elevator": "Ascenseur de service",
+        "Medical Block Elevator": "Ascenseur du bloc médical"
       },
       "lighthouse": {
-        "Armored Train": "Train Blindé",
-        "Side Tunnel (Co-Op)": "Tunnel Latéral (Coop)",
-        "Path to Shoreline": "Chemin vers Shoreline",
-        "Southern Road": "Route du Sud"
+        "Armored Train": "Train blindé",
+        "Side Tunnel (Co-Op)": "Tunnel annexe (Co-op)",
+        "Path to Shoreline": "Sentier vers le littoral",
+        "Southern Road": "Route sud"
       },
       "reserve": {
-        "Bunker Hermetic Door": "Porte Hermétique du Bunker",
-        "Armored Train": "Train Blindé",
-        "Scav Lands (Co-Op)": "Terres des Scavs (Coop)",
-        "Sewer Manhole": "Trou d'Homme des Égouts"
+        "Bunker Hermetic Door": "Porte hermétique du bunker",
+        "Armored Train": "Train blindé",
+        "Scav Lands (Co-Op)": "Territoires scavs (Co-op)",
+        "Sewer Manhole": "Bouche d'égout"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Chemin des Contrebandiers (Coop)",
-        "Road to Customs": "Route vers Douanes"
+        "Smugglers' Path (Co-Op)": "Chemin des contrebandiers (Co-op)",
+        "Road to Customs": "Route vers les douanes"
       },
       "streets": {
-        "Pinewood Basement (Co-Op)": "Sous-sol Pinewood (Coop)"
+        "Pinewood Basement (Co-Op)": "Sous-sol Pinewood (Co-op)"
       },
       "woods": {
-        "Friendship Bridge (Co-Op)": "Pont de l'Amitié (Coop)",
+        "Friendship Bridge (Co-Op)": "Pont de l'amitié (Co-Op)",
         "UN Roadblock": "Barrage de l'ONU",
         "Outskirts": "Périphérie"
       },
       "factory": {
-        "Gate 3": "Portail 3"
+        "Gate 3": "Porte 3"
       }
     },
     "extractTransit": {
       "customs": {
-        "Transit to Reserve": "Transit vers Base militaire",
-        "Transit to Factory": "Transit vers Usine",
-        "Transit to Interchange": "Transit vers Échangeur",
-        "Transit to Shoreline": "Transit vers Littoral"
+        "Transit to Reserve": "Transit vers la base militaire",
+        "Transit to Factory": "Transit vers l'usine",
+        "Transit to Interchange": "Transit vers l'échangeur",
+        "Transit to Shoreline": "Transit vers le littoral"
       },
       "factory": {
-        "Transit to Woods": "Transit vers Bois",
-        "Transit to Customs": "Transit vers Douanes",
-        "Transit to The Lab": "Transit vers Le labo"
+        "Transit to Woods": "Transit vers les bois",
+        "Transit to Customs": "Transit vers les douanes",
+        "Transit to The Lab": "Transit vers le labo"
       },
       "groundzero": {
-        "Transit to Streets of Tarkov": "Transit vers Rues de Tarkov"
+        "Transit to Streets of Tarkov": "Transit vers les rues de Tarkov"
       },
       "interchange": {
-        "Transit to Customs": "Transit vers Douanes",
-        "Transit to Streets of Tarkov": "Transit vers Rues de Tarkov"
+        "Transit to Customs": "Transit vers les douanes",
+        "Transit to Streets of Tarkov": "Transit vers les rues de Tarkov"
       },
       "labs": {
-        "Transit to Streets of Tarkov": "Transit vers Rues de Tarkov"
+        "Transit to Streets of Tarkov": "Transit vers les rues de Tarkov"
       },
       "lighthouse": {
-        "Transit to Shoreline": "Transit vers Littoral",
-        "Transit to Reserve": "Transit vers Base militaire",
-        "Transit to Woods": "Transit vers Bois",
-        "Transit to Icebreaker": "Transit vers Icebreaker"
+        "Transit to Shoreline": "Transit to Shoreline",
+        "Transit to Reserve": "Transit to Reserve",
+        "Transit to Woods": "Transit to Woods",
+        "Transit to Icebreaker": "Transit to Icebreaker"
       },
       "reserve": {
-        "Transit to Customs": "Transit vers Douanes",
-        "Transit to Woods": "Transit vers Bois",
-        "Transit to Lighthouse": "Transit vers Phare"
+        "Transit to Customs": "Transit vers les douanes",
+        "Transit to Woods": "Transit vers les bois",
+        "Transit to Lighthouse": "Transit vers le phare"
       },
       "shoreline": {
-        "Transit to Lighthouse": "Transit vers Phare",
-        "Transit to Terminal": "Transit vers Terminal",
-        "Transit to Icebreaker": "Transit vers Icebreaker"
+        "Transit to Lighthouse": "Transit vers le phare",
+        "Transit to Terminal": "Transit vers le terminal",
+        "Transit to Icebreaker": "Transit to Icebreaker"
       },
       "streets": {
-        "Transit to Ground Zero": "Transit vers Point zéro",
-        "Transit to Interchange": "Transit vers Échangeur",
-        "Transit to The Lab": "Transit vers Le labo"
+        "Transit to Ground Zero": "Transit vers le Point Zéro",
+        "Transit to Interchange": "Transit vers l'échangeur",
+        "Transit to The Lab": "Transit vers le labo"
       },
       "woods": {
-        "Transit to Factory": "Transit vers Usine",
-        "Transit to Reserve": "Transit vers Base militaire",
-        "Transit to Lighthouse": "Transit vers Phare",
-        "Transit to Customs": "Transit vers Douanes"
+        "Transit to Factory": "Transit vers l'usine",
+        "Transit to Reserve": "Transit vers la base militaire",
+        "Transit to Lighthouse": "Transit vers le phare",
+        "Transit to Customs": "Transit vers les douanes"
       }
     },
     "btrStop": {
       "streets": {
         "Rodina Cinema": "Cinéma Rodina",
-        "Tram": "Tramway",
+        "Tram": "Tram",
         "Pinewood Hotel": "Hôtel Pinewood",
-        "Old Scav Checkpoint": "Ancien Poste de Contrôle Scav",
-        "Collapsed Crane": "Grue Effondrée",
-        "City Center": "Centre-Ville"
+        "Old Scav Checkpoint": "Ancien poste de contrôle scav",
+        "Collapsed Crane": "Grue effondrée",
+        "City Center": "Centre-ville"
       },
       "woods": {
         "USEC Checkpoint": "Poste de Contrôle USEC",
         "Sawmill": "Scierie",
-        "Scav Bunker": "Bunker Scav",
-        "Sunken Village": "Village Englouti",
-        "Old Sawmill": "Ancienne Scierie",
-        "Train Depot": "Dépôt de Trains",
+        "Scav Bunker": "Bunker scav",
+        "Sunken Village": "Village englouti",
+        "Old Sawmill": "Ancienne scierie",
+        "Train Depot": "Dépôt ferroviaire",
         "Junction": "Jonction",
         "Emercom Base": "Base EMERCOM"
       }

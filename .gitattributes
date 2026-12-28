@@ -1,3 +1,10 @@
 frontend/** linguist-detectable=false
+frontend/src/hooks/** linguist-detectable=true
+frontend/src/pages/** linguist-detectable=true
+frontend/src/utils/** linguist-detectable=true
+frontend/src/i18n.js linguist-detectable=true
 frontend/bindings/** linguist-generated=true
 build/** linguist-detectable=false
+*.java linguist-detectable=false
+*.nsi linguist-detectable=false
+*.nsh linguist-detectable=false

@@ -11,11 +11,20 @@
   "languages": {
     "en": "English",
     "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "pt": "Português (Brasil)",
+    "nl": "Nederlands",
+    "ru": "Русский",
     "zh": "中文",
-    "ru": "Русский"
+    "ja": "日本語",
+    "pl": "Polski",
+    "sv": "Svenska",
+    "fi": "Suomi",
+    "nb": "Norsk bokmål"
   },
   "footer": {
-    "by": "ОТ",
+    "by": "АВТОР",
     "appName": "TARKOV MAP TRACKER",
     "selectMap": "ВЫБРАТЬ КАРТУ"
   },
@@ -92,28 +101,28 @@
     "lootBankSafe": "БАНКОВСКИЙ СЕЙФ",
     "lootBuriedBarrelCache": "ЗАКОПАННАЯ БОЧКА",
     "lootCashRegister": "КАССОВЫЙ АППАРАТ",
-    "lootCivilianBody": "ТЕЛО ГРАЖДАНСКОГО",
-    "lootDeadScav": "МЁРТВЫЙ СКАВ",
-    "lootDrawer": "ЯЩИК",
+    "lootCivilianBody": "ТРУП ГРАЖДАНСКОГО",
+    "lootDeadScav": "ТРУП ДИКОГО",
+    "lootDrawer": "ВЫДВИЖНОЙ ЯЩИК",
     "lootDuffleBag": "СПОРТИВНАЯ СУМКА",
-    "lootGrenadeBox": "ЯЩИК С ГРАНАТАМИ",
-    "lootGroundCache": "ТАЙНИК НА ЗЕМЛЕ",
+    "lootGrenadeBox": "ГРАНАТНЫЙ ЯЩИК",
+    "lootGroundCache": "ЗАКОПАННЫЙ ЯЩИК",
     "lootJacket": "КУРТКА",
-    "lootLabTechnicianBody": "ТЕЛО ЛАБОРАНТА",
-    "lootMedbagSmu06": "МЕДИЦИНСКАЯ СУМКА (SMU06)",
-    "lootMedcase": "МЕДИЦИНСКИЙ КЕЙС",
-    "lootMedicalSupplyCrate": "ЯЩИК С МЕДИКАМЕНТАМИ",
+    "lootLabTechnicianBody": "ТРУП ЛАБОРАНТА",
+    "lootMedbagSmu06": "МЕДСУМКА",
+    "lootMedcase": "МЕДУКЛАДКА",
+    "lootMedicalSupplyCrate": "ЯЩИК МЕДОБЕСПЕЧЕНИЯ",
     "lootPcBlock": "СИСТЕМНЫЙ БЛОК",
     "lootPlasticSuitcase": "ПЛАСТИКОВЫЙ ЧЕМОДАН",
-    "lootPmcBody": "ТЕЛО PMC",
-    "lootRationSupplyCrate": "ЯЩИК С ПАЙКАМИ",
+    "lootPmcBody": "ТРУП БОЙЦА ЧВК",
+    "lootRationSupplyCrate": "ЯЩИК С ПРОДОВОЛЬСТВИЕМ",
     "lootSafe": "СЕЙФ",
-    "lootScavBody": "ТЕЛО СКАВА",
-    "lootShturmansStash": "ТАЙНИК ШТУРМАНА",
-    "lootTechnicalSupplyCrate": "ТЕХНИЧЕСКИЙ ЯЩИК",
-    "lootToolbox": "ЯЩИК С ИНСТРУМЕНТАМИ",
-    "lootWeaponBox": "ОРУЖЕЙНЫЙ ЯЩИК",
-    "lootWoodenAmmoBox": "ДЕРЕВЯННЫЙ ЯЩИК С ПАТРОНАМИ",
+    "lootScavBody": "ТРУП ДИКОГО",
+    "lootShturmansStash": "СХРОН ШТУРМАНА",
+    "lootTechnicalSupplyCrate": "ЯЩИК ТЕХСНАБЖЕНИЯ",
+    "lootToolbox": "ЯЩИК ДЛЯ ИНСТРУМЕНТОВ",
+    "lootWeaponBox": "БОЛЬШОЙ ОРУЖЕЙНЫЙ КОФР",
+    "lootWoodenAmmoBox": "ПАТРОННЫЙ ЯЩИК",
     "lootWoodenCrate": "ДЕРЕВЯННЫЙ ЯЩИК",
     "btrStop": "ОСТАНОВКА БТР",
     "custom": "МЕТКИ"
@@ -128,187 +137,187 @@
   "extracts": {
     "extractPmc": {
       "customs": {
-        "ZB-1011": "ZB-1011",
-        "ZB-1012": "ZB-1012",
-        "ZB-013": "ZB-013",
-        "Dorms V-Ex": "В-Эвак Общежития",
-        "Smugglers' Boat": "Лодка контрабандистов",
+        "ZB-1011": "ЗБ-1011",
+        "ZB-1012": "Бункер Контрабандистов (ЗБ-1012)",
+        "ZB-013": "ЗБ-1013",
+        "Dorms V-Ex": "А-Выход у общаги",
+        "Smugglers' Boat": "Лодка Контрабандистов",
         "Trailer Park": "Трейлерный парк",
-        "Railroad Passage (Flare)": "Железнодорожный переход (Фальшфейер)"
+        "Railroad Passage (Flare)": "Проход через ЖД пути (Сигнал)"
       },
       "factory": {
         "Cellars": "Подвалы",
-        "Smugglers' Passage": "Проход контрабандистов",
-        "Courtyard Gate": "Ворота двора",
-        "Med Tent": "Медицинская палатка",
+        "Smugglers' Passage": "Проход Контрабандистов",
+        "Courtyard Gate": "Ворота во дворе",
+        "Med Tent": "Ворота у медицинской палатки",
         "Gate 0": "Ворота 0"
       },
       "groundzero": {
-        "Police Cordon V-Ex": "В-Эвак Полицейское оцепление",
-        "Tartowers Sales Office": "Офис продаж Тартауэрс",
-        "Mira Ave (Flare)": "Проспект Мира (Фальшфейер)"
+        "Police Cordon V-Ex": "А-Выход полицейский кордон",
+        "Tartowers Sales Office": "Офис продаж Tartowers",
+        "Mira Ave (Flare)": "Проспект Мира (Сигнал)"
       },
       "interchange": {
-        "Power Station V-Ex": "В-Эвак Электростанция",
+        "Power Station V-Ex": "А-Выход у ТЭЦ",
         "Hole in the Fence": "Дыра в заборе",
-        "Saferoom Exfil": "Эвакуация из сейфовой комнаты"
+        "Saferoom Exfil": "Безопасная комната"
       },
       "labs": {
-        "Parking Gate": "Ворота парковки",
+        "Parking Gate": "Парковка",
         "Ventilation Shaft": "Вентиляционная шахта",
-        "Hangar Gate": "Ворота ангара",
-        "Sewage Conduit": "Канализационный коллектор"
+        "Hangar Gate": "Ангар",
+        "Sewage Conduit": "Накопительный коллектор"
       },
       "labyrinth": {
         "The Way Up": "Путь наверх",
-        "Ariadne's Path": "Путь Ариадны"
+        "Ariadne's Path": "Тропа Ариадны"
       },
       "lighthouse": {
-        "Mountain Pass": "Горный перевал",
+        "Mountain Pass": "Тропа через перевал",
         "Passage by the Lake": "Проход у озера",
         "Road to Military Base V-Ex": "В-Эвак Дорога к военной базе",
-        "Northern Checkpoint": "Северный блокпост"
+        "Northern Checkpoint": "Северный блокпост ООН"
       },
       "reserve": {
-        "Exit to Woods": "Выход к Лесу",
+        "Exit to Woods": "Выход в сторону Леса",
         "Cliff Descent": "Спуск со скалы",
-        "D-2": "D-2"
+        "D-2": "Д-2"
       },
       "shoreline": {
-        "Path to Lighthouse": "Путь на Маяк",
+        "Path to Lighthouse": "Переход на Маяк",
         "Tunnel": "Тоннель",
-        "Pier Boat": "Лодка у пирса",
-        "Climber's Trail": "Тропа скалолаза",
-        "Mountain Bunker": "Горный бункер",
-        "Road to North V-Ex": "В-Эвак Северная дорога",
-        "Railway Bridge": "Железнодорожный мост"
+        "Pier Boat": "Лодка на причале",
+        "Climber's Trail": "Тропа альпиниста",
+        "Mountain Bunker": "Бункер в горе",
+        "Road to North V-Ex": "А-Выход дорога на север",
+        "Railway Bridge": "ЖД-мост"
       },
       "streets": {
-        "Expo Checkpoint": "Блокпост у выставочного центра",
-        "Stylobate Building Elevator": "Лифт стилобата",
-        "Smugglers' Basement": "Подвал контрабандистов",
-        "Klimov Street (Flare)": "Улица Климова (Фальшфейер)",
-        "Collapsed Crane": "Обрушившийся кран",
-        "Sewer River": "Река в канализации",
-        "Damaged House": "Повреждённый дом",
+        "Expo Checkpoint": "КПП ООН у выставочного центра",
+        "Stylobate Building Elevator": "Лифт в стилобате",
+        "Smugglers' Basement": "Подвал Контрабандистов",
+        "Klimov Street (Flare)": "Улица Климова (Сигнал)",
+        "Collapsed Crane": "Упавший кран",
+        "Sewer River": "Река в коллекторе",
+        "Damaged House": "Разрушенный дом",
         "Crash Site": "Место крушения",
-        "Primorsky Ave Taxi V-Ex": "В-Эвак Такси на Приморском проспекте",
-        "Courtyard": "Двор"
+        "Primorsky Ave Taxi V-Ex": "А-выход Такси на Приморском",
+        "Courtyard": "Двор-колодец"
       },
       "terminal": {
         "Zubr Boat": "Катер «Зубр»"
       },
       "woods": {
-        "ZB-014": "ZB-014",
-        "Power Line Passage (Flare)": "Проход под ЛЭП (Фальшфейер)",
-        "Bridge V-Ex": "В-Эвак Мост",
-        "Northern UN Roadblock": "Северный блокпост ООН",
-        "ZB-016": "ZB-016",
-        "RUAF Gate": "Ворота ФВС"
+        "ZB-014": "ЗБ-014",
+        "Power Line Passage (Flare)": "Проход у ЛЭП (Сигнал)",
+        "Bridge V-Ex": "А-Выход на мосту",
+        "Northern UN Roadblock": "Северный пост ООН",
+        "ZB-016": "ЗБ-016",
+        "RUAF Gate": "Ворота ВС РФ"
       }
     },
     "extractScav": {
       "customs": {
-        "Military Base CP": "КПП военной базы",
-        "Passage Between Rocks": "Проход между скал",
-        "Railroad to Military Base": "Железная дорога к военной базе",
-        "Old Road Gate": "Ворота старой дороги",
-        "Sniper Roadblock": "Блокпост снайпера",
-        "Railroad to Port": "Железная дорога к порту",
+        "Military Base CP": "КПП к Резерву",
+        "Passage Between Rocks": "Проход между скалами",
+        "Railroad to Military Base": "ЖД к Резерву",
+        "Old Road Gate": "Ворота на старой дороге",
+        "Sniper Roadblock": "Блокпост снайперов",
+        "Railroad to Port": "ЖД к порту",
         "Trailer Park Workers' Shack": "Хижина рабочих трейлерного парка",
-        "Railroad to Tarkov": "Железная дорога на Тарков",
+        "Railroad to Tarkov": "ЖД до Таркова",
         "Warehouse 17": "Склад 17",
-        "Factory Shacks": "Заводские хижины",
+        "Factory Shacks": "Заводские времянки",
         "Warehouse 4": "Склад 4",
         "Factory Far Corner": "Дальний угол завода",
-        "Administration Gate": "Ворота администрации",
-        "Scav Checkpoint": "Блокпост Дикарей"
+        "Administration Gate": "Административные ворота",
+        "Scav Checkpoint": "Блокпост Диких"
       },
       "factory": {
-        "Camera Bunker Door": "Дверь бункера с камерами",
-        "Office Window": "Окно офиса"
+        "Camera Bunker Door": "Бункерная дверь с камерой",
+        "Office Window": "Офисное окно"
       },
       "lighthouse": {
-        "Hideout Under the Landing Stage": "Укрытие под причалом",
-        "Scav Hideout at the Grotto": "Укрытие Дикарей в гроте",
+        "Hideout Under the Landing Stage": "Схрон под дебаркадером",
+        "Scav Hideout at the Grotto": "Укрытие в гроте",
         "Industrial Zone Gates": "Ворота промзоны"
       },
       "reserve": {
-        "Hole in the Wall by the Mountains": "Дыра в стене у гор",
-        "Heating Pipe": "Теплотрасса",
-        "Depot Hermetic Door": "Гермодверь склада",
-        "Checkpoint Fence": "Забор КПП"
+        "Hole in the Wall by the Mountains": "Дыра в заборе у скал",
+        "Heating Pipe": "Трубопровод отопления",
+        "Depot Hermetic Door": "Гермодверь к депо",
+        "Checkpoint Fence": "Забор у КПП"
       },
       "shoreline": {
         "Lighthouse": "Маяк",
         "Ruined Road": "Разрушенная дорога",
         "East Wing Gym Entrance": "Вход в спортзал восточного крыла",
-        "Admin Basement": "Подвал администрации"
+        "Admin Basement": "Подвал в адм. корпусе"
       },
       "streets": {
         "Entrance to Catacombs": "Вход в катакомбы",
         "Ventilation Shaft": "Вентиляционная шахта",
-        "Sewer Manhole": "Канализационный люк",
-        "Near Kamchatskaya Arch": "У Камчатской арки",
-        "Cardinal Apartment Complex Parking": "Парковка ЖК Кардинал",
-        "Klimov Shopping Mall Exfil": "Эвакуация из ТЦ Климов"
+        "Sewer Manhole": "Канализация",
+        "Near Kamchatskaya Arch": "Вход у арки на Камчатской",
+        "Cardinal Apartment Complex Parking": "Паркинг ЖК Кардинал",
+        "Klimov Shopping Mall Exfil": "Выход ТЦ на Климова"
       },
       "woods": {
-        "Dead Man's Place": "Место мертвеца",
+        "Dead Man's Place": "Убежище мертвеца",
         "Boat": "Лодка",
-        "Scav House": "Дом Дикарей",
-        "Scav Bunker": "Бункер Дикарей",
-        "Mountain Stash": "Тайник в горах",
+        "Scav House": "Изба Диких",
+        "Scav Bunker": "Бункер Диких",
+        "Mountain Stash": "Горный тайник",
         "Eastern Rocks": "Восточные скалы",
-        "Old Railway Depot": "Старое ж/д депо",
-        "RUAF Roadblock": "Блокпост ФВС"
+        "Old Railway Depot": "Старое депо",
+        "RUAF Roadblock": "Блокпост ВС РФ"
       }
     },
     "extractShared": {
       "customs": {
-        "Crossroads": "Перекрёсток",
-        "Boiler Room Basement (Co-Op)": "Подвал котельной (Кооп)",
-        "RUAF Roadblock": "Блокпост ФВС",
+        "Crossroads": "Перекресток",
+        "Boiler Room Basement (Co-Op)": "Подвал котельной (Совм.)",
+        "RUAF Roadblock": "Блокпост ВС РФ",
         "Old Gas Station": "Старая заправка"
       },
       "groundzero": {
-        "Emercom Checkpoint": "Блокпост МЧС",
-        "Scav Checkpoint (Co-Op)": "Блокпост Дикарей (Кооп)",
-        "Nakatani Basement Stairs": "Лестница в подвал Накатани"
+        "Emercom Checkpoint": "Пункт МЧС",
+        "Scav Checkpoint (Co-Op)": "Блокпост Диких (Совм.)",
+        "Nakatani Basement Stairs": "Спуск в подвал в Nakatani"
       },
       "interchange": {
-        "Railway Exfil": "Эвакуация по железной дороге",
-        "Emercom Checkpoint": "Блокпост МЧС",
-        "Scav Camp (Co-Op)": "Лагерь Дикарей (Кооп)"
+        "Railway Exfil": "Выход на железной дороге",
+        "Emercom Checkpoint": "КПП МЧС",
+        "Scav Camp (Co-Op)": "Лагерь Диких (Совм.)"
       },
       "labs": {
-        "Main Elevator": "Главный лифт",
+        "Main Elevator": "Центральный лифт",
         "Cargo Elevator": "Грузовой лифт",
-        "Medical Block Elevator": "Лифт медицинского блока"
+        "Medical Block Elevator": "Лифт медблока"
       },
       "lighthouse": {
         "Armored Train": "Бронепоезд",
-        "Side Tunnel (Co-Op)": "Боковой тоннель (Кооп)",
-        "Path to Shoreline": "Путь на Берег",
+        "Side Tunnel (Co-Op)": "Боковой тоннель (Совм.)",
+        "Path to Shoreline": "Переход на Берег",
         "Southern Road": "Южная дорога"
       },
       "reserve": {
-        "Bunker Hermetic Door": "Гермодверь бункера",
+        "Bunker Hermetic Door": "Гермозатвор бункера",
         "Armored Train": "Бронепоезд",
-        "Scav Lands (Co-Op)": "Земли Дикарей (Кооп)",
+        "Scav Lands (Co-Op)": "Дикие места (Совм.)",
         "Sewer Manhole": "Канализационный люк"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Тропа контрабандистов (Кооп)",
+        "Smugglers' Path (Co-Op)": "Путь контрабандиста (Совм.)",
         "Road to Customs": "Дорога на Таможню"
       },
       "streets": {
-        "Pinewood Basement (Co-Op)": "Подвал Пайнвуд (Кооп)"
+        "Pinewood Basement (Co-Op)": "Подвал в Pinewood (Совм.)"
       },
       "woods": {
-        "Friendship Bridge (Co-Op)": "Мост Дружбы (Кооп)",
+        "Friendship Bridge (Co-Op)": "Мост дружбы (Совм.)",
         "UN Roadblock": "Блокпост ООН",
-        "Outskirts": "Окраина"
+        "Outskirts": "Окраины"
       },
       "factory": {
         "Gate 3": "Ворота 3"
@@ -316,70 +325,70 @@
     },
     "extractTransit": {
       "customs": {
-        "Transit to Reserve": "Переход - Резерв",
-        "Transit to Factory": "Переход - Завод",
-        "Transit to Interchange": "Переход - Развязка",
-        "Transit to Shoreline": "Переход - Берег"
+        "Transit to Reserve": "Переход на Резерв",
+        "Transit to Factory": "Переход на Завод",
+        "Transit to Interchange": "Переход на Развязку",
+        "Transit to Shoreline": "Переход на Берег"
       },
       "factory": {
-        "Transit to Woods": "Переход - Лес",
-        "Transit to Customs": "Переход - Таможня",
-        "Transit to The Lab": "Переход - Лаборатория"
+        "Transit to Woods": "Переход на Лес",
+        "Transit to Customs": "Переход на Таможню",
+        "Transit to The Lab": "Переход на Лабораторию"
       },
       "groundzero": {
-        "Transit to Streets of Tarkov": "Переход - Улицы Таркова"
+        "Transit to Streets of Tarkov": "Переход на Улицы Таркова"
       },
       "interchange": {
-        "Transit to Customs": "Переход - Таможня",
-        "Transit to Streets of Tarkov": "Переход - Улицы Таркова"
+        "Transit to Customs": "Переход на Таможню",
+        "Transit to Streets of Tarkov": "Переход на Улицы Таркова"
       },
       "labs": {
-        "Transit to Streets of Tarkov": "Переход - Улицы Таркова"
+        "Transit to Streets of Tarkov": "Переход на Улицы Таркова"
       },
       "lighthouse": {
-        "Transit to Shoreline": "Переход - Берег",
-        "Transit to Reserve": "Переход - Резерв",
-        "Transit to Woods": "Переход - Лес",
-        "Transit to Icebreaker": "Переход - Ледокол"
+        "Transit to Shoreline": "Переход на Берег",
+        "Transit to Reserve": "Переход на Резерв",
+        "Transit to Woods": "Переход на Лес",
+        "Transit to Icebreaker": "Переход на Ледокол"
       },
       "reserve": {
-        "Transit to Customs": "Переход - Таможня",
-        "Transit to Woods": "Переход - Лес",
-        "Transit to Lighthouse": "Переход - Маяк"
+        "Transit to Customs": "Переход на Таможню",
+        "Transit to Woods": "Переход на Лес",
+        "Transit to Lighthouse": "Переход на Маяк"
       },
       "shoreline": {
-        "Transit to Lighthouse": "Переход - Маяк",
-        "Transit to Terminal": "Переход - Терминал",
-        "Transit to Icebreaker": "Переход - Ледокол"
+        "Transit to Lighthouse": "Переход на Маяк",
+        "Transit to Terminal": "Переход на Терминал",
+        "Transit to Icebreaker": "Переход на Ледокол"
       },
       "streets": {
-        "Transit to Ground Zero": "Переход - Эпицентр",
-        "Transit to Interchange": "Переход - Развязка",
-        "Transit to The Lab": "Переход - Лаборатория"
+        "Transit to Ground Zero": "Переход на Эпицентр",
+        "Transit to Interchange": "Переход на Развязку",
+        "Transit to The Lab": "Переход на Лабораторию"
       },
       "woods": {
-        "Transit to Factory": "Переход - Завод",
-        "Transit to Reserve": "Переход - Резерв",
-        "Transit to Lighthouse": "Переход - Маяк",
-        "Transit to Customs": "Переход - Таможня"
+        "Transit to Factory": "Переход на Завод",
+        "Transit to Reserve": "Переход на Резерв",
+        "Transit to Lighthouse": "Переход на Маяк",
+        "Transit to Customs": "Переход на Таможню"
       }
     },
     "btrStop": {
       "streets": {
         "Rodina Cinema": "Кинотеатр «Родина»",
         "Tram": "Трамвай",
-        "Pinewood Hotel": "Отель Пайнвуд",
-        "Old Scav Checkpoint": "Старый блокпост Диких",
-        "Collapsed Crane": "Обрушившийся кран",
+        "Pinewood Hotel": "Отель «Пайнвуд»",
+        "Old Scav Checkpoint": "Бывший БП Диких",
+        "Collapsed Crane": "Упавший кран",
         "City Center": "Центр города"
       },
       "woods": {
         "USEC Checkpoint": "Блокпост USEC",
         "Sawmill": "Лесопилка",
         "Scav Bunker": "Бункер Диких",
-        "Sunken Village": "Затонувшая деревня",
+        "Sunken Village": "Затопленная деревня",
         "Old Sawmill": "Старая лесопилка",
-        "Train Depot": "Железнодорожное депо",
+        "Train Depot": "Депо",
         "Junction": "Развилка",
         "Emercom Base": "База МЧС"
       }

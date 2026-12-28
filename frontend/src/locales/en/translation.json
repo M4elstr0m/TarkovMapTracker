@@ -11,8 +11,17 @@
   "languages": {
     "en": "English",
     "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "pt": "Português (Brasil)",
+    "nl": "Nederlands",
+    "ru": "Русский",
     "zh": "中文",
-    "ru": "Русский"
+    "ja": "日本語",
+    "pl": "Polski",
+    "sv": "Svenska",
+    "fi": "Suomi",
+    "nb": "Norsk bokmål"
   },
   "footer": {
     "by": "BY",
@@ -129,8 +138,8 @@
     "extractPmc": {
       "customs": {
         "ZB-1011": "ZB-1011",
-        "ZB-1012": "ZB-1012",
-        "ZB-013": "ZB-013",
+        "ZB-1012": "Smugglers' Bunker (ZB-1012)",
+        "ZB-013": "ZB-1013",
         "Dorms V-Ex": "Dorms V-Ex",
         "Smugglers' Boat": "Smugglers' Boat",
         "Trailer Park": "Trailer Park",
@@ -140,7 +149,7 @@
         "Cellars": "Cellars",
         "Smugglers' Passage": "Smugglers' Passage",
         "Courtyard Gate": "Courtyard Gate",
-        "Med Tent": "Med Tent",
+        "Med Tent": "Med Tent Gate",
         "Gate 0": "Gate 0"
       },
       "groundzero": {
@@ -167,7 +176,7 @@
         "Mountain Pass": "Mountain Pass",
         "Passage by the Lake": "Passage by the Lake",
         "Road to Military Base V-Ex": "Road to Military Base V-Ex",
-        "Northern Checkpoint": "Northern Checkpoint"
+        "Northern Checkpoint": "UN Checkpoint North"
       },
       "reserve": {
         "Exit to Woods": "Exit to Woods",
@@ -184,7 +193,7 @@
         "Railway Bridge": "Railway Bridge"
       },
       "streets": {
-        "Expo Checkpoint": "Expo Checkpoint",
+        "Expo Checkpoint": "UN Expo Checkpoint",
         "Stylobate Building Elevator": "Stylobate Building Elevator",
         "Smugglers' Basement": "Smugglers' Basement",
         "Klimov Street (Flare)": "Klimov Street (Flare)",
@@ -202,16 +211,16 @@
         "ZB-014": "ZB-014",
         "Power Line Passage (Flare)": "Power Line Passage (Flare)",
         "Bridge V-Ex": "Bridge V-Ex",
-        "Northern UN Roadblock": "Northern UN Roadblock",
+        "Northern UN Roadblock": "UN Roadblock North",
         "ZB-016": "ZB-016",
         "RUAF Gate": "RUAF Gate"
       }
     },
     "extractScav": {
       "customs": {
-        "Military Base CP": "Military Base CP",
+        "Military Base CP": "Reserve Checkpoint",
         "Passage Between Rocks": "Passage Between Rocks",
-        "Railroad to Military Base": "Railroad to Military Base",
+        "Railroad to Military Base": "Railroad to Reserve",
         "Old Road Gate": "Old Road Gate",
         "Sniper Roadblock": "Sniper Roadblock",
         "Railroad to Port": "Railroad to Port",
@@ -250,7 +259,7 @@
         "Ventilation Shaft": "Ventilation Shaft",
         "Sewer Manhole": "Sewer Manhole",
         "Near Kamchatskaya Arch": "Near Kamchatskaya Arch",
-        "Cardinal Apartment Complex Parking": "Cardinal Apartment Complex Parking",
+        "Cardinal Apartment Complex Parking": "Cardinal Parking",
         "Klimov Shopping Mall Exfil": "Klimov Shopping Mall Exfil"
       },
       "woods": {
@@ -267,13 +276,13 @@
     "extractShared": {
       "customs": {
         "Crossroads": "Crossroads",
-        "Boiler Room Basement (Co-Op)": "Boiler Room Basement (Co-Op)",
+        "Boiler Room Basement (Co-Op)": "Boiler Room Basement (Co-op)",
         "RUAF Roadblock": "RUAF Roadblock",
         "Old Gas Station": "Old Gas Station"
       },
       "groundzero": {
         "Emercom Checkpoint": "Emercom Checkpoint",
-        "Scav Checkpoint (Co-Op)": "Scav Checkpoint (Co-Op)",
+        "Scav Checkpoint (Co-Op)": "Scav Checkpoint (Co-op)",
         "Nakatani Basement Stairs": "Nakatani Basement Stairs"
       },
       "interchange": {
@@ -299,7 +308,7 @@
         "Sewer Manhole": "Sewer Manhole"
       },
       "shoreline": {
-        "Smugglers' Path (Co-Op)": "Smugglers' Path (Co-Op)",
+        "Smugglers' Path (Co-Op)": "Smugglers' Path (Co-op)",
         "Road to Customs": "Road to Customs"
       },
       "streets": {

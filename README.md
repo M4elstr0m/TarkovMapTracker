@@ -13,7 +13,7 @@
 ![Stars Badge](https://img.shields.io/github/stars/M4elstr0m/TarkovMapTracker?style=flat&color=yellow&label=Stars)
 ![License Badge](https://img.shields.io/badge/License-PolyForm%20Strict%201.0.0-lightgrey)
 ![Size Badge](https://img.shields.io/badge/Size-20_Mo-green)
-![Languages Badge](https://img.shields.io/badge/Languages-4-blue)
+![Languages Badge](https://img.shields.io/badge/Languages-13-blue)
 ![Platform Badge](https://img.shields.io/badge/Platform-Windows_%7C_Linux-red)
 
 <!-- ![Github All Releases](https://img.shields.io/github/downloads/M4elstr0m/TarkovMapTracker/total.svg) -->
@@ -42,6 +42,15 @@
 [![French](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FR.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
 [![Russian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/RU.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
 [![Chinese](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/CN.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![German](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/DE.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Spanish](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/ES.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Portuguese](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/BR.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Dutch](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/NL.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Japanese](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/JP.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Polish](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/PL.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Swedish](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/SE.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Finnish](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FI.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
+[![Norwegian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/NO.svg)](https://github.com/M4elstr0m/TarkovMapTracker/stargazers)
 <!--
 [![French](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/FR.svg)](README.fr.md)
 [![Russian](https://raw.githubusercontent.com/buenodeandrade/lang-badges/main/badges/RU.svg)](README.ru.md)
@@ -107,7 +116,7 @@ To display your position correctly, you will have to select among the maps the o
 
 These are the feature of the TarkovMapTracker
 
-_Entries marked by a "*", are brand-new features from v3.1.x_
+_Entries marked by a "*", are brand-new features from v3.3.x_
 
 - Geolocate player on a map
 - Calculate player's rotation on a map
@@ -121,13 +130,16 @@ _Entries marked by a "*", are brand-new features from v3.1.x_
 - Detect new screenshots with new method (+performance)
 - Enable/disable POIs on the map using a Filters panel
 - Create custom POIs (ping system)
-- i18n Localization
-- _*_ **The open source update**: the source code is now public, this is the main feature of v3.1.0
-- _*_ Linux support
-- _*_ Find the screenshots folder automatically under Proton and Wine
-- _*_ Smoother map and sharper icons when zoomed in
-- _*_ Keep a backup of unreadable settings and pings
-- _*_ Clear the location history
+- _*_ Localization in 13 languages
+- _*_ Extract, map and loot names as the game displays them, in the languages it supports
+- **The open source update**: the source code is now public, this is the main feature of v3.1.0
+- Linux support
+- Find the screenshots folder automatically under Proton and Wine
+- Smoother map and sharper icons when zoomed in
+- Keep a backup of unreadable settings and pings
+- Clear the location history
+- Location names on the map
+- Sniper spawns
 
 ## 🛠️ Settings
 
@@ -217,8 +229,8 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.1.0 - The open source update: Linux support, performance and stability fixes
 - [x] v3.1.1 - Clear the location history, GTK4 on Linux, fixes and security updates
 - [x] v3.2.0 - Location names, sniper spawns, updated POIs, accurate positions on Streets, faster zooming
+- [x] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, German, Portuguese, Dutch, Polish, Swedish, Finnish, Norwegian & in-game names
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
-- [ ] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, Portuguese & localized README.md files
 - [ ] More POIs: loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Tips and Tricks pop-up
 - [ ] Static website on github.io

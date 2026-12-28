@@ -1,0 +1,403 @@
+{
+  "common": {
+    "resetView": "ZRESETUJ WIDOK",
+    "findPlayer": "ZNAJDŹ GRACZA",
+    "addPin": "DODAJ ZNACZNIK",
+    "rotateView": "OBRÓĆ WIDOK",
+    "close": "ZAMKNIJ",
+    "cancel": "ANULUJ",
+    "delete": "USUŃ"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "pt": "Português (Brasil)",
+    "nl": "Nederlands",
+    "ru": "Русский",
+    "zh": "中文",
+    "ja": "日本語",
+    "pl": "Polski",
+    "sv": "Svenska",
+    "fi": "Suomi",
+    "nb": "Norsk bokmål"
+  },
+  "footer": {
+    "by": "AUTOR",
+    "appName": "TARKOV MAP TRACKER",
+    "selectMap": "WYBIERZ MAPĘ"
+  },
+  "settings": {
+    "statusStamp": "KONFIGURACJA SYSTEMU",
+    "title": "USTAWIENIA",
+    "username": "Nazwa użytkownika",
+    "screenshotsDirectory": "Katalog zrzutów ekranu",
+    "language": "Język",
+    "mapBehavior": "Zachowanie mapy",
+    "autoFindPlayer": "AUTOMATYCZNIE ZNAJDŹ GRACZA PO ZRZUCIE EKRANU",
+    "logsFolder": "FOLDER DZIENNIKÓW",
+    "screenshotsFolder": "FOLDER ZRZUTÓW EKRANU",
+    "clearHistory": "WYCZYŚĆ HISTORIĘ POŁOŻENIA",
+    "historyCleared": "HISTORIA WYCZYSZCZONA",
+    "clearLogsArmed": "WYCZYŚĆ DZIENNIKI (UZBROJONE)",
+    "clearLogsOnExit": "WYCZYŚĆ DZIENNIKI PRZY ZAKOŃCZENIU",
+    "clearAllArmed": "WYCZYŚĆ WSZYSTKO (UZBROJONE)",
+    "clearPreferences": "WYCZYŚĆ PREFERENCJE",
+    "saved": "ZAPISANO",
+    "saveConfig": "ZAPISZ USTAWIENIA"
+  },
+  "pingPanel": {
+    "statusStamp": "PANEL WŁASNYCH ZNACZNIKÓW",
+    "titleModify": "EDYCJA ZNACZNIKA",
+    "titleCreate": "TWORZENIE ZNACZNIKA",
+    "defaultName": "Nowy znacznik",
+    "name": "Nazwa",
+    "namePlaceholder": "Wpisz nazwę…",
+    "description": "Opis",
+    "descriptionPlaceholder": "Wpisz opis…",
+    "coordinates": "Współrzędne",
+    "coordinatesXPlaceholder": "Wpisz współrzędną X…",
+    "coordinatesZPlaceholder": "Wpisz współrzędną Z…",
+    "coordinatesHint": "WSPÓŁRZĘDNE ZNAJDZIESZ NA TARKOV.DEV",
+    "applied": "ZASTOSOWANO",
+    "apply": "ZASTOSUJ",
+    "errorNameEmpty": "NAZWA NIE MOŻE BYĆ PUSTA",
+    "errorCoordinatesEmpty": "WSPÓŁRZĘDNE NIE MOGĄ BYĆ PUSTE"
+  },
+  "map": {
+    "loadingMap": "Wczytywanie mapy…",
+    "filters": "Filtry",
+    "mapLegends": "LEGENDA_MAPY:",
+    "yourHistory": "Twoja historia",
+    "friendlyPlayers": "Sojusznicy",
+    "friendlyHistory": "Historia sojuszników",
+    "allPois": "WSZYSTKIE PUNKTY",
+    "localTime": "CZAS LOKALNY"
+  },
+  "mapNames": {
+    "customs": "Skład celny",
+    "factory": "Fabryka",
+    "groundzero": "Strefa zero",
+    "interchange": "Węzeł drogowy",
+    "labs": "Laboratorium",
+    "labyrinth": "Labirynt",
+    "lighthouse": "Latarnia morska",
+    "reserve": "Rezerwy",
+    "shoreline": "Wybrzeże",
+    "streets": "Ulice Tarkowa",
+    "terminal": "Port morski",
+    "woods": "Las"
+  },
+  "poi": {
+    "extractPmc": "PMC",
+    "extractScav": "SCAV",
+    "extractShared": "WSPÓLNE",
+    "extractTransit": "TRANZYT",
+    "spawnPmc": "PMC",
+    "spawnSniper": "SNAJPER",
+    "locationName": "NAZWY MIEJSC",
+    "lootBankCashRegister": "KASA BANKOWA",
+    "lootBankSafe": "SEJF BANKOWY",
+    "lootBuriedBarrelCache": "SCHOWEK W ZAKOPANEJ BECZCE",
+    "lootCashRegister": "KASA FISKALNA",
+    "lootCivilianBody": "MARTWY CYWIL",
+    "lootDeadScav": "MARTWY SCAV",
+    "lootDrawer": "SZUFLADA",
+    "lootDuffleBag": "TORBA SPORTOWA",
+    "lootGrenadeBox": "SKRZYNKA NA GRANATY",
+    "lootGroundCache": "SCHOWEK W ZIEMI",
+    "lootJacket": "KURTKA",
+    "lootLabTechnicianBody": "CIAŁO TECHNIKA LABORATORYJNEGO",
+    "lootMedbagSmu06": "TORBA MEDYCZNA SMU06",
+    "lootMedcase": "SKRZYNKA MEDYCZNA",
+    "lootMedicalSupplyCrate": "SKRZYNIA MEDYKAMENTAMI",
+    "lootPcBlock": "KOMPUTER",
+    "lootPlasticSuitcase": "PLASTIKOWA WALIZKA",
+    "lootPmcBody": "CIAŁO PMC",
+    "lootRationSupplyCrate": "SKRZYNIA Z PROWIANTEM",
+    "lootSafe": "SEJF",
+    "lootScavBody": "CIAŁO SCAVA",
+    "lootShturmansStash": "SCHOWEK NAWIGATORA",
+    "lootTechnicalSupplyCrate": "SKRZYNIA Z ZAOPATRZENIEM TECHNICZNYM",
+    "lootToolbox": "ZESTAW NARZĘDZI",
+    "lootWeaponBox": "SKRZYNIA NA BROŃ",
+    "lootWoodenAmmoBox": "DREWNIANA SKRZYNIA Z AMUNICJĄ",
+    "lootWoodenCrate": "DREWNIANA SKRZYNIA",
+    "btrStop": "PRZYSTANEK BTR",
+    "custom": "ZNACZNIKI"
+  },
+  "poiCategories": {
+    "custom": "WŁASNE",
+    "extract": "EWAKUACJA",
+    "loot": "ŁUPY",
+    "spawn": "ODRODZENIE",
+    "other": "INNE"
+  },
+  "extracts": {
+    "extractPmc": {
+      "customs": {
+        "ZB-1011": "ZB-1011",
+        "ZB-1012": "Bunkier przemytników (ZB-1012)",
+        "ZB-013": "ZB-1013",
+        "Dorms V-Ex": "Budynki noclegowe: wyjazd",
+        "Smugglers' Boat": "Łódź przemytników",
+        "Trailer Park": "Parking naczep",
+        "Railroad Passage (Flare)": "Przejazd kolejowy"
+      },
+      "factory": {
+        "Cellars": "Piwnice",
+        "Smugglers' Passage": "Przejście przemytników",
+        "Courtyard Gate": "Brama dziedzińca",
+        "Med Tent": "Brama przy namiocie medycznym",
+        "Gate 0": "Brama 0"
+      },
+      "groundzero": {
+        "Police Cordon V-Ex": "Kordon policyjny: wyjazd",
+        "Tartowers Sales Office": "Biuro sprzedaży Tartowers",
+        "Mira Ave (Flare)": "Aleja Mira"
+      },
+      "interchange": {
+        "Power Station V-Ex": "Elektrownia: wyjazd",
+        "Hole in the Fence": "Dziura w płocie",
+        "Saferoom Exfil": "Wyjście ze schronem"
+      },
+      "labs": {
+        "Parking Gate": "Brama garażowa",
+        "Ventilation Shaft": "Szyb wentylacyjny",
+        "Hangar Gate": "Brama hangaru",
+        "Sewage Conduit": "Rury kanalizacyjne"
+      },
+      "labyrinth": {
+        "The Way Up": "Droga w górę",
+        "Ariadne's Path": "Scieżka Ariadny"
+      },
+      "lighthouse": {
+        "Mountain Pass": "Przejście",
+        "Passage by the Lake": "Przejście koło jedziora",
+        "Road to Military Base V-Ex": "Road to Military Base V-Ex",
+        "Northern Checkpoint": "Północny punkt kontrolny"
+      },
+      "reserve": {
+        "Exit to Woods": "Wyjście do lasu",
+        "Cliff Descent": "Zejście z klifu",
+        "D-2": "D-2"
+      },
+      "shoreline": {
+        "Path to Lighthouse": "Droga do latarni",
+        "Tunnel": "Tunel",
+        "Pier Boat": "Łódź przy molo",
+        "Climber's Trail": "Szlak wspinaczkowy",
+        "Mountain Bunker": "Górski bunkier",
+        "Road to North V-Ex": "Droga na północ: wyjazd",
+        "Railway Bridge": "Most kolejowy"
+      },
+      "streets": {
+        "Expo Checkpoint": "Punkt kontrolny wystawy",
+        "Stylobate Building Elevator": "Winda budynku Stylobate",
+        "Smugglers' Basement": "Podziemie przemytników",
+        "Klimov Street (Flare)": "Ulica Klimowa",
+        "Collapsed Crane": "Zawalony żuraw",
+        "Sewer River": "Sewer River",
+        "Damaged House": "Uszkodzony dom",
+        "Crash Site": "Miejsce katastrofy",
+        "Primorsky Ave Taxi V-Ex": "Taksówka przy alei Primorskiej: wyjazd",
+        "Courtyard": "Dziedziniec"
+      },
+      "terminal": {
+        "Zubr Boat": "Zubr Boat"
+      },
+      "woods": {
+        "ZB-014": "ZB-014",
+        "Power Line Passage (Flare)": "Przejście obok linii zasilania",
+        "Bridge V-Ex": "Most: wyjazd",
+        "Northern UN Roadblock": "Północna blokada ONZ",
+        "ZB-016": "ZB-016",
+        "RUAF Gate": "Brama RUAF"
+      }
+    },
+    "extractScav": {
+      "customs": {
+        "Military Base CP": "Punkt kontrolny Scavów",
+        "Passage Between Rocks": "Przejście między skałami",
+        "Railroad to Military Base": "Railroad to Reserve",
+        "Old Road Gate": "Stara brama drogowa",
+        "Sniper Roadblock": "Blokada snajperska",
+        "Railroad to Port": "Tory do portu",
+        "Trailer Park Workers' Shack": "Trailer Park Workers' Shack",
+        "Railroad to Tarkov": "Tory do Tarkowa",
+        "Warehouse 17": "Warehouse 17",
+        "Factory Shacks": "Budki przy fabryce",
+        "Warehouse 4": "Magazyn 4",
+        "Factory Far Corner": "Factory Far Corner",
+        "Administration Gate": "Brama administracyjna",
+        "Scav Checkpoint": "Punkt kontrolny Scavów"
+      },
+      "factory": {
+        "Camera Bunker Door": "Drzwi do bunkra z kamerą",
+        "Office Window": "Okno biura"
+      },
+      "lighthouse": {
+        "Hideout Under the Landing Stage": "Kryjówka pod lądowiskiem",
+        "Scav Hideout at the Grotto": "Kryjówka Scavów przy grocie",
+        "Industrial Zone Gates": "Bramy strefy przemysłowej"
+      },
+      "reserve": {
+        "Hole in the Wall by the Mountains": "Dziura w ścianie przy górach",
+        "Heating Pipe": "Rury grzewcze",
+        "Depot Hermetic Door": "Hermetyczne drzwi magazynu",
+        "Checkpoint Fence": "Płot kontrolny"
+      },
+      "shoreline": {
+        "Lighthouse": "Latarnia morska",
+        "Ruined Road": "Zrujnowana droga",
+        "East Wing Gym Entrance": "Wejście na siłownię w p. skrzydle",
+        "Admin Basement": "Piwnica administracji"
+      },
+      "streets": {
+        "Entrance to Catacombs": "Wejście do katakumb",
+        "Ventilation Shaft": "Szyb wentylacyjny",
+        "Sewer Manhole": "Studzienka kanalizacyjna",
+        "Near Kamchatskaya Arch": "Wejście koło łuku na ulicy Kamczatskaja",
+        "Cardinal Apartment Complex Parking": "Parking Cardinal Apartment Complex",
+        "Klimov Shopping Mall Exfil": "Wyjście centrum handlowego Klimowa"
+      },
+      "woods": {
+        "Dead Man's Place": "Miejsce umarlaka",
+        "Boat": "Łódka",
+        "Scav House": "Dom Scavów",
+        "Scav Bunker": "Bunkier Scavów",
+        "Mountain Stash": "Górska skrytka",
+        "Eastern Rocks": "Wschodnie skały",
+        "Old Railway Depot": "Stara stacja",
+        "RUAF Roadblock": "Blokada RUAF"
+      }
+    },
+    "extractShared": {
+      "customs": {
+        "Crossroads": "Crossroads",
+        "Boiler Room Basement (Co-Op)": "Kotłownia w piwnicy (współpraca)",
+        "RUAF Roadblock": "Blokada RUAF",
+        "Old Gas Station": "Brama starej stacji paliw"
+      },
+      "groundzero": {
+        "Emercom Checkpoint": "Punkt kontrolny EMERCOM",
+        "Scav Checkpoint (Co-Op)": "Punkt kontrolny Scavów (współpraca)",
+        "Nakatani Basement Stairs": "Schody piwnicy w Nakatani"
+      },
+      "interchange": {
+        "Railway Exfil": "Railway Exfil",
+        "Emercom Checkpoint": "Emercom Checkpoint",
+        "Scav Camp (Co-Op)": "Obozowisko Scavów (współpraca)"
+      },
+      "labs": {
+        "Main Elevator": "Winda główna",
+        "Cargo Elevator": "Winda towarowa",
+        "Medical Block Elevator": "Winda w bloku medycznym"
+      },
+      "lighthouse": {
+        "Armored Train": "Pociąg pancerny",
+        "Side Tunnel (Co-Op)": "Boczny tunel (współpraca)",
+        "Path to Shoreline": "Droga do wybrzeża",
+        "Southern Road": "Południowa droga"
+      },
+      "reserve": {
+        "Bunker Hermetic Door": "Hermetyczne drzwi bunkra",
+        "Armored Train": "Pociąg pancerny",
+        "Scav Lands (Co-Op)": "Ziemia Scavów (współpraca)",
+        "Sewer Manhole": "Właz kanalizacyjny"
+      },
+      "shoreline": {
+        "Smugglers' Path (Co-Op)": "Ścieżka przemytnika (współpraca)",
+        "Road to Customs": "Droga do składu celnego"
+      },
+      "streets": {
+        "Pinewood Basement (Co-Op)": "Piwnica hotelu Pinewood (współpraca)"
+      },
+      "woods": {
+        "Friendship Bridge (Co-Op)": "Most przyjaźni (współpraca)",
+        "UN Roadblock": "UN Roadblock",
+        "Outskirts": "Obrzeża"
+      },
+      "factory": {
+        "Gate 3": "Brama 3"
+      }
+    },
+    "extractTransit": {
+      "customs": {
+        "Transit to Reserve": "Przejście do rezerw",
+        "Transit to Factory": "Przejście do fabryki",
+        "Transit to Interchange": "Przejście do węzła drogowego",
+        "Transit to Shoreline": "Przejście do wybrzeża"
+      },
+      "factory": {
+        "Transit to Woods": "Przejście do lasu",
+        "Transit to Customs": "Przejście do składu celnego",
+        "Transit to The Lab": "Przejście do laboratorium"
+      },
+      "groundzero": {
+        "Transit to Streets of Tarkov": "Przejście do ulic Tarkowa"
+      },
+      "interchange": {
+        "Transit to Customs": "Przejście do składu celnego",
+        "Transit to Streets of Tarkov": "Przejście do ulic Tarkowa"
+      },
+      "labs": {
+        "Transit to Streets of Tarkov": "Przejście do ulic Tarkowa"
+      },
+      "lighthouse": {
+        "Transit to Shoreline": "Przejście do wybrzeża",
+        "Transit to Reserve": "Przejście do rezerw",
+        "Transit to Woods": "Przejście do lasu",
+        "Transit to Icebreaker": "Transit to Icebreaker"
+      },
+      "reserve": {
+        "Transit to Customs": "Przejście do składu celnego",
+        "Transit to Woods": "Przejście do lasu",
+        "Transit to Lighthouse": "Przejście do latarni morskiej"
+      },
+      "shoreline": {
+        "Transit to Lighthouse": "Przejście do latarni morskiej",
+        "Transit to Terminal": "Przejście do terminala",
+        "Transit to Icebreaker": "Transit to Icebreaker"
+      },
+      "streets": {
+        "Transit to Ground Zero": "Przejście do strefy zero",
+        "Transit to Interchange": "Przejście do węzła drogowego",
+        "Transit to The Lab": "Przejście do laboratorium"
+      },
+      "woods": {
+        "Transit to Factory": "Przejście do fabryki",
+        "Transit to Reserve": "Przejście do rezerw",
+        "Transit to Lighthouse": "Przejście do latarni morskiej",
+        "Transit to Customs": "Przejście do składu celnego"
+      }
+    },
+    "btrStop": {
+      "streets": {
+        "Rodina Cinema": "Kino Rodina",
+        "Tram": "Tramwaj",
+        "Pinewood Hotel": "Hotel Pinewood",
+        "Old Scav Checkpoint": "Stary punkt kontrolny Scavów",
+        "Collapsed Crane": "Zawalony żuraw",
+        "City Center": "Centrum miasta"
+      },
+      "woods": {
+        "USEC Checkpoint": "USEC Checkpoint",
+        "Sawmill": "Sawmill",
+        "Scav Bunker": "Bunkier Scavów",
+        "Sunken Village": "Zatopiona wioska",
+        "Old Sawmill": "Stary tartak",
+        "Train Depot": "Zajezdnia kolejowa",
+        "Junction": "Rozdroża",
+        "Emercom Base": "Emercom Base"
+      }
+    }
+  },
+  "startup": {
+    "statusStamp": "WYKRYTO AKTUALIZACJĘ SYSTEMU",
+    "description": "Dostępna jest nowsza wersja aplikacji.",
+    "update": "ZAKTUALIZUJ",
+    "maybeLater": "MOŻE PÓŹNIEJ"
+  }
+}

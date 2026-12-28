@@ -1,0 +1,403 @@
+{
+  "common": {
+    "resetView": "RESTABLECER VISTA",
+    "findPlayer": "BUSCAR JUGADOR",
+    "addPin": "AÑADIR MARCADOR",
+    "rotateView": "ROTAR VISTA",
+    "close": "CERRAR",
+    "cancel": "CANCELAR",
+    "delete": "ELIMINAR"
+  },
+  "languages": {
+    "en": "English",
+    "fr": "Français",
+    "de": "Deutsch",
+    "es": "Español",
+    "pt": "Português (Brasil)",
+    "nl": "Nederlands",
+    "ru": "Русский",
+    "zh": "中文",
+    "ja": "日本語",
+    "pl": "Polski",
+    "sv": "Svenska",
+    "fi": "Suomi",
+    "nb": "Norsk bokmål"
+  },
+  "footer": {
+    "by": "POR",
+    "appName": "TARKOV MAP TRACKER",
+    "selectMap": "SELECCIONAR MAPA"
+  },
+  "settings": {
+    "statusStamp": "CONFIGURACIÓN DEL SISTEMA",
+    "title": "PREFERENCIAS",
+    "username": "Nombre de usuario",
+    "screenshotsDirectory": "Carpeta de capturas de pantalla",
+    "language": "Idioma",
+    "mapBehavior": "Comportamiento del mapa",
+    "autoFindPlayer": "BUSCAR JUGADOR AL HACER UNA CAPTURA",
+    "logsFolder": "CARPETA DE REGISTROS",
+    "screenshotsFolder": "CARPETA DE CAPTURAS",
+    "clearHistory": "LIMPIAR HISTORIAL DE UBICACIONES",
+    "historyCleared": "HISTORIAL LIMPIADO",
+    "clearLogsArmed": "LIMPIAR REGISTROS (ACTIVADO)",
+    "clearLogsOnExit": "LIMPIAR REGISTROS AL SALIR",
+    "clearAllArmed": "LIMPIAR TODO (ACTIVADO)",
+    "clearPreferences": "LIMPIAR PREFERENCIAS",
+    "saved": "GUARDADO",
+    "saveConfig": "GUARDAR CONFIGURACIÓN"
+  },
+  "pingPanel": {
+    "statusStamp": "PANEL DE MARCADORES PERSONALIZADOS",
+    "titleModify": "EDITAR MARCADOR",
+    "titleCreate": "CREAR MARCADOR",
+    "defaultName": "Nuevo marcador",
+    "name": "Nombre",
+    "namePlaceholder": "Introduzca un nombre…",
+    "description": "Descripción",
+    "descriptionPlaceholder": "Introduzca una descripción…",
+    "coordinates": "Coordenadas",
+    "coordinatesXPlaceholder": "Introduzca la coordenada X…",
+    "coordinatesZPlaceholder": "Introduzca la coordenada Z…",
+    "coordinatesHint": "PUEDE ENCONTRAR LAS COORDENADAS EN TARKOV.DEV",
+    "applied": "APLICADO",
+    "apply": "APLICAR",
+    "errorNameEmpty": "EL NOMBRE NO PUEDE ESTAR VACÍO",
+    "errorCoordinatesEmpty": "LAS COORDENADAS NO PUEDEN ESTAR VACÍAS"
+  },
+  "map": {
+    "loadingMap": "Cargando mapa…",
+    "filters": "Filtros",
+    "mapLegends": "LEYENDA_DEL_MAPA:",
+    "yourHistory": "Su historial",
+    "friendlyPlayers": "Jugadores aliados",
+    "friendlyHistory": "Historial de aliados",
+    "allPois": "TODOS LOS PUNTOS",
+    "localTime": "HORA LOCAL"
+  },
+  "mapNames": {
+    "customs": "Customs",
+    "factory": "Factory",
+    "groundzero": "Ground Zero",
+    "interchange": "Interchange",
+    "labs": "The Lab",
+    "labyrinth": "The Labyrinth",
+    "lighthouse": "Lighthouse",
+    "reserve": "Reserve",
+    "shoreline": "Shoreline",
+    "streets": "Streets of Tarkov",
+    "terminal": "Terminal",
+    "woods": "Woods"
+  },
+  "poi": {
+    "extractPmc": "PMC",
+    "extractScav": "SCAV",
+    "extractShared": "COMPARTIDA",
+    "extractTransit": "TRÁNSITO",
+    "spawnPmc": "PMC",
+    "spawnSniper": "FRANCOTIRADOR",
+    "locationName": "NOMBRES DE LUGARES",
+    "lootBankCashRegister": "CAJA REGISTRADORA DEL BANCO",
+    "lootBankSafe": "CAJA FUERTE DEL BANCO",
+    "lootBuriedBarrelCache": "ALIJO EN UN BARRIL ENTERRADO",
+    "lootCashRegister": "CAJA REGISTRADORA",
+    "lootCivilianBody": "CUERPO DE CIVIL",
+    "lootDeadScav": "SCAV MUERTO",
+    "lootDrawer": "CAJÓN",
+    "lootDuffleBag": "BOLSA DE LONA",
+    "lootGrenadeBox": "CAJA DE GRANADAS",
+    "lootGroundCache": "ALIJO SUBTERRÁNEO",
+    "lootJacket": "CHAQUETA",
+    "lootLabTechnicianBody": "CUERPO DE TÉCNICO DE LABORATORIO",
+    "lootMedbagSmu06": "BOLSA MÉDICA SMU06",
+    "lootMedcase": "CAJA MÉDICA",
+    "lootMedicalSupplyCrate": "CAJA DE SUMINISTROS MÉDICOS",
+    "lootPcBlock": "CAJA DE PC",
+    "lootPlasticSuitcase": "MALETA DE PLÁSTICO",
+    "lootPmcBody": "CUERPO DE PMC",
+    "lootRationSupplyCrate": "CAJA DE SUMINISTRO CON RACIONES",
+    "lootSafe": "CAJA FUERTE",
+    "lootScavBody": "CUERPO DE SCAV",
+    "lootShturmansStash": "SHTURMAN'S STASH",
+    "lootTechnicalSupplyCrate": "CAJA DE SUMINISTROS TÉCNICOS",
+    "lootToolbox": "CAJA DE HERRAMIENTAS",
+    "lootWeaponBox": "CAJA DE ARMAS",
+    "lootWoodenAmmoBox": "CAJA DE MUNICIÓN DE MADERA",
+    "lootWoodenCrate": "CAJA DE MADERA",
+    "btrStop": "PARADA DEL BTR",
+    "custom": "MARCADORES"
+  },
+  "poiCategories": {
+    "custom": "PERSONALIZADO",
+    "extract": "EXTRACCIÓN",
+    "loot": "BOTÍN",
+    "spawn": "APARICIÓN",
+    "other": "OTRO"
+  },
+  "extracts": {
+    "extractPmc": {
+      "customs": {
+        "ZB-1011": "ZB-1011",
+        "ZB-1012": "Búnker de los Contrabandistas (ZB-1012)",
+        "ZB-013": "ZB-1013",
+        "Dorms V-Ex": "V-Ex de Dormitorios",
+        "Smugglers' Boat": "Barca de los Contrabandistas",
+        "Trailer Park": "Parking de Tráileres",
+        "Railroad Passage (Flare)": "Pasaje de la Vía Férrea (Bengala)"
+      },
+      "factory": {
+        "Cellars": "Acceso al Sótano",
+        "Smugglers' Passage": "Pasaje de los Contrabandistas",
+        "Courtyard Gate": "Portón del Patio",
+        "Med Tent": "Puertas de la Tienda Médica",
+        "Gate 0": "Portón Nº0"
+      },
+      "groundzero": {
+        "Police Cordon V-Ex": "V-Ex - Cordón Policial",
+        "Tartowers Sales Office": "Oficina de Ventas de Tartowers",
+        "Mira Ave (Flare)": "Avenida Mira (Bengala)"
+      },
+      "interchange": {
+        "Power Station V-Ex": "V-Ex de la Estación Eléctrica",
+        "Hole in the Fence": "Agujero en la Valla",
+        "Saferoom Exfil": "Exfiltración en la Habitación Segura"
+      },
+      "labs": {
+        "Parking Gate": "Portón del Garaje",
+        "Ventilation Shaft": "Conducto de Ventilación",
+        "Hangar Gate": "Portón del Hangar",
+        "Sewage Conduit": "Conducto de Aguas Residuales"
+      },
+      "labyrinth": {
+        "The Way Up": "El Camino Arriba",
+        "Ariadne's Path": "El Camino de Ariadna"
+      },
+      "lighthouse": {
+        "Mountain Pass": "Paso de montaña",
+        "Passage by the Lake": "Pasaje por el Lago",
+        "Road to Military Base V-Ex": "Road to Military Base V-Ex",
+        "Northern Checkpoint": "Punto de Control Norte"
+      },
+      "reserve": {
+        "Exit to Woods": "Salida a Woods",
+        "Cliff Descent": "Descenso por el Barranco",
+        "D-2": "D-2"
+      },
+      "shoreline": {
+        "Path to Lighthouse": "Sendero a Lighthouse",
+        "Tunnel": "Túnel",
+        "Pier Boat": "Barco del Puerto",
+        "Climber's Trail": "Camino del Escalador",
+        "Mountain Bunker": "Búnker en la Montaña",
+        "Road to North V-Ex": "Carretera al V-Ex del Norte",
+        "Railway Bridge": "Puente Ferroviario"
+      },
+      "streets": {
+        "Expo Checkpoint": "Punto de Control en la Expo",
+        "Stylobate Building Elevator": "Ascensor del Edificio Estilóbato",
+        "Smugglers' Basement": "Sótano de los Contrabandistas",
+        "Klimov Street (Flare)": "Calle Klimov (Bengala)",
+        "Collapsed Crane": "Grúa Colapsada",
+        "Sewer River": "Sewer River",
+        "Damaged House": "Casa Dañada",
+        "Crash Site": "Accidente Aéreo",
+        "Primorsky Ave Taxi V-Ex": "Taxi V-Ex de Avda. Primorsky",
+        "Courtyard": "Patio"
+      },
+      "terminal": {
+        "Zubr Boat": "Zubr Boat"
+      },
+      "woods": {
+        "ZB-014": "ZB-014",
+        "Power Line Passage (Flare)": "Pasaje del Tendido Eléctrico (Bengala)",
+        "Bridge V-Ex": "V-Ex del Puente",
+        "Northern UN Roadblock": "Bloqueo Norte de la ONU",
+        "ZB-016": "ZB-016",
+        "RUAF Gate": "Portón del Ejército Ruso"
+      }
+    },
+    "extractScav": {
+      "customs": {
+        "Military Base CP": "Punto de Control a Reserve",
+        "Passage Between Rocks": "Pasaje Entre Rocas",
+        "Railroad to Military Base": "Vías hacia Reserve",
+        "Old Road Gate": "Portón de la Carretera Vieja",
+        "Sniper Roadblock": "Bloqueo de los Francotiradores",
+        "Railroad to Port": "Vías hacia el Puerto",
+        "Trailer Park Workers' Shack": "Trailer Park Workers' Shack",
+        "Railroad to Tarkov": "Vías hacia Tarkov",
+        "Warehouse 17": "Warehouse 17",
+        "Factory Shacks": "Casetas de la Zona de Obras",
+        "Warehouse 4": "Almacén Nº4",
+        "Factory Far Corner": "Factory Far Corner",
+        "Administration Gate": "Portón de Administración",
+        "Scav Checkpoint": "Punto de Control Scav"
+      },
+      "factory": {
+        "Camera Bunker Door": "Puerta de Entrada al Búnker",
+        "Office Window": "Ventana de la oficina"
+      },
+      "lighthouse": {
+        "Hideout Under the Landing Stage": "Refugio Bajo el Embarcadero",
+        "Scav Hideout at the Grotto": "Refugio Scav en la Gruta",
+        "Industrial Zone Gates": "Portón de la Zona Industrial"
+      },
+      "reserve": {
+        "Hole in the Wall by the Mountains": "Agujero en la alambrada hacia las montañas",
+        "Heating Pipe": "Tubería de la calefacción",
+        "Depot Hermetic Door": "Puerta hermética de la cochera",
+        "Checkpoint Fence": "Valla del punto de control"
+      },
+      "shoreline": {
+        "Lighthouse": "Faro",
+        "Ruined Road": "Camino Derrumbado",
+        "East Wing Gym Entrance": "Entrada al Gimnasio del Ala Este",
+        "Admin Basement": "Sótano de Administración"
+      },
+      "streets": {
+        "Entrance to Catacombs": "Entrada a las Catacumbas",
+        "Ventilation Shaft": "Conducto de Ventilación",
+        "Sewer Manhole": "Alcantarilla",
+        "Near Kamchatskaya Arch": "Cerca del Arco Kamchatskaya",
+        "Cardinal Apartment Complex Parking": "Parking del Complejo de Apartamentos Cardinal",
+        "Klimov Shopping Mall Exfil": "Centro Comercial Klimov"
+      },
+      "woods": {
+        "Dead Man's Place": "Lugar del Hombre Muerto",
+        "Boat": "El Barco",
+        "Scav House": "Casa de Scavs",
+        "Scav Bunker": "Búnker Scav",
+        "Mountain Stash": "Alijo de la Montaña",
+        "Eastern Rocks": "Rocas al Este",
+        "Old Railway Depot": "Viejo Depósito Ferroviario",
+        "RUAF Roadblock": "Bloqueo del Ejército Ruso"
+      }
+    },
+    "extractShared": {
+      "customs": {
+        "Crossroads": "Cruce de Caminos",
+        "Boiler Room Basement (Co-Op)": "Sótano de la Sala de Calderas (Coop.)",
+        "RUAF Roadblock": "Bloqueo del Ejército Ruso",
+        "Old Gas Station": "Antigua Gasolinera"
+      },
+      "groundzero": {
+        "Emercom Checkpoint": "Punto de Control EMERCOM",
+        "Scav Checkpoint (Co-Op)": "Punto de Control Scav (Coop.)",
+        "Nakatani Basement Stairs": "Escaleras del Sótano Nakatani"
+      },
+      "interchange": {
+        "Railway Exfil": "Exfiltración por las Vías del Tren",
+        "Emercom Checkpoint": "Punto de Control EMERCOM",
+        "Scav Camp (Co-Op)": "Campamento Scav (Coop.)"
+      },
+      "labs": {
+        "Main Elevator": "Ascensor Principal",
+        "Cargo Elevator": "Ascensor de Mercancías",
+        "Medical Block Elevator": "Ascensor del Bloque Médico"
+      },
+      "lighthouse": {
+        "Armored Train": "Tren Blindado",
+        "Side Tunnel (Co-Op)": "Túnel lateral (Coop.)",
+        "Path to Shoreline": "Camino hacia Shoreline",
+        "Southern Road": "Carretera del sur"
+      },
+      "reserve": {
+        "Bunker Hermetic Door": "Puerta hermética del búnker",
+        "Armored Train": "Tren Blindado",
+        "Scav Lands (Co-Op)": "Territorio Scav (Coop.)",
+        "Sewer Manhole": "Alcantarilla"
+      },
+      "shoreline": {
+        "Smugglers' Path (Co-Op)": "Senda de los Contrabandistas (Coop.)",
+        "Road to Customs": "Carretera a Customs"
+      },
+      "streets": {
+        "Pinewood Basement (Co-Op)": "Sótano de Pinewood (Coop.)"
+      },
+      "woods": {
+        "Friendship Bridge (Co-Op)": "Puente de la Amistad (Coop.)",
+        "UN Roadblock": "UN Roadblock",
+        "Outskirts": "Afueras del Bosque Sur"
+      },
+      "factory": {
+        "Gate 3": "Portón Nº3"
+      }
+    },
+    "extractTransit": {
+      "customs": {
+        "Transit to Reserve": "Transitar a Reserve",
+        "Transit to Factory": "Transitar a Factory",
+        "Transit to Interchange": "Transitar a Interchange",
+        "Transit to Shoreline": "Transitar a Shoreline"
+      },
+      "factory": {
+        "Transit to Woods": "Transitar a Woods",
+        "Transit to Customs": "Transitar a Customs",
+        "Transit to The Lab": "Transitar a The Lab"
+      },
+      "groundzero": {
+        "Transit to Streets of Tarkov": "Transitar a Streets of Tarkov"
+      },
+      "interchange": {
+        "Transit to Customs": "Transitar a Customs",
+        "Transit to Streets of Tarkov": "Transitar a Streets of Tarkov"
+      },
+      "labs": {
+        "Transit to Streets of Tarkov": "Transitar a Streets of Tarkov"
+      },
+      "lighthouse": {
+        "Transit to Shoreline": "Transitar a Shoreline",
+        "Transit to Reserve": "Transitar a Reserve",
+        "Transit to Woods": "Transitar a Woods",
+        "Transit to Icebreaker": "Transitar a Icebreaker"
+      },
+      "reserve": {
+        "Transit to Customs": "Transitar a Customs",
+        "Transit to Woods": "Transitar a Woods",
+        "Transit to Lighthouse": "Transitar a Lighthouse"
+      },
+      "shoreline": {
+        "Transit to Lighthouse": "Transitar a Lighthouse",
+        "Transit to Terminal": "Transitar a Terminal",
+        "Transit to Icebreaker": "Transitar a Icebreaker"
+      },
+      "streets": {
+        "Transit to Ground Zero": "Transitar a Ground Zero",
+        "Transit to Interchange": "Transitar a Interchange",
+        "Transit to The Lab": "Transitar a The Lab"
+      },
+      "woods": {
+        "Transit to Factory": "Transitar a Factory",
+        "Transit to Reserve": "Transitar a Reserve",
+        "Transit to Lighthouse": "Transitar a Lighthouse",
+        "Transit to Customs": "Transitar a Customs"
+      }
+    },
+    "btrStop": {
+      "streets": {
+        "Rodina Cinema": "Cine Rodina",
+        "Tram": "Tranvía",
+        "Pinewood Hotel": "Hotel Pinewood",
+        "Old Scav Checkpoint": "Viejo punto de control Scav",
+        "Collapsed Crane": "Grúa Colapsada",
+        "City Center": "Centro de la Ciudad"
+      },
+      "woods": {
+        "USEC Checkpoint": "USEC Checkpoint",
+        "Sawmill": "Sawmill",
+        "Scav Bunker": "Búnker Scav",
+        "Sunken Village": "Pueblo Hundido",
+        "Old Sawmill": "Viejo Aserradero",
+        "Train Depot": "Depósito de Trenes",
+        "Junction": "Intersección",
+        "Emercom Base": "Emercom Base"
+      }
+    }
+  },
+  "startup": {
+    "statusStamp": "ACTUALIZACIÓN DEL SISTEMA DETECTADA",
+    "description": "Hay disponible una versión más reciente de la aplicación.",
+    "update": "ACTUALIZAR",
+    "maybeLater": "MÁS TARDE"
+  }
+}
