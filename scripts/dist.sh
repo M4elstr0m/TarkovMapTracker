@@ -46,29 +46,17 @@ package() {
   echo "packaged dist/$version/$name.zip"
 }
 
-# the single file the in-app updater swaps in
-update_archive() {
-  local platform="$1" binary="$2" entry="$3"
-  local stage="$dist/stage/update-$platform"
-
-  mkdir -p "$stage"
-  cp "$binary" "$stage/$entry"
-  chmod +x "$stage/$entry"
-  tar -czf "$dist/$app-$version-$platform-update.tar.gz" -C "$stage" "$entry"
-  echo "packaged dist/$version/$app-$version-$platform-update.tar.gz"
-}
-
 windows_installer() {
   wails3 generate webview2bootstrapper -dir build/windows/nsis
   makensis -V2 \
     -DINFO_PRODUCTVERSION="${version#v}" \
     -DARG_WAILS_AMD64_BINARY="$root/bin/$app.exe" \
-    -DOUTPUT="$dist/$app-$version-windows-amd64-installer.exe" \
+    -DOUTPUT="$dist/$app-$version-windows-installer.exe" \
     build/windows/nsis/project.nsi
 }
 
 linux_installer() {
-  local output="$dist/$app-$version-linux-amd64-installer.sh"
+  local output="$dist/$app-$version-linux-installer.sh"
   local stage="$dist/stage/installer-linux"
 
   mkdir -p "$stage"
@@ -80,15 +68,12 @@ linux_installer() {
   echo "packaged dist/$version/$(basename "$output")"
 }
 
-package "$app-$version-windows-amd64-standalone" "bin/$app.exe"
+package "$app-$version-windows-standalone" "bin/$app.exe"
 windows_installer
-update_archive windows-amd64 "bin/$app.exe" "$app.exe"
 if [ -f "bin/linux/$app" ]; then
-  package "$app-$version-linux-amd64-standalone" "bin/linux/$app"
+  package "$app-$version-linux-standalone" "bin/linux/$app"
   linux_installer
-  update_archive linux-amd64 "bin/linux/$app" "$app"
 fi
 [ -f "bin/macos/$app" ] && package "$app-$version-macos-arm64-standalone" "bin/macos/$app"
 
 rm -rf "$dist/stage"
-(cd "$dist" && sha256sum -- * >SHA256SUMS)

@@ -4,7 +4,6 @@ import (
 	"context"
 	"errors"
 	"os"
-	"path/filepath"
 	"runtime"
 	"strings"
 	"sync"
@@ -13,7 +12,6 @@ import (
 	"github.com/M4elstr0m/TarkovMapTracker/backend/version"
 	"github.com/wailsapp/wails/v3/pkg/application"
 	"github.com/wailsapp/wails/v3/pkg/updater"
-	"github.com/wailsapp/wails/v3/pkg/updater/providers/github"
 )
 
 var (
@@ -67,30 +65,9 @@ func Install() error {
 }
 
 func configure(app *application.App) error {
-	provider, err := github.New(github.Config{
-		Repository:    version.RepoOwner + "/" + version.RepoName,
-		ChecksumAsset: "SHA256SUMS",
-		AssetMatcher:  matchAsset,
-	})
-	if err != nil {
-		return err
-	}
-
 	return app.Updater.Init(updater.Config{
 		CurrentVersion: strings.TrimPrefix(version.CurrentTag, "v"),
-		Providers:      []updater.Provider{provider},
+		Providers:      []updater.Provider{standaloneProvider{}},
 		Window:         updater.WindowNone,
 	})
-}
-
-func matchAsset(req updater.CheckRequest, assets []github.ReleaseAsset) int {
-	suffix := "-" + req.Platform + "-" + req.Arch + "-update.tar.gz"
-
-	for i, asset := range assets {
-		if strings.HasSuffix(filepath.Base(asset.Name), suffix) {
-			return i
-		}
-	}
-
-	return -1
 }

@@ -53,6 +53,12 @@ func main() {
 		config.AppDataFolder = filepath.Join(user.HomeDir, "Documents", "TarkovMapTracker", "data")
 	}
 
+	if err == nil {
+		if err := datadir.RefreshEntry(user.HomeDir); err != nil {
+			log.Println(glu.Warning()+"failed to refresh the installed entry:", err)
+		}
+	}
+
 	var standaloneFolder string
 	restoreEnvironment := func() {}
 	if err == nil {

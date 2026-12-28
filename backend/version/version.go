@@ -16,6 +16,11 @@ const RepoLink string = "https://github.com/M4elstr0m/TarkovMapTracker"
 type githubRelease struct {
 	TagName string `json:"tag_name"`
 	Body    string `json:"body"`
+	Assets  []struct {
+		Name   string `json:"name"`
+		URL    string `json:"browser_download_url"`
+		Digest string `json:"digest"`
+	} `json:"assets"`
 }
 
 /*Returns the latest release tag from Github (eg. v2.0.1)*/

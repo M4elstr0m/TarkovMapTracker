@@ -16,17 +16,30 @@ func isInstalled(executableDir, home string) bool {
 	case "windows":
 		return exists(filepath.Join(executableDir, "uninstall.exe"))
 	case "linux":
-		dataHome := os.Getenv("XDG_DATA_HOME")
-		if dataHome == "" {
-			dataHome = filepath.Join(home, ".local", "share")
-		}
-
 		return executableDir == filepath.Join(home, ".local", "bin") &&
-			exists(filepath.Join(dataHome, "TarkovMapTracker", "uninstall.sh"))
+			exists(filepath.Join(dataHome(home), "TarkovMapTracker", "uninstall.sh"))
 	default:
 		// writing inside a macOS app bundle would break it
 		return true
 	}
+}
+
+func dataHome(home string) string {
+	if dir := os.Getenv("XDG_DATA_HOME"); dir != "" {
+		return dir
+	}
+
+	return filepath.Join(home, ".local", "share")
+}
+
+/*Updates the version an installer's entry shows, the in-app updater only replaces the program*/
+func RefreshEntry(home string) error {
+	executableDir := utils.GetExecutablePath()
+	if executableDir == "" || !isInstalled(executableDir, home) {
+		return nil
+	}
+
+	return writeEntryVersion(home)
 }
 
 /*Returns where a standalone copy keeps its files, if this is one and it can write there*/
