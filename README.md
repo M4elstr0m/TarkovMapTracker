@@ -120,7 +120,7 @@ To display your position correctly, you will have to select among the maps the o
 
 These are the feature of the TarkovMapTracker
 
-_Entries marked by a "*", are brand-new features from v3.4.x_
+_Entries marked by a "*", are brand-new features from v3.5.x_
 
 - Geolocate player on a map
 - Calculate player's rotation on a map
@@ -144,11 +144,15 @@ _Entries marked by a "*", are brand-new features from v3.4.x_
 - Clear the location history
 - Location names on the map
 - Sniper spawns
-- _*_ Persistent markers on the edge of the map, with their distance
-- _*_ Routes between points of interest
-- _*_ Place pins by clicking the map, and read in-game coordinates under the mouse
-- _*_ Icon size and marker name settings
-- _*_ Delete your screenshots from the app
+- Persistent markers on the edge of the map, with their distance
+- Routes between points of interest
+- Place pins by clicking the map, and read in-game coordinates under the mouse
+- Icon size and marker name settings
+- Delete your screenshots from the app
+- _*_ Floor layers on multi-storey maps, switched automatically from your height
+- _*_ Auto-rotate the map with your view, centred on you
+- _*_ Update the app from inside the app
+- _*_ Installers for Windows and Linux, and standalone versions which keep their files in their own folder
 
 ## 🛠️ Settings
 
