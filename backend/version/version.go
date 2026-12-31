@@ -7,7 +7,7 @@ import (
 	"time"
 )
 
-const CurrentTag string = "v3.5.0"
+const CurrentTag string = "v3.6.0"
 const RepoOwner string = "M4elstr0m"
 const RepoName string = "TarkovMapTracker"
 const RepoLink string = "https://github.com/M4elstr0m/TarkovMapTracker"
