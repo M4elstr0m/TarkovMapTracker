@@ -1,5 +1,8 @@
 import {
   Check,
+  MapPin,
+  Milestone,
+  Pencil,
   Repeat,
   Route,
   SkipForward,
@@ -11,6 +14,13 @@ import { useTranslation } from "react-i18next";
 import ActionButton, { actionIconClasses } from "@components/map/ActionButton";
 import AnimatedHeight from "@components/map/AnimatedHeight";
 import { getPoiColor, getPoiDisplayName } from "@/utils/poiAppearance";
+import { cn } from "@/utils/cn";
+import { drawingLength } from "@/utils/drawing";
+
+const MODES = [
+  { mode: "stops", icon: MapPin, label: "route.modeMarkers" },
+  { mode: "draw", icon: Pencil, label: "route.modeDraw" },
+];
 
 function IconButton({ icon: Icon, label, ...props }) {
   return (
@@ -28,19 +38,49 @@ function TextButton({ icon: Icon, label, ...props }) {
   );
 }
 
+function ModeSwitch({ mode, onChange }) {
+  const { t } = useTranslation();
+
+  return (
+    <div className="flex">
+      {MODES.map(({ icon: Icon, label, ...option }) => (
+        <button
+          key={option.mode}
+          className={cn(S.mode, mode === option.mode && S.activeMode)}
+          onClick={() => onChange(option.mode)}
+        >
+          <Icon size={11} className="shrink-0" /> {t(label)}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function CreationContent({ route }) {
   const { t } = useTranslation();
-  const isEmpty = route.draft.length === 0;
+  const { draft, isDrawing, isMarking } = route;
+  const list = { stops: draft.stops, draw: draft.strokes }[draft.mode];
+  const isEmpty = !(list ?? draft.milestones).length;
+
+  const hint = () => {
+    if (isMarking) return t("route.milestoneHint");
+    if (!isDrawing) return t("route.hint");
+    if (isEmpty) return t("route.drawHint");
+    return t("map.distance", { meters: drawingLength(draft.strokes) });
+  };
 
   return (
     <>
-      <span className={S.hint}>{t("route.hint")}</span>
+      {!draft.isEditing && (
+        <ModeSwitch mode={draft.mode} onChange={route.setMode} />
+      )}
+      <span className={S.hint}>{hint()}</span>
       <div className="flex gap-1">
         <TextButton
           icon={Check}
           label={t("route.done")}
           onClick={route.finish}
-          disabled={isEmpty}
+          disabled={isEmpty && !isMarking}
         />
         <IconButton
           icon={Undo2}
@@ -53,6 +93,48 @@ function CreationContent({ route }) {
           label={t("common.cancel")}
           onClick={route.cancel}
         />
+      </div>
+    </>
+  );
+}
+
+function DrawnContent({ route }) {
+  const { t } = useTranslation();
+  const hasMilestones = route.milestones.length > 0;
+
+  return (
+    <>
+      <span className={S.stopName}>
+        {t("map.distance", { meters: drawingLength(route.aheadStrokes) })}
+      </span>
+      <div className="flex gap-1">
+        <TextButton
+          icon={Milestone}
+          label={t("route.milestones")}
+          onClick={() => route.edit("milestones")}
+        />
+        {hasMilestones && (
+          <IconButton
+            icon={SkipForward}
+            label={t("route.skip")}
+            onClick={route.skip}
+          />
+        )}
+        {route.done > 0 && (
+          <IconButton
+            icon={Repeat}
+            label={t("route.restart")}
+            onClick={route.restart}
+          />
+        )}
+      </div>
+      <div className="flex gap-1">
+        <TextButton
+          icon={Pencil}
+          label={t("route.modeDraw")}
+          onClick={() => route.edit("draw")}
+        />
+        <IconButton icon={X} label={t("route.clear")} onClick={route.clear} />
       </div>
     </>
   );
@@ -104,24 +186,35 @@ function CompletedContent({ route }) {
 // takes the place of its own button, only one route exists at a time
 function RoutePanel({ route, mapName }) {
   const { t } = useTranslation();
-  const { draft, isCreating, total, reached } = route;
-  const isComplete = !isCreating && total > 0 && reached >= total;
+  const { draft, isCreating, isDrawn, total, reached } = route;
+  const isComplete =
+    route.isDrawnComplete || (!isCreating && total > 0 && reached >= total);
 
   const title = () => {
-    if (isCreating) return `${t("route.title")}: ${draft.length}`;
+    if (draft?.mode === "stops") {
+      return `${t("route.title")}: ${draft.stops.length}`;
+    }
+    if (isCreating) return t("route.title");
     if (isComplete) return t("route.complete");
+    if (isDrawn) {
+      const { done, milestones } = route;
+      return done && done < milestones.length
+        ? t("route.stop", { number: done + 1, total: milestones.length })
+        : t("route.title");
+    }
     return t("route.stop", { number: reached + 1, total });
   };
 
   const content = () => {
     if (isCreating) return <CreationContent route={route} />;
     if (isComplete) return <CompletedContent route={route} />;
+    if (isDrawn) return <DrawnContent route={route} />;
     return <FollowingContent route={route} mapName={mapName} />;
   };
 
   return (
     <AnimatedHeight>
-      {!isCreating && total === 0 ? (
+      {!isCreating && !isDrawn && total === 0 ? (
         <ActionButton
           icon={Route}
           iconClass={actionIconClasses.pulse}
@@ -148,6 +241,8 @@ const S = {
     "flex items-center gap-3 text-[11px] font-bold tracking-[0.2em] uppercase",
   hint: "text-[9px] text-emerald-500/50",
   stopName: "truncate text-[10px] font-bold uppercase",
+  mode: "flex flex-1 items-center justify-center gap-1 py-1 border border-emerald-900/60 text-[9px] font-bold uppercase cursor-pointer transition-all duration-200 hover:bg-emerald-900/40",
+  activeMode: "bg-emerald-500 text-black hover:bg-emerald-500",
   textBtn:
     "flex flex-1 items-center justify-center gap-1 py-1 border border-emerald-900/60 text-[10px] font-bold tracking-[0.1em] uppercase cursor-pointer transition-all duration-200 hover:bg-emerald-500 hover:text-black disabled:opacity-20 disabled:pointer-events-none",
   iconBtn:

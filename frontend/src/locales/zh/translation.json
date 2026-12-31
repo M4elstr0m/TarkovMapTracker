@@ -54,6 +54,9 @@
     "edgeNames": "屏幕外标记显示名称",
     "allNames": "显示所有标记名称",
     "distances": "显示标记距离",
+    "autoMap": "战局开始时切换地图",
+    "gameLogsDirectory": "游戏日志目录",
+    "gameLogsNotFound": "未找到，请在此粘贴路径",
     "autoFloor": "根据所在高度切换楼层",
     "autoRotate": "地图随视角旋转"
   },
@@ -88,6 +91,9 @@
     "routePath": "路线轨迹",
     "nextStopPath": "到下一目标的路径",
     "placeHint": "点击地图，按 Esc 取消",
+    "outdated": "位置已过期",
+    "outdatedMap": "来自其他地图，请重新截图",
+    "outdatedRaid": "来自本局之前，请重新截图",
     "distance": "{{meters}} 米",
     "floors": "楼层",
     "floorGround": "地面",
@@ -434,6 +440,12 @@
     "stop": "目标 {{number}}/{{total}}",
     "complete": "路线完成",
     "restart": "重新开始",
+    "modeMarkers": "标记",
+    "modeDraw": "手绘",
+    "drawHint": "按住左键绘制",
+    "detached": "请从路线末端继续绘制",
+    "milestones": "途经点",
+    "milestoneHint": "点击路线添加，右键点击编号删除",
     "legUsed": "该路段已在路线中",
     "recalculated": "路线已重新规划"
   }

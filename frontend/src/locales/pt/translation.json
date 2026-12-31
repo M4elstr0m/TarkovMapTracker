@@ -54,6 +54,9 @@
     "edgeNames": "Nomes fora da tela",
     "allNames": "Nomear todos os marcadores",
     "distances": "Distâncias até os marcadores",
+    "autoMap": "Mudar de mapa ao iniciar uma raid",
+    "gameLogsDirectory": "Pasta de registos do jogo",
+    "gameLogsNotFound": "Não encontrada, cole o caminho aqui",
     "autoFloor": "Trocar de andar conforme sua altura",
     "autoRotate": "Girar o mapa conforme seu olhar"
   },
@@ -88,6 +91,9 @@
     "routePath": "Traçado da rota",
     "nextStopPath": "Caminho até a parada",
     "placeHint": "Clique no mapa, Esc cancela",
+    "outdated": "Posição desatualizada",
+    "outdatedMap": "Obtida noutro mapa, tire uma nova captura",
+    "outdatedRaid": "Anterior a esta raid, tire uma nova captura",
     "distance": "{{meters}} m",
     "floors": "Andares",
     "floorGround": "Térreo",
@@ -434,6 +440,12 @@
     "stop": "PARADA {{number}}/{{total}}",
     "complete": "ROTA CONCLUÍDA",
     "restart": "Reiniciar",
+    "modeMarkers": "Marcadores",
+    "modeDraw": "Desenhar",
+    "drawHint": "Mantenha o clique esquerdo para desenhar",
+    "detached": "Continue a partir do fim do traço",
+    "milestones": "Marcos",
+    "milestoneHint": "Clique no traço para adicionar, clique direito num número para remover",
     "legUsed": "Esse trecho já está na rota",
     "recalculated": "Rota recalculada"
   }

@@ -54,6 +54,9 @@
     "edgeNames": "画面外マーカーの名前",
     "allNames": "すべてのマーカー名を表示",
     "distances": "マーカーまでの距離",
+    "autoMap": "レイド開始時にマップを切り替える",
+    "gameLogsDirectory": "ゲームログのフォルダ",
+    "gameLogsNotFound": "見つかりません。ここにパスを貼り付けてください",
     "autoFloor": "高さに応じてフロアを切り替える",
     "autoRotate": "視点に合わせてマップを回転"
   },
@@ -88,6 +91,9 @@
     "routePath": "ルートの線",
     "nextStopPath": "次の目標への線",
     "placeHint": "マップをクリック、Escで中止",
+    "outdated": "位置情報が古くなっています",
+    "outdatedMap": "別のマップのものです。新しいスクリーンショットを撮ってください",
+    "outdatedRaid": "今回のレイドより前のものです。新しいスクリーンショットを撮ってください",
     "distance": "{{meters}} m",
     "floors": "フロア",
     "floorGround": "地上",
@@ -434,6 +440,12 @@
     "stop": "目標 {{number}}/{{total}}",
     "complete": "ルート完了",
     "restart": "最初から",
+    "modeMarkers": "マーカー",
+    "modeDraw": "手描き",
+    "drawHint": "左クリックを押したまま描画",
+    "detached": "線の終点から続けて描いてください",
+    "milestones": "目印",
+    "milestoneHint": "線をクリックで追加、番号を右クリックで削除",
     "legUsed": "その区間はすでにルートにあります",
     "recalculated": "ルートを再計算しました"
   }

@@ -54,6 +54,9 @@
     "edgeNames": "Nimet näytön ulkopuolella",
     "allNames": "Nimeä kaikki merkit",
     "distances": "Etäisyydet merkkeihin",
+    "autoMap": "Vaihda karttaa raidin alkaessa",
+    "gameLogsDirectory": "Pelin lokikansio",
+    "gameLogsNotFound": "Ei löytynyt, liitä polku tähän",
     "autoFloor": "Vaihda kerrosta korkeutesi mukaan",
     "autoRotate": "Käännä karttaa katseen mukaan"
   },
@@ -88,6 +91,9 @@
     "routePath": "Reittiviiva",
     "nextStopPath": "Tie seuraavaan kohteeseen",
     "placeHint": "Napsauta karttaa, Esc peruuttaa",
+    "outdated": "Sijainti vanhentunut",
+    "outdatedMap": "Toiselta kartalta, ota uusi kuvakaappaus",
+    "outdatedRaid": "Ajalta ennen tätä raidia, ota uusi kuvakaappaus",
     "distance": "{{meters}} m",
     "floors": "Kerrokset",
     "floorGround": "Maantaso",
@@ -434,6 +440,12 @@
     "stop": "KOHDE {{number}}/{{total}}",
     "complete": "REITTI VALMIS",
     "restart": "Aloita alusta",
+    "modeMarkers": "Merkit",
+    "modeDraw": "Piirrä",
+    "drawHint": "Piirrä pitämällä vasen painike pohjassa",
+    "detached": "Jatka viivan päästä",
+    "milestones": "Etapit",
+    "milestoneHint": "Lisää napsauttamalla viivaa, poista napsauttamalla numeroa oikealla",
     "legUsed": "Tämä osuus on jo reitillä",
     "recalculated": "Reitti laskettu uudelleen"
   }

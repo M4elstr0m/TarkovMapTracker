@@ -54,6 +54,9 @@
     "edgeNames": "Namn utanför skärmen",
     "allNames": "Namnge alla markörer",
     "distances": "Avstånd till markörer",
+    "autoMap": "Byt karta när en raid börjar",
+    "gameLogsDirectory": "Mapp för spelloggar",
+    "gameLogsNotFound": "Hittades inte, klistra in sökvägen här",
     "autoFloor": "Byt våning efter din höjd",
     "autoRotate": "Vrid kartan efter din blick"
   },
@@ -88,6 +91,9 @@
     "routePath": "Ruttens linje",
     "nextStopPath": "Väg till nästa stopp",
     "placeHint": "Klicka på kartan, Esc avbryter",
+    "outdated": "Positionen är inaktuell",
+    "outdatedMap": "Från en annan karta, ta en ny skärmbild",
+    "outdatedRaid": "Från före den här raiden, ta en ny skärmbild",
     "distance": "{{meters}} m",
     "floors": "Våningar",
     "floorGround": "Bottenvåning",
@@ -434,6 +440,12 @@
     "stop": "STOPP {{number}}/{{total}}",
     "complete": "RUTTEN KLAR",
     "restart": "Börja om",
+    "modeMarkers": "Markörer",
+    "modeDraw": "Rita",
+    "drawHint": "Håll ned vänster musknapp för att rita",
+    "detached": "Fortsätt från slutet av linjen",
+    "milestones": "Delmål",
+    "milestoneHint": "Klicka på linjen för att lägga till, högerklicka på en siffra för att ta bort",
     "legUsed": "Den sträckan finns redan i rutten",
     "recalculated": "Rutten har räknats om"
   }

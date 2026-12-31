@@ -124,6 +124,20 @@ export class Config {
              */
             this["auto_rotate"] = false;
         }
+        if (!("auto_map" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["auto_map"] = false;
+        }
+        if (!("game_logs_path" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["game_logs_path"] = "";
+        }
         if (!("tracked_pois" in $$source)) {
             /**
              * @member
@@ -137,6 +151,22 @@ export class Config {
              * @type {{ [_ in string]?: Config_Route }}
              */
             this["routes"] = {};
+        }
+        if (!("raid_map" in $$source)) {
+            /**
+             * as last announced by the game logs
+             * @member
+             * @type {string}
+             */
+            this["raid_map"] = "";
+        }
+        if (!("raid_at" in $$source)) {
+            /**
+             * unix seconds
+             * @member
+             * @type {number}
+             */
+            this["raid_at"] = 0;
         }
         if (!("user_last_location" in $$source)) {
             /**
@@ -453,25 +483,25 @@ export class Config {
      */
     static createFrom($$source = {}) {
         const $$createField1_0 = $$createType0;
-        const $$createField15_0 = $$createType2;
-        const $$createField16_0 = $$createType4;
-        const $$createField17_0 = $$createType5;
-        const $$createField18_0 = $$createType6;
+        const $$createField17_0 = $$createType2;
+        const $$createField18_0 = $$createType4;
+        const $$createField21_0 = $$createType5;
+        const $$createField22_0 = $$createType6;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("system_window" in $$parsedSource) {
             $$parsedSource["system_window"] = $$createField1_0($$parsedSource["system_window"]);
         }
         if ("tracked_pois" in $$parsedSource) {
-            $$parsedSource["tracked_pois"] = $$createField15_0($$parsedSource["tracked_pois"]);
+            $$parsedSource["tracked_pois"] = $$createField17_0($$parsedSource["tracked_pois"]);
         }
         if ("routes" in $$parsedSource) {
-            $$parsedSource["routes"] = $$createField16_0($$parsedSource["routes"]);
+            $$parsedSource["routes"] = $$createField18_0($$parsedSource["routes"]);
         }
         if ("user_last_location" in $$parsedSource) {
-            $$parsedSource["user_last_location"] = $$createField17_0($$parsedSource["user_last_location"]);
+            $$parsedSource["user_last_location"] = $$createField21_0($$parsedSource["user_last_location"]);
         }
         if ("user_last_history" in $$parsedSource) {
-            $$parsedSource["user_last_history"] = $$createField18_0($$parsedSource["user_last_history"]);
+            $$parsedSource["user_last_history"] = $$createField22_0($$parsedSource["user_last_history"]);
         }
         return new Config(/** @type {Partial<Config>} */($$parsedSource));
     }
@@ -505,6 +535,30 @@ export class Config_Route {
              */
             this["reached"] = 0;
         }
+        if (!("strokes" in $$source)) {
+            /**
+             * freehand drawing, each stroke is a flat list of in-game x,z pairs
+             * @member
+             * @type {number[][]}
+             */
+            this["strokes"] = [];
+        }
+        if (!("milestones" in $$source)) {
+            /**
+             * numbered in order, each one an in-game x,z pair on the drawing
+             * @member
+             * @type {number[][]}
+             */
+            this["milestones"] = [];
+        }
+        if (!("planned_milestones" in $$source)) {
+            /**
+             * order as numbered, only set once recalculated
+             * @member
+             * @type {number[][]}
+             */
+            this["planned_milestones"] = [];
+        }
 
         Object.assign(this, $$source);
     }
@@ -517,12 +571,24 @@ export class Config_Route {
     static createFrom($$source = {}) {
         const $$createField0_0 = $$createType1;
         const $$createField1_0 = $$createType1;
+        const $$createField3_0 = $$createType8;
+        const $$createField4_0 = $$createType8;
+        const $$createField5_0 = $$createType8;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("stops" in $$parsedSource) {
             $$parsedSource["stops"] = $$createField0_0($$parsedSource["stops"]);
         }
         if ("planned" in $$parsedSource) {
             $$parsedSource["planned"] = $$createField1_0($$parsedSource["planned"]);
+        }
+        if ("strokes" in $$parsedSource) {
+            $$parsedSource["strokes"] = $$createField3_0($$parsedSource["strokes"]);
+        }
+        if ("milestones" in $$parsedSource) {
+            $$parsedSource["milestones"] = $$createField4_0($$parsedSource["milestones"]);
+        }
+        if ("planned_milestones" in $$parsedSource) {
+            $$parsedSource["planned_milestones"] = $$createField5_0($$parsedSource["planned_milestones"]);
         }
         return new Config_Route(/** @type {Partial<Config_Route>} */($$parsedSource));
     }
@@ -668,6 +734,22 @@ export class Config_UserLastLocation {
              */
             this["valid"] = false;
         }
+        if (!("map" in $$source)) {
+            /**
+             * empty when unknown
+             * @member
+             * @type {string}
+             */
+            this["map"] = "";
+        }
+        if (!("taken_at" in $$source)) {
+            /**
+             * unix seconds
+             * @member
+             * @type {number}
+             */
+            this["taken_at"] = 0;
+        }
 
         Object.assign(this, $$source);
     }
@@ -691,3 +773,5 @@ const $$createType3 = Config_Route.createFrom;
 const $$createType4 = $Create.Map($Create.Any, $$createType3);
 const $$createType5 = Config_UserLastLocation.createFrom;
 const $$createType6 = $Create.Array($$createType5);
+const $$createType7 = $Create.Array($Create.Any);
+const $$createType8 = $Create.Array($$createType7);

@@ -4,7 +4,12 @@ import { SetInternalMapDimensions } from "@bindings/client/app";
 const STABILIZATION_DELAY_MS = 200; // 200ms delay before converting everything
 
 export function useDimensionsSync(elementRef, onSynced) {
-  const [dimensions, setDimensions] = useState({ width: 0, height: 0 });
+  const [dimensions, setDimensions] = useState({
+    width: 0,
+    height: 0,
+    exactWidth: 0,
+    exactHeight: 0,
+  });
 
   // the observer is only watching "map-view" because of containerRef
   useEffect(() => {
@@ -26,7 +31,12 @@ export function useDimensionsSync(elementRef, onSynced) {
 
         if (wRounded <= 0 || hRounded <= 0) return;
 
-        setDimensions({ width: wRounded, height: hRounded });
+        setDimensions({
+          width: wRounded,
+          height: hRounded,
+          exactWidth: width,
+          exactHeight: height,
+        });
 
         if (stabilizationTimer) clearTimeout(stabilizationTimer);
 

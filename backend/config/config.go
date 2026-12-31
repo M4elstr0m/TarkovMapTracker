@@ -57,6 +57,8 @@ var (
 	DefaultOptShowDistances bool = true
 	DefaultOptAutoFloor     bool = true
 	DefaultOptAutoRotate    bool = false
+	DefaultOptAutoMap       bool = true
+	// // NO DefaultOptGameLogsPath, empty means detected
 
 	// Map Display Filters
 	DefaultOptMapDisplayFilter bool = true
@@ -87,6 +89,8 @@ const (
 	OptShowDistances ConfigOpt = "ShowDistances"
 	OptAutoFloor     ConfigOpt = "AutoFloor"
 	OptAutoRotate    ConfigOpt = "AutoRotate"
+	OptAutoMap       ConfigOpt = "AutoMap"
+	OptGameLogsPath  ConfigOpt = "GameLogsPath"
 
 	OptTrackedPOIs ConfigOpt = "TrackedPOIs"
 
@@ -123,6 +127,9 @@ type Config_UserLastLocation struct {
 
 	Rotation bool `json:"rotation"` // If rotation matters for this object
 	Valid    bool `json:"valid"`    // Is the data safe to use
+
+	Map     string `json:"map"`      // empty when unknown
+	TakenAt int64  `json:"taken_at"` // unix seconds
 }
 
 type Config struct {
@@ -153,10 +160,16 @@ type Config struct {
 	ShowDistances bool `json:"show_distances"`
 	AutoFloor     bool `json:"auto_floor"`
 	AutoRotate    bool `json:"auto_rotate"`
+	AutoMap       bool `json:"auto_map"`
+
+	GameLogsPath string `json:"game_logs_path"`
 
 	TrackedPOIs map[string][]string `json:"tracked_pois"`
 
 	Routes map[string]Config_Route `json:"routes"`
+
+	RaidMap string `json:"raid_map"` // as last announced by the game logs
+	RaidAt  int64  `json:"raid_at"`  // unix seconds
 
 	UserLastLocation Config_UserLastLocation    `json:"user_last_location"`
 	UserLastHistory  [9]Config_UserLastLocation `json:"user_last_history"`
@@ -339,6 +352,14 @@ func Default(only ...ConfigOpt) Config {
 		cfg.AutoRotate = DefaultOptAutoRotate
 	}
 
+	if doAll || slices.Contains(only, OptAutoMap) {
+		cfg.AutoMap = DefaultOptAutoMap
+	}
+
+	if doAll || slices.Contains(only, OptGameLogsPath) {
+		cfg.GameLogsPath = ""
+	}
+
 	if doAll || slices.Contains(only, OptTrackedPOIs) {
 		cfg.TrackedPOIs = map[string][]string{}
 	}
@@ -399,6 +420,7 @@ func (cfg *Config) Load() error {
 	cfg.ShowEdgeNames = DefaultOptShowEdgeNames
 	cfg.ShowDistances = DefaultOptShowDistances
 	cfg.AutoFloor = DefaultOptAutoFloor
+	cfg.AutoMap = DefaultOptAutoMap
 
 	err = json.Unmarshal(data, &cfg)
 	if err != nil {

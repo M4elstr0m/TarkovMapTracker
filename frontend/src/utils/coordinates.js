@@ -1,9 +1,12 @@
 const round = (value) => Math.round(value * 10) / 10;
 
 // position under the pointer in the map's own pixels, undoing zoom and rotation
-function screenToMap(element, clientX, clientY, rotation) {
+export function screenToMap(element, clientX, clientY, rotation) {
   const rect = element.getBoundingClientRect();
-  const { offsetWidth: width, offsetHeight: height } = element;
+  // offsetWidth is rounded to a whole pixel, which the map zoom then magnifies
+  const style = getComputedStyle(element);
+  const width = parseFloat(style.width) || element.offsetWidth;
+  const height = parseFloat(style.height) || element.offsetHeight;
   const angle = (rotation * Math.PI) / 180;
   const cos = Math.cos(angle);
   const sin = Math.sin(angle);
@@ -27,6 +30,10 @@ export function screenToGame(element, clientX, clientY, mapData, rotation) {
   const { u, v } = screenToMap(element, clientX, clientY, rotation);
   if (u < 0 || u > 1 || v < 0 || v > 1) return null;
 
+  return mapToGame({ u, v }, mapData);
+}
+
+export function mapToGame({ u, v }, mapData) {
   const { xmin, xmax, zmin, zmax } = mapData;
   const xdis = Math.abs(xmax - xmin);
   const zdis = Math.abs(zmax - zmin);
@@ -38,6 +45,20 @@ export function screenToGame(element, clientX, clientY, mapData, rotation) {
   }[mapData.coordinates_rotation];
 
   return [round(x), round(z)];
+}
+
+export function gameToMap(x, z, mapData) {
+  const { xmin, xmax, zmin, zmax } = mapData;
+  const xdis = Math.abs(xmax - xmin);
+  const zdis = Math.abs(zmax - zmin);
+
+  const [u, v] = {
+    90: [1 - (z - zmin) / zdis, 1 - (x - xmin) / xdis],
+    180: [(xmax - x) / xdis, (z - zmin) / zdis],
+    270: [(z - zmin) / zdis, 1 - (xmax - x) / xdis],
+  }[mapData.coordinates_rotation];
+
+  return { u, v };
 }
 
 // flat distance in game meters, a marker key ends with its game coordinates

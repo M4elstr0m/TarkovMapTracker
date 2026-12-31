@@ -80,3 +80,40 @@ func TestSetRouteKeepsPreviousMapUntouched(t *testing.T) {
 		t.Errorf("got %v and %v", cfg.Routes, previous)
 	}
 }
+
+func TestSetRouteKeepsDrawing(t *testing.T) {
+	cfg := &Config{}
+	cfg.SetRoute("customs", Config_Route{Strokes: [][]float64{{0, 0, 10, 10}}})
+
+	if len(cfg.Routes["customs"].Strokes) != 1 {
+		t.Errorf("got %v", cfg.Routes)
+	}
+}
+
+func TestDrawingAdvance(t *testing.T) {
+	first, second, third := []float64{100, 0}, []float64{200, 0}, []float64{300, 0}
+	route := Config_Route{Strokes: [][]float64{{0, 0, 400, 0}}, Milestones: [][]float64{first, second, third}}
+
+	got, recalculated := route.Advance(100, 5)
+	if got.Reached != 1 || recalculated {
+		t.Fatalf("first milestone: %+v", got)
+	}
+
+	got, recalculated = route.Advance(300, 0)
+	want := [][]float64{third, first, second}
+	if !recalculated || got.Reached != 1 || !slices.EqualFunc(got.Milestones, want, slices.Equal) {
+		t.Fatalf("out of order: %+v", got)
+	}
+	if !slices.EqualFunc(got.PlannedMilestones, route.Milestones, slices.Equal) {
+		t.Errorf("numbering lost: %v", got.PlannedMilestones)
+	}
+
+	if end, _ := route.Advance(400, 0); end.Reached != 0 {
+		t.Errorf("the end counted before the milestones: %+v", end)
+	}
+
+	got.Reached = 3
+	if got, _ = got.Advance(400, 0); got.Reached != 4 {
+		t.Errorf("end of the drawing: %+v", got)
+	}
+}

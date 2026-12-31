@@ -5,8 +5,11 @@ import MapImage from "@components/MapImage";
 import PingPanel from "@components/PingPanel";
 import PopupLayer from "@components/common/PopupLayer";
 import CursorCoordinates from "@components/map/CursorCoordinates";
+import DrawingLayer from "@components/map/DrawingLayer";
 import FilterPanel from "@components/map/FilterPanel";
 import MapControls from "@components/map/MapControls";
+import OutdatedNotice from "@components/map/OutdatedNotice";
+import MilestoneLayer from "@components/map/MilestoneLayer";
 import PlayerLayer from "@components/map/PlayerLayer";
 import PoiLayer from "@components/map/PoiLayer";
 import RouteLayer from "@components/map/RouteLayer";
@@ -118,6 +121,12 @@ function Map({ config, setConfig }) {
   );
 
   const dimensions = useDimensionsSync(containerRef, reloadMarkers);
+
+  const { exactWidth, exactHeight } = dimensions;
+  const exactSize = useMemo(
+    () => ({ width: exactWidth, height: exactHeight }),
+    [exactWidth, exactHeight],
+  );
 
   const trackedKeys = useMemo(
     () => config.tracked_pois?.[config.current_map] ?? [],
@@ -357,6 +366,10 @@ function Map({ config, setConfig }) {
         {/* TOP CENTER: TIME DISPLAY */}
         <TimeDisplay time={inGameTime} />
 
+        {self?.outdated && (
+          <OutdatedNotice isElsewhere={self.map !== config.current_map} />
+        )}
+
         <TrackedIndicators
           pois={edgePOIs}
           stopNumbers={stopNumbers}
@@ -402,8 +415,11 @@ function Map({ config, setConfig }) {
             panning={{
               velocityDisabled: true,
               activateInactivePan: true,
-              allowRightClickPan: false,
+              // the left button belongs to the pencil while drawing
+              allowLeftClickPan: !route.isDrawing,
+              allowRightClickPan: route.isDrawing,
             }}
+            doubleClick={{ disabled: route.isDrawing || route.isMarking }}
             wheel={{
               smoothStep: 0.001 * zoomLevel,
             }}
@@ -438,6 +454,38 @@ function Map({ config, setConfig }) {
                       <PlayerLayer players={playersData} config={config} />
                     )}
                     <RouteLayer {...routeLegs} />
+                    {(route.isDrawing ||
+                      route.isMarking ||
+                      (!route.isCreating && showRoutePath)) && (
+                      <DrawingLayer
+                        strokes={route.aheadStrokes}
+                        walkedStrokes={route.walkedStrokes}
+                        mapData={mapData}
+                        size={exactSize}
+                        zoomLevel={zoomLevel}
+                        rotation={mapRotation}
+                        isDrawing={route.isDrawing}
+                        onStroke={route.addStroke}
+                        onDetached={route.warnDetached}
+                      />
+                    )}
+                    {(route.isDrawing ||
+                      route.isMarking ||
+                      (!route.isCreating && showRoutePath)) && (
+                      <MilestoneLayer
+                        milestones={route.milestones}
+                        strokes={route.strokes}
+                        done={route.done}
+                        mapData={mapData}
+                        size={exactSize}
+                        zoomLevel={zoomLevel}
+                        iconScale={config.icon_scale / 100}
+                        rotation={mapRotation}
+                        isMarking={route.isMarking}
+                        onAdd={route.addMilestone}
+                        onRemove={route.removeMilestone}
+                      />
+                    )}
                     {mapPOIs && (
                       <PoiLayer
                         floor={floor}
@@ -447,7 +495,9 @@ function Map({ config, setConfig }) {
                         trackedKeys={trackedKeys}
                         onToggleTracked={toggleTracked}
                         onPickStop={
-                          route.isCreating ? route.togglePick : undefined
+                          route.draft?.mode === "stops"
+                            ? route.togglePick
+                            : undefined
                         }
                         stopNumbers={stopNumbers}
                         currentKey={currentStop?.key}

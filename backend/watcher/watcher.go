@@ -5,6 +5,7 @@ import (
 	"log"
 	"path/filepath"
 	"slices"
+	"time"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
@@ -48,10 +49,14 @@ func (s *WatcherService) listen() {
 
 				config.Mutex.Lock()
 
+				var takenAt time.Time = time.Now()
+				playerCoordinates.TakenAt = takenAt.Unix()
+				playerCoordinates.Map = mapAt(takenAt)
+
 				player.Self.UseData(playerCoordinates)
 
 				if playerCoordinates.Valid {
-					advanceRoute(app, playerCoordinates.X, playerCoordinates.Z)
+					advanceRoute(app, playerCoordinates.Map, playerCoordinates.X, playerCoordinates.Z)
 				}
 
 				// playerCoordinates.Time.Hours() HEREEEEE send data with event to time display
@@ -73,8 +78,7 @@ func (s *WatcherService) listen() {
 }
 
 // config.Mutex must be held
-func advanceRoute(app *application.App, x, z float64) {
-	var mapName string = config.Current.CurrentMap
+func advanceRoute(app *application.App, mapName string, x, z float64) {
 	var route config.Config_Route = config.Current.Routes[mapName]
 
 	next, recalculated := route.Advance(x, z)
@@ -125,6 +129,7 @@ func (s *WatcherService) ServiceStartup(ctx context.Context, options application
 	}
 
 	go s.listen()
+	go followRaids(ctx)
 
 	return nil
 }

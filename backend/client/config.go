@@ -5,6 +5,7 @@ import (
 	"maps"
 
 	"github.com/M4elstr0m/TarkovMapTracker/backend/config"
+	"github.com/M4elstr0m/TarkovMapTracker/backend/gamelog"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/player"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/screenshots"
 	"github.com/M4elstr0m/TarkovMapTracker/backend/utils"
@@ -24,6 +25,9 @@ func (a *App) FetchConfig() *config.Config {
 func (a *App) PushConfig(cfg *config.Config) {
 	config.Mutex.Lock()
 	defer config.Mutex.Unlock()
+
+	// only the backend follows the raids, the frontend copy of them is stale
+	cfg.RaidMap, cfg.RaidAt = config.Current.RaidMap, config.Current.RaidAt
 
 	*config.Current = *cfg
 }
@@ -87,6 +91,10 @@ func (a *App) SetRoute(mapName string, route config.Config_Route) {
 
 	config.Current.SetRoute(mapName, route)
 	_ = config.Current.Save()
+}
+
+func (a *App) DetectGameLogsPath() string {
+	return gamelog.Detect()
 }
 
 func (a *App) DeleteScreenshots() int {

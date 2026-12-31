@@ -18,11 +18,21 @@ type Config_Route struct {
 	Stops   []string `json:"stops"`
 	Planned []string `json:"planned"` // order as created, only set once recalculated
 	Reached int      `json:"reached"`
+	// freehand drawing, each stroke is a flat list of in-game x,z pairs
+	Strokes [][]float64 `json:"strokes"`
+	// numbered in order, each one an in-game x,z pair on the drawing
+	Milestones [][]float64 `json:"milestones"`
+	// order as numbered, only set once recalculated
+	PlannedMilestones [][]float64 `json:"planned_milestones"`
 }
 
 // Advance skips past every stop within reach of the in-game position, reordering
 // what is left when a later stop is reached before the expected one
 func (route Config_Route) Advance(x, z float64) (next Config_Route, recalculated bool) {
+	if len(route.Strokes) > 0 {
+		return route.advanceDrawing(x, z)
+	}
+
 	for route.Reached < len(route.Stops) {
 		if isWithinReach(route.Stops[route.Reached], x, z) {
 			route.Reached++
@@ -176,7 +186,7 @@ func (cfg *Config) SetRoute(mapName string, route Config_Route) {
 		routes = map[string]Config_Route{}
 	}
 
-	if len(route.Stops) == 0 {
+	if len(route.Stops) == 0 && len(route.Strokes) == 0 {
 		delete(routes, mapName)
 	} else {
 		routes[mapName] = route

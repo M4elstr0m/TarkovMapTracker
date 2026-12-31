@@ -54,6 +54,9 @@
     "edgeNames": "Namen buiten beeld",
     "allNames": "Alle markeringen benoemen",
     "distances": "Afstanden tot markeringen",
+    "autoMap": "Van kaart wisselen bij start van een raid",
+    "gameLogsDirectory": "Map met spellogs",
+    "gameLogsNotFound": "Niet gevonden, plak het pad hier",
     "autoFloor": "Verdieping volgt je hoogte",
     "autoRotate": "Kaart draait met je kijkrichting"
   },
@@ -88,6 +91,9 @@
     "routePath": "Routelijn",
     "nextStopPath": "Weg naar volgende stop",
     "placeHint": "Klik op de kaart, Esc annuleert",
+    "outdated": "Positie verouderd",
+    "outdatedMap": "Van een andere kaart, maak een nieuwe screenshot",
+    "outdatedRaid": "Van vóór deze raid, maak een nieuwe screenshot",
     "distance": "{{meters}} m",
     "floors": "Verdiepingen",
     "floorGround": "Begane grond",
@@ -434,6 +440,12 @@
     "stop": "STOP {{number}}/{{total}}",
     "complete": "ROUTE VOLTOOID",
     "restart": "Opnieuw starten",
+    "modeMarkers": "Markers",
+    "modeDraw": "Tekenen",
+    "drawHint": "Houd de linkermuisknop ingedrukt om te tekenen",
+    "detached": "Ga verder vanaf het einde van de lijn",
+    "milestones": "Mijlpalen",
+    "milestoneHint": "Klik op de lijn om toe te voegen, rechtsklik op een nummer om te wissen",
     "legUsed": "Dat traject zit al in de route",
     "recalculated": "Route herberekend"
   }

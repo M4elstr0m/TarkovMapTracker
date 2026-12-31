@@ -54,6 +54,9 @@
     "edgeNames": "Namen am Bildschirmrand",
     "allNames": "Alle Markierungen benennen",
     "distances": "Entfernungen zu Markierungen",
+    "autoMap": "Karte beim Raidstart wechseln",
+    "gameLogsDirectory": "Spiel-Log-Verzeichnis",
+    "gameLogsNotFound": "Nicht gefunden, Pfad hier einfügen",
     "autoFloor": "Stockwerk nach Ihrer Höhe wechseln",
     "autoRotate": "Karte mit der Blickrichtung drehen"
   },
@@ -88,6 +91,9 @@
     "routePath": "Routenverlauf",
     "nextStopPath": "Weg zum nächsten Stopp",
     "placeHint": "Auf die Karte klicken, Esc bricht ab",
+    "outdated": "Position veraltet",
+    "outdatedMap": "Von einer anderen Karte, mach einen neuen Screenshot",
+    "outdatedRaid": "Von vor diesem Raid, mach einen neuen Screenshot",
     "distance": "{{meters}} m",
     "floors": "Stockwerke",
     "floorGround": "Erdgeschoss",
@@ -434,6 +440,12 @@
     "stop": "STOPP {{number}}/{{total}}",
     "complete": "ROUTE BEENDET",
     "restart": "Neu starten",
+    "modeMarkers": "Marker",
+    "modeDraw": "Zeichnen",
+    "drawHint": "Linke Maustaste halten zum Zeichnen",
+    "detached": "Am Ende der Linie weiterzeichnen",
+    "milestones": "Etappen",
+    "milestoneHint": "Linie anklicken zum Hinzufügen, Rechtsklick auf Nummer zum Entfernen",
     "legUsed": "Dieser Abschnitt ist schon Teil der Route",
     "recalculated": "Route neu berechnet"
   }

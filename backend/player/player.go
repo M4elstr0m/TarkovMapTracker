@@ -36,6 +36,8 @@ type ReactPlayer struct {
 	GameY    float64                              `json:"game_y"` // height
 	GameZ    float64                              `json:"game_z"`
 	IsSelf   bool                                 `json:"is_self"`
+	Map      string                               `json:"map"`
+	Outdated bool                                 `json:"outdated"`
 	History  []embedded.TYPE_ReactPOI_Coordinates `json:"history"`
 }
 
@@ -110,6 +112,8 @@ func ConvertAllPlayersLocations() (convertedLocations []ReactPlayer) {
 			GameY:    p.CurrentLocation.Y,
 			GameZ:    p.CurrentLocation.Z,
 			IsSelf:   isSelf,
+			Map:      p.CurrentLocation.Map,
+			Outdated: p.CurrentLocation.Outdated(config.Current.CurrentMap, config.Current.RaidAt),
 			History:  history,
 		}
 

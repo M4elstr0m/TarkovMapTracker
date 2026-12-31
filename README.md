@@ -105,7 +105,9 @@ Don't forget to check [the changelogs](https://github.com/M4elstr0m/TarkovMapTra
 
 ## 📚 Usage
 
-To display your position correctly, you will have to select among the maps the one you are going to play. To do so, simply press the **SELECT MAP** button. Then take an in-game screenshots (using the EFT in-game hotkey), and that's all!
+The map follows your raid: it switches on its own when one starts, using the game's log files. You can also pick it yourself with the **SELECT MAP** button. Then take an in-game screenshots (using the EFT in-game hotkey), and that's all!
+
+To plan your raid, press **Create route**, then either pick markers or draw your way on the map and number the spots you want to visit. Your screenshots move you along the route.
 
 <br>
 
@@ -120,7 +122,7 @@ To display your position correctly, you will have to select among the maps the o
 
 These are the feature of the TarkovMapTracker
 
-_Entries marked by a "*", are brand-new features from v3.5.x_
+_Entries marked by a "*", are brand-new features from v3.6.x_
 
 - Geolocate player on a map
 - Calculate player's rotation on a map
@@ -149,10 +151,14 @@ _Entries marked by a "*", are brand-new features from v3.5.x_
 - Place pins by clicking the map, and read in-game coordinates under the mouse
 - Icon size and marker name settings
 - Delete your screenshots from the app
-- _*_ Floor layers on multi-storey maps, switched automatically from your height
-- _*_ Auto-rotate the map with your view, centred on you
-- _*_ Update the app from inside the app
-- _*_ Installers for Windows and Linux, and standalone versions which keep their files in their own folder
+- Floor layers on multi-storey maps, switched automatically from your height
+- Auto-rotate the map with your view, centred on you
+- Update the app from inside the app
+- Installers for Windows and Linux, and standalone versions which keep their files in their own folder
+- _*_ Switch the map automatically when a raid starts
+- _*_ Draw a route on the map, with numbered milestones which clear as you reach them
+- _*_ Warning when your position is from another map or an earlier raid
+- _*_ Much lower CPU usage while the app is idle
 
 ## 🛠️ Settings
 
@@ -173,6 +179,20 @@ On Linux, the app also looks for it in your Steam Proton and Wine prefixes on it
 You should not input quotes (`"` or `'`), the software handles it automatically.
 
 This feature was implemented as a fix for [this issue](https://github.com/M4elstr0m/TarkovMapTracker/discussions/2).
+
+</details>
+
+<details>
+<summary><h3>Game Logs Directory</h3></summary>
+
+The app finds the game logs on its own in the usual install locations, and shows the folder it found in grey. If it finds nothing, paste the path of the `Logs` folder, or of the folder the game is installed in (for example `C:\Battlestate Games\Escape from Tarkov`).
+
+</details>
+
+<details>
+<summary><h3>Switch map when a raid starts</h3></summary>
+
+Enabled by default. Untick it to only change the map yourself.
 
 </details>
 
@@ -245,6 +265,7 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [x] v3.3.0 - Localization upgrade: Japanese [#38](https://github.com/M4elstr0m/TarkovMapTracker/issues/38), Spanish, German, Portuguese, Dutch, Polish, Swedish, Finnish, Norwegian & in-game names
 - [x] v3.4.0 - Persistent markers and routes [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32), icon size setting [#39](https://github.com/M4elstr0m/TarkovMapTracker/issues/39), screenshot deletion [#37](https://github.com/M4elstr0m/TarkovMapTracker/issues/37), click to place pins
 - [x] v3.5.0 - Floor layers [#50](https://github.com/M4elstr0m/TarkovMapTracker/issues/50), auto-rotate [#49](https://github.com/M4elstr0m/TarkovMapTracker/issues/49), in-app updates [#52](https://github.com/M4elstr0m/TarkovMapTracker/issues/52), installers and standalone versions [#53](https://github.com/M4elstr0m/TarkovMapTracker/issues/53)
+- [x] v3.6.0 - Draw on map [#48](https://github.com/M4elstr0m/TarkovMapTracker/issues/48), automatic map change [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
 - [ ] Linux: use the dedicated GPU on hybrid laptops (like `prime-run` would) without bringing back the zoom flickering
 - [ ] More POIs: loose and valuable loot [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Tips and Tricks pop-up
@@ -253,7 +274,6 @@ You can see every changelogs in the [releases](https://github.com/M4elstr0m/Tark
 - [ ] Quests panel, with quest item locations [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
 - [ ] Coop Team feature (without servers)
 - [ ] Zoom keyboard shortcuts, even when the app is not focused [#32](https://github.com/M4elstr0m/TarkovMapTracker/issues/32)
-- [ ] Change map automatically from the game logs [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
 - [ ] View the map in a browser over the local network [#47](https://github.com/M4elstr0m/TarkovMapTracker/issues/47)
 - [ ] In-game map overlay, still to be investigated [#30](https://github.com/M4elstr0m/TarkovMapTracker/issues/30)
 

@@ -54,6 +54,9 @@
     "edgeNames": "Navn utenfor skjermen",
     "allNames": "Navngi alle markører",
     "distances": "Avstander til markører",
+    "autoMap": "Bytt kart når et raid starter",
+    "gameLogsDirectory": "Mappe for spillogger",
+    "gameLogsNotFound": "Ikke funnet, lim inn banen her",
     "autoFloor": "Bytt etasje etter høyden din",
     "autoRotate": "Roter kartet med blikket ditt"
   },
@@ -88,6 +91,9 @@
     "routePath": "Rutelinje",
     "nextStopPath": "Vei til neste stopp",
     "placeHint": "Klikk på kartet, Esc avbryter",
+    "outdated": "Posisjonen er utdatert",
+    "outdatedMap": "Fra et annet kart, ta et nytt skjermbilde",
+    "outdatedRaid": "Fra før dette raidet, ta et nytt skjermbilde",
     "distance": "{{meters}} m",
     "floors": "Etasjer",
     "floorGround": "Bakkeplan",
@@ -434,6 +440,12 @@
     "stop": "STOPP {{number}}/{{total}}",
     "complete": "RUTEN ER FULLFØRT",
     "restart": "Start på nytt",
+    "modeMarkers": "Markører",
+    "modeDraw": "Tegn",
+    "drawHint": "Hold venstre museknapp for å tegne",
+    "detached": "Fortsett fra enden av streken",
+    "milestones": "Delmål",
+    "milestoneHint": "Klikk på streken for å legge til, høyreklikk på et tall for å fjerne",
     "legUsed": "Den strekningen er allerede i ruten",
     "recalculated": "Ruten er beregnet på nytt"
   }

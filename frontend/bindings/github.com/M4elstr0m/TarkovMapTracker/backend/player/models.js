@@ -83,6 +83,20 @@ export class ReactPlayer {
              */
             this["is_self"] = false;
         }
+        if (!("map" in $$source)) {
+            /**
+             * @member
+             * @type {string}
+             */
+            this["map"] = "";
+        }
+        if (!("outdated" in $$source)) {
+            /**
+             * @member
+             * @type {boolean}
+             */
+            this["outdated"] = false;
+        }
         if (!("history" in $$source)) {
             /**
              * @member
@@ -100,10 +114,10 @@ export class ReactPlayer {
      * @returns {ReactPlayer}
      */
     static createFrom($$source = {}) {
-        const $$createField9_0 = $$createType1;
+        const $$createField11_0 = $$createType1;
         let $$parsedSource = typeof $$source === 'string' ? JSON.parse($$source) : $$source;
         if ("history" in $$parsedSource) {
-            $$parsedSource["history"] = $$createField9_0($$parsedSource["history"]);
+            $$parsedSource["history"] = $$createField11_0($$parsedSource["history"]);
         }
         return new ReactPlayer(/** @type {Partial<ReactPlayer>} */($$parsedSource));
     }

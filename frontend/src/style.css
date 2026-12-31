@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* stepped, a smooth pulse repaints the whole window at full rate without compositing */
+@theme {
+    --animate-pulse: pulse 2s steps(4) infinite;
+}
+
 body {
     @apply text-neutral-100
 }
@@ -49,10 +54,29 @@ body {
   --marker-scale: 1.1;
 }
 
+.route-flow {
+  fill: none;
+  stroke: #ecfdf5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: calc(var(--history-path-stroke) * 0.6);
+  stroke-dasharray: calc(var(--history-path-stroke) * 1.5)
+    calc(var(--history-path-stroke) * 4.5);
+  /* stepped, every frame repaints the map underneath */
+  animation: route-flow 1s steps(12) infinite;
+}
+
+@keyframes route-flow {
+  to {
+    stroke-dashoffset: calc(var(--history-path-stroke) * -6);
+  }
+}
+
+/* the pen tip sits dead centre, WebKitGTK does not reliably honour the hotspot */
 .cursor-edit {
   cursor:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M2 22l1.500-6L16 3.500a2.800 2.800 0 0 1 4 0l.500.500a2.800 2.800 0 0 1 0 4L8 20.500z' fill='%2310b981' stroke='%230a0a0a' stroke-width='1.500' stroke-linejoin='round'/%3E%3Cpath d='M14 5.500l4.500 4.500' stroke='%230a0a0a' stroke-width='1.500'/%3E%3C/svg%3E")
-      2 22,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='-22 -2 48 48'%3E%3Cpath d='M2 22l1.500-6L16 3.500a2.800 2.800 0 0 1 4 0l.500.500a2.800 2.800 0 0 1 0 4L8 20.500z' fill='%2310b981' stroke='%230a0a0a' stroke-width='1.500' stroke-linejoin='round'/%3E%3Cpath d='M14 5.500l4.500 4.500' stroke='%230a0a0a' stroke-width='1.500'/%3E%3C/svg%3E")
+      24 24,
     pointer;
 }
 

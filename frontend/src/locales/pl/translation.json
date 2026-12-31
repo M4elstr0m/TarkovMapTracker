@@ -54,6 +54,9 @@
     "edgeNames": "Nazwy poza ekranem",
     "allNames": "Nazwij wszystkie znaczniki",
     "distances": "Odległości do znaczników",
+    "autoMap": "Zmień mapę na początku rajdu",
+    "gameLogsDirectory": "Folder logów gry",
+    "gameLogsNotFound": "Nie znaleziono, wklej tu ścieżkę",
     "autoFloor": "Zmieniaj piętro według wysokości",
     "autoRotate": "Obracaj mapę wraz z widokiem"
   },
@@ -88,6 +91,9 @@
     "routePath": "Przebieg trasy",
     "nextStopPath": "Droga do punktu",
     "placeHint": "Kliknij mapę, Esc anuluje",
+    "outdated": "Pozycja nieaktualna",
+    "outdatedMap": "Z innej mapy, zrób nowy zrzut ekranu",
+    "outdatedRaid": "Sprzed tego rajdu, zrób nowy zrzut ekranu",
     "distance": "{{meters}} m",
     "floors": "Piętra",
     "floorGround": "Parter",
@@ -434,6 +440,12 @@
     "stop": "PUNKT {{number}}/{{total}}",
     "complete": "TRASA UKOŃCZONA",
     "restart": "Od nowa",
+    "modeMarkers": "Znaczniki",
+    "modeDraw": "Rysuj",
+    "drawHint": "Przytrzymaj lewy przycisk, aby rysować",
+    "detached": "Rysuj dalej od końca linii",
+    "milestones": "Punkty",
+    "milestoneHint": "Kliknij linię, aby dodać, prawym przyciskiem numer, aby usunąć",
     "legUsed": "Ten odcinek już jest na trasie",
     "recalculated": "Trasa przeliczona"
   }

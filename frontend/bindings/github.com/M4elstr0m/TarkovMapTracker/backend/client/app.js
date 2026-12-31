@@ -81,6 +81,13 @@ export function DeleteScreenshots() {
 }
 
 /**
+ * @returns {$CancellablePromise<string>}
+ */
+export function DetectGameLogsPath() {
+    return $Call.ByID(4163959081);
+}
+
+/**
  * @returns {$CancellablePromise<config$0.Config | null>}
  */
 export function FetchConfig() {

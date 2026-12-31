@@ -54,6 +54,9 @@
     "edgeNames": "Nombres fuera de pantalla",
     "allNames": "Nombrar todos los marcadores",
     "distances": "Distancias a los marcadores",
+    "autoMap": "Cambiar de mapa al empezar una incursión",
+    "gameLogsDirectory": "Carpeta de registros del juego",
+    "gameLogsNotFound": "No encontrada, pega la ruta aquí",
     "autoFloor": "Cambiar de planta según tu altura",
     "autoRotate": "Girar el mapa según tu mirada"
   },
@@ -88,6 +91,9 @@
     "routePath": "Trazado de la ruta",
     "nextStopPath": "Camino a la parada",
     "placeHint": "Haz clic en el mapa, Esc cancela",
+    "outdated": "Posición desactualizada",
+    "outdatedMap": "Tomada en otro mapa, haz una nueva captura",
+    "outdatedRaid": "Es anterior a esta incursión, haz una nueva captura",
     "distance": "{{meters}} m",
     "floors": "Plantas",
     "floorGround": "Planta baja",
@@ -434,6 +440,12 @@
     "stop": "PARADA {{number}}/{{total}}",
     "complete": "RUTA COMPLETADA",
     "restart": "Reiniciar",
+    "modeMarkers": "Marcadores",
+    "modeDraw": "Dibujar",
+    "drawHint": "Mantén el clic izquierdo para dibujar",
+    "detached": "Continúa desde el final del trazo",
+    "milestones": "Hitos",
+    "milestoneHint": "Clic en el trazo para añadir, clic derecho en un número para quitar",
     "legUsed": "Ese tramo ya está en la ruta",
     "recalculated": "Ruta recalculada"
   }

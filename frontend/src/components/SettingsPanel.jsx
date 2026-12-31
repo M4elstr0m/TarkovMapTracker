@@ -1,9 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import {
   Settings2,
   User,
   Folder,
+  FileText,
   Globe,
   Save,
   X,
@@ -29,6 +30,7 @@ import {
   SetClearAllDataOnExit,
   ClearLocationHistory,
   DeleteScreenshots,
+  DetectGameLogsPath,
 } from "@bindings/client/app";
 import i18n, { SUPPORTED_LOCALES } from "../i18n";
 import { cn } from "@/utils/cn";
@@ -54,6 +56,8 @@ const EDITABLE_KEYS = [
   "show_distances",
   "auto_floor",
   "auto_rotate",
+  "auto_map",
+  "game_logs_path",
 ];
 
 const pickEditable = (config) =>
@@ -119,6 +123,11 @@ function SettingsPanel({ config, setConfig, onClose }) {
 
   const { isVisible, close } = useModalTransition(onClose);
 
+  const [detectedLogs, setDetectedLogs] = useState(null);
+  useEffect(() => {
+    DetectGameLogsPath().then(setDetectedLogs);
+  }, []);
+
   const editDraft = (key, value) => {
     setIsSaved(false);
     setDraft((prev) => ({ ...prev, [key]: value }));
@@ -173,6 +182,8 @@ function SettingsPanel({ config, setConfig, onClose }) {
       "show_distances",
       "auto_floor",
       "auto_rotate",
+      "auto_map",
+      "game_logs_path",
     ];
     if (pushedKeys.some(hasChanged)) {
       await PushConfig({ ...config, ...draft });
@@ -276,6 +287,26 @@ function SettingsPanel({ config, setConfig, onClose }) {
           </button>
         </FieldSection>
 
+        <FieldSection icon={FileText} label={t("settings.gameLogsDirectory")}>
+          <div className="flex gap-2">
+            <input
+              type="text"
+              value={draft.game_logs_path}
+              placeholder={
+                detectedLogs === ""
+                  ? t("settings.gameLogsNotFound")
+                  : (detectedLogs ?? "")
+              }
+              onChange={(e) => editDraft("game_logs_path", e.target.value)}
+              className={modalStyles.input}
+            />
+            <UndoButton
+              onClick={() => revertDraft("game_logs_path")}
+              disabled={isUnchanged("game_logs_path")}
+            />
+          </div>
+        </FieldSection>
+
         {/* Map Behavior Section */}
         <FieldSection icon={Crosshair} label={t("settings.mapBehavior")}>
           <div className="grid grid-cols-2 gap-3">
@@ -313,6 +344,11 @@ function SettingsPanel({ config, setConfig, onClose }) {
                 : t("settings.clearHistory")}
             </button>
           </div>
+          <CheckOption
+            label={t("settings.autoMap")}
+            checked={!!draft.auto_map}
+            onChange={() => editDraft("auto_map", !draft.auto_map)}
+          />
           <CheckOption
             label={t("settings.autoRotate")}
             checked={!!draft.auto_rotate}

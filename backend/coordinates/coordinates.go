@@ -31,6 +31,9 @@ type Coordinates struct {
 
 	Rotation bool // If rotation matters for this object
 	Valid    bool // Is the data safe to use
+
+	Map     string
+	TakenAt int64
 }
 
 // Converts in-game coordinates into useable X, Y, R floats to place on the frontend
@@ -100,4 +103,11 @@ func UserLastLocationToCoordinates(lastLocation config.Config_UserLastLocation) 
 
 func CoordinatesToUserLastLocation(coordinates Coordinates) config.Config_UserLastLocation {
 	return config.Config_UserLastLocation(coordinates)
+}
+
+// Outdated tells apart a position of another map or of an earlier raid
+func (coords *Coordinates) Outdated(currentMap string, raidAt int64) bool {
+	isElsewhere := coords.Map != "" && coords.Map != currentMap
+
+	return coords.Valid && (isElsewhere || coords.TakenAt < raidAt)
 }

@@ -54,6 +54,9 @@
     "edgeNames": "Names on off-screen markers",
     "allNames": "Name every marker",
     "distances": "Distances to markers",
+    "autoMap": "Switch map when a raid starts",
+    "gameLogsDirectory": "Game Logs Directory",
+    "gameLogsNotFound": "Not found, paste the path here",
     "autoFloor": "Switch floor with your height",
     "autoRotate": "Rotate the map with your view"
   },
@@ -88,6 +91,9 @@
     "routePath": "Route path",
     "nextStopPath": "Path to next stop",
     "placeHint": "Click the map, Esc to cancel",
+    "outdated": "Position out of date",
+    "outdatedMap": "Taken on another map, take a new screenshot",
+    "outdatedRaid": "From before this raid, take a new screenshot",
     "distance": "{{meters}} m",
     "floors": "Floors",
     "floorGround": "Ground",
@@ -434,6 +440,12 @@
     "stop": "STOP {{number}}/{{total}}",
     "complete": "ROUTE COMPLETE",
     "restart": "Restart",
+    "modeMarkers": "Markers",
+    "modeDraw": "Draw",
+    "drawHint": "Hold left click to draw",
+    "detached": "Carry on from the end of the line",
+    "milestones": "Milestones",
+    "milestoneHint": "Click the line to add one, right-click a number to remove it",
     "legUsed": "That leg is already in the route",
     "recalculated": "Route recalculated"
   }

@@ -54,6 +54,9 @@
     "edgeNames": "Noms des marqueurs hors écran",
     "allNames": "Nommer tous les marqueurs",
     "distances": "Distances aux marqueurs",
+    "autoMap": "Changer de carte au début d'un raid",
+    "gameLogsDirectory": "Dossier des logs du jeu",
+    "gameLogsNotFound": "Introuvable, collez le chemin ici",
     "autoFloor": "Changer d'étage selon votre hauteur",
     "autoRotate": "Orienter la carte selon votre regard"
   },
@@ -88,6 +91,9 @@
     "routePath": "Tracé du trajet",
     "nextStopPath": "Chemin vers l'étape",
     "placeHint": "Cliquez la carte, Échap pour annuler",
+    "outdated": "Position obsolète",
+    "outdatedMap": "Prise sur une autre carte, faites une nouvelle capture",
+    "outdatedRaid": "Date d'avant ce raid, faites une nouvelle capture",
     "distance": "{{meters}} m",
     "floors": "Étages",
     "floorGround": "Rez-de-chaussée",
@@ -434,6 +440,12 @@
     "stop": "ÉTAPE {{number}}/{{total}}",
     "complete": "TRAJET TERMINÉ",
     "restart": "Recommencer",
+    "modeMarkers": "Marqueurs",
+    "modeDraw": "Dessin",
+    "drawHint": "Maintenez le clic gauche pour dessiner",
+    "detached": "Reprenez depuis la fin du tracé",
+    "milestones": "Étapes",
+    "milestoneHint": "Cliquez sur le tracé pour ajouter, clic droit sur un numéro pour retirer",
     "legUsed": "Ce tronçon est déjà dans le trajet",
     "recalculated": "Trajet recalculé"
   }
